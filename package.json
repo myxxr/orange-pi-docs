@@ -14,7 +14,7 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "cms": "decap-server",
-    "cms:dev": "concurrently -k -n site,admin -c blue,green \"npm:start\" \"npm:cms\""
+    "cms:dev": "node scripts/dev-cms.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
