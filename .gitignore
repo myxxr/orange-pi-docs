@@ -6,10 +6,6 @@
 /build
 .cache-loader
 
-# decap-cms 本地托管副本(由 npm 依赖复制而来)
-/static/admin/decap-cms-app.js
-/static/admin/*.wasm
-
 # misc
 .DS_Store
 .env.local
