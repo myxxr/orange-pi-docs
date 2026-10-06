@@ -8,10 +8,8 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [`AGENTS.md`](./AGENTS.md) | 项目规范:目录结构、slug 规则、章节规划、构建命令 |
-| [`DOCS-GUIDE.md`](./DOCS-GUIDE.md) | 写作手册:格式模板、组件用法、好坏示例、文档骨架 |
-
-简单说:**AGENTS.md 讲「这个项目是什么、怎么构建」,DOCS-GUIDE.md 讲「一篇文档该怎么写」。**
+| [`AGENTS.md`](./AGENTS.md) | 项目规范:目录结构、slug 对照表、章节规划、构建命令 |
+| [`DOCS-GUIDE.md`](./DOCS-GUIDE.md) | 写作注意事项:红线、格式要求、交付自查 |
 
 ## 环境准备
 
