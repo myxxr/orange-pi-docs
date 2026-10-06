@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# generated
+/.docusaurus
+/build
+.cache-loader
+
+# decap-cms 本地托管副本(由 npm 依赖复制而来)
+/static/admin/decap-cms-app.js
+/static/admin/*.wasm
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

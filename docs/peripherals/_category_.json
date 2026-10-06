@@ -1,0 +1,5 @@
+{
+  "label": "外设与扩展",
+  "position": 3,
+  "link": {"type": "generated-index", "description": "通过 40Pin 排针使用 GPIO / I2C / SPI / UART 等接口。"}
+}
