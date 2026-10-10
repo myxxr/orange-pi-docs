@@ -9,6 +9,7 @@ sidebar_position: 3
 
 拉取源码、配置 defconfig 与编译流程。
 
-:::note 待补充
+:::note
+**待补充**
 本文档内容待完善。你可以先从官方资料整理,或参考 [香橙派官方文档](http://www.orangepi.cn/)。
 :::
