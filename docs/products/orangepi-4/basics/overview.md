@@ -35,7 +35,7 @@ Orange Pi 4 采用瑞芯微 RK3399 六核处理器,配备双通道 4GB LPDDR4 �
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi 4](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi 4 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4.html)
+- **官网参数页**：[Orange Pi 4 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-4.html)
+- **官方 Wiki 页面**：[Orange Pi 4 · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4)
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

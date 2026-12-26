@@ -45,5 +45,8 @@ Orange Pi AI Studio 是基于昇腾 310P 处理器的高性能 USB4 推理解析
 
 ## 官方资料
 
-- 中文官网详情页:[http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Studio.html](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Studio.html)
-- 官方资料下载（310P 驱动、固件、Ubuntu22.04 主机镜像与手册）:官网对应型号「服务与支持 / 资料下载」页面
+- **官网产品详情页**：[Orange Pi AI Studio 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Studio.html)
+- **官网参数页**：[Orange Pi AI Studio 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-AI-Studio.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi AI Studio 独立 Wiki 条目）
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-AI-Studio.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

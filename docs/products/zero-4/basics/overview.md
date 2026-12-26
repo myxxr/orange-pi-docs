@@ -56,7 +56,8 @@ Orange Pi Zero 4 是一款 50×55mm 的小尺寸单板计算机,搭载全志 A73
 
 ## 官方资料
 
-- [Orange Pi Zero 4 产品页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-4.html)
-- [Orange Pi Zero 4 参数页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-Zero-4.html)
-- [中文官网](http://www.orangepi.cn/) / [英文官网](http://www.orangepi.org/)
-- 系统镜像、用户手册与工具:官网 Zero 4 页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi Zero 4 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-4.html)
+- **官网参数页**：[Orange Pi Zero 4 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-Zero-4.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi Zero 4 独立 Wiki 条目）
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Zero-4.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

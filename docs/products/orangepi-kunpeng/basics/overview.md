@@ -45,5 +45,8 @@ Orange Pi Kunpeng Pro 是一款面向鲲鹏与昇腾原生开发生态的开发�
 
 ## 官方资料
 
-- 中文官网详情页:[http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-kunpeng.html](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-kunpeng.html)
-- 官方资料下载（openEuler 镜像、手册、工具）:官网对应型号「服务与支持 / 资料下载」页面
+- **官网产品详情页**：[Orange Pi Kunpeng Pro 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-kunpeng.html)
+- **官网参数页**：[Orange Pi Kunpeng Pro 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-kunpeng.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi Kunpeng Pro 独立 Wiki 条目）
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-kunpeng.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

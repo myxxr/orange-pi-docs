@@ -35,7 +35,8 @@ Orange Pi 2G-IoT 采用 RDA8810PL 单核处理器,集成 256MB LPDDR2 内存,板
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi 2G-IoT](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_2G-IoT)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi 2G-IoT 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-2G-IoT.html)
+- **官网参数页**：[Orange Pi 2G-IoT 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-2G-IoT.html)
+- **官方 Wiki 页面**：[Orange Pi 2G-IoT · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_2G-IoT)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-2G-IoT.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

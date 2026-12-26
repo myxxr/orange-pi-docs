@@ -6,6 +6,10 @@ export type Product = {
   status: ProductStatus;
   summary: string;
   image: string;
+  /** 官网产品详情页 */
+  officialUrl: string;
+  /** 官方 Wiki 页面（无独立条目时指向 Wiki 总站） */
+  wikiUrl: string;
 };
 
 export type ProductGroup = {
@@ -37,6 +41,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-6.webp',
             summary: '此芯 12 核平台,45 TOPS 综合算力,双 2.5G 与双 NVMe。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
           {
             name: 'Orange Pi 6 Plus',
@@ -44,6 +50,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-6-plus.webp',
             summary: '此芯 12 核平台,最高 64GB LPDDR5,双 5G 网口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
         ],
       },
@@ -57,6 +65,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5-ultra.png',
             summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与 HDMI 输入。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Ultra.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_5_Ultra',
           },
           {
             name: 'Orange Pi 5 Max',
@@ -64,6 +74,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5-max.png',
             summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与双 HDMI 2.1。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Max.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
           {
             name: 'Orange Pi 5 Pro',
@@ -71,6 +83,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5-pro.png',
             summary: 'RK3588S 八核,LPDDR5、Wi-Fi 5 与 M.2 NVMe / SATA。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-Pro.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
           {
             name: 'Orange Pi 5 Plus',
@@ -78,6 +92,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5-plus.png',
             summary: 'RK3588 八核,双 2.5G 网口、双 HDMI 输出与 HDMI 输入。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5-plus.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_5_Plus',
           },
           {
             name: 'Orange Pi 5B',
@@ -85,6 +101,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5b.png',
             summary: 'RK3588S 八核,板载 Wi-Fi 6、eMMC 与千兆网口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5B.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_5B',
           },
           {
             name: 'Orange Pi 5',
@@ -92,6 +110,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-5.png',
             summary: 'RK3588S 八核,HDMI 2.1 8K 输出,26Pin 扩展口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_5',
           },
         ],
       },
@@ -105,6 +125,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-4a.jpeg',
             summary: '全志 T527 八核,2 TOPS NPU,支持 2GB/4GB 内存与 NVMe。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4A.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4A',
           },
           {
             name: 'Orange Pi 4 Pro',
@@ -112,6 +134,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-4-pro.webp',
             summary: '全志 A733 八核,LPDDR5、Wi-Fi 6 与完整上手指南。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4-Pro.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
           {
             name: 'Orange Pi 4 LTS',
@@ -119,6 +143,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-4-lts.png',
             summary: 'RK3399/RK3399-T 六核,3GB/4GB 内存,可选 16GB eMMC。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4-LTS.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4_LTS',
           },
           {
             name: 'Orange Pi 4B',
@@ -126,6 +152,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-4b.png',
             summary: 'RK3399 六核 + 2.8 TOPS NPU,4GB LPDDR4,16GB eMMC。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/orange-pi-4B.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4B',
           },
           {
             name: 'Orange Pi 4',
@@ -133,6 +161,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-4.png',
             summary: 'RK3399 六核,双通道 4GB LPDDR4,HDMI + DP 输出。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4',
           },
         ],
       },
@@ -146,6 +176,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-3b.png',
             summary: 'RK3566 四核,板载 Wi-Fi 5,40Pin 扩展口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3B.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3B',
           },
           {
             name: 'Orange Pi 3 Plus',
@@ -153,6 +185,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-3-plus.png',
             summary: 'S905D3 四核,1.2 TOPS NPU,板载千兆网口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-pi-3-plus.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
           },
           {
             name: 'Orange Pi 3 LTS',
@@ -160,6 +194,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-3-lts.png',
             summary: '全志 H6 四核,板载 8GB eMMC、Wi-Fi 5 与千兆网口。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3-LTS.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3_LTS',
           },
           {
             name: 'Orange Pi 3',
@@ -167,6 +203,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
             status: 'ready',
             image: '/img/products/orangepi-3.png',
             summary: '全志 H6 四核,PCIe 扩展,板载 Wi-Fi + 蓝牙。',
+            officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3.html',
+            wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3',
           },
         ],
       },
@@ -182,6 +220,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-ai-station.webp',
         summary: '昇腾 310 系列 176 TOPS,16 核 CPU,可独立运行。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Station.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi AI Studio Pro',
@@ -189,6 +229,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-ai-studio-pro.png',
         summary: 'USB4 外接双芯推理解析卡,352 TOPS,最高 192GB。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Studio-Pro.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi AI Studio',
@@ -196,6 +238,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-ai-studio.png',
         summary: 'USB4 外接推理解析卡,单颗 310P,176 TOPS。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Studio.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi AIpro（20T）',
@@ -203,6 +247,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-aipro-20t.webp',
         summary: '昇腾 20 TOPS,双 2.5G 网口,支持 OpenHarmony。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AIpro-20T.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi AIpro（8T）',
@@ -210,6 +256,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-aipro-8t.png',
         summary: '昇腾 8 TOPS,8/16GB 内存,支持 Ubuntu / openEuler。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AIpro.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi Kunpeng Pro',
@@ -217,6 +265,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-kunpeng.png',
         summary: '鲲鹏生态 8 TOPS 开发板,openEuler 原生开发。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-kunpeng.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi O1',
@@ -224,6 +274,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-o1.webp',
         summary: '算能 BM1688,16 TOPS TPU,16 路视频解码与 4G/5G 扩展。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-O1.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi AIFLY',
@@ -231,6 +283,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-aifly.webp',
         summary: '海思 Hi3403 10.4 TOPS,5.2W 低功耗机载视觉板。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AIFLY.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
     ],
   },
@@ -244,6 +298,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-rv2.png',
         summary: '开芯微 Ky X1 8 核 RISC-V,2 TOPS,双千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-RV2.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi RV',
@@ -251,6 +307,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-rv.png',
         summary: '昉·惊鸿 JH7110 四核 RISC-V,4× USB3.0 与 NVMe。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-RV.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi R2S',
@@ -258,6 +316,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-r2s.webp',
         summary: 'Ky X1 RISC-V 四网口软路由板(2×1G + 2×2.5G)。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-R2S.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
     ],
   },
@@ -271,6 +331,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-cm4.png',
         summary: 'RK3566 核心板,0.8 TOPS NPU,55×40mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-CM4-1.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_CM4',
       },
       {
         name: 'Orange Pi CM5',
@@ -278,6 +340,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-cm5.png',
         summary: 'RK3588S 核心板,6 TOPS NPU,3×100Pin 连接器,可选 CM5 Base 底板。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-CM5.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
     ],
   },
@@ -291,6 +355,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/zero-4.webp',
         summary: '全志 A733 八核,3 TOPS NPU,千兆网口与 Wi-Fi 6,50×55mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-4.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi Zero 3W',
@@ -298,6 +364,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/zero-3w.webp',
         summary: '全志 A733 八核,3 TOPS NPU,Wi-Fi 6 + BT 5.4,65×32mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-3W.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi Zero 3',
@@ -305,6 +373,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/zero-3.png',
         summary: '50×55mm 小尺寸,板载 Wi-Fi 5 与千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-3.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_3',
       },
       {
         name: 'Orange Pi Zero 2W',
@@ -312,6 +382,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/zero-2w.png',
         summary: '30×65mm 超小尺寸,板载 Wi-Fi 5 与 16MB SPI Flash。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-2W.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_2W',
       },
       {
         name: 'Orange Pi Zero 2',
@@ -319,6 +391,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/zero-2.png',
         summary: '53×60mm 小尺寸,全志 H616、Wi-Fi 5 与千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-2.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_2',
       },
       {
         name: 'Orange Pi Zero LTS',
@@ -326,6 +400,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-zero-lts.png',
         summary: '全志 H2+ 四核,百兆网口与 Wi-Fi,低功耗版本。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-LTS.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_LTS',
       },
       {
         name: 'Orange Pi Zero Plus 2',
@@ -333,6 +409,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-zero-plus-2.png',
         summary: '全志 H3 四核,Wi-Fi + 蓝牙与 8GB eMMC,45×46mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-Plus-2.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_Plus_2',
       },
       {
         name: 'Orange Pi Zero Plus',
@@ -340,6 +418,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-zero-plus.png',
         summary: '全志 H5 四核,千兆网口与板载 Wi-Fi,46×48mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero-Plus.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero_Plus',
       },
       {
         name: 'Orange Pi Zero',
@@ -347,6 +427,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-zero.png',
         summary: '全志 H2+ 四核,45×46mm,百兆网口与 Wi-Fi。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero',
       },
     ],
   },
@@ -360,6 +442,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-r1-plus-lts.png',
         summary: 'RK3328 四核,双千兆网口与 16MB SPI Flash,软路由优选。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-R1-Plus-LTS.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_R1_Plus_LTS',
       },
       {
         name: 'Orange Pi R1 Plus',
@@ -367,6 +451,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-r1-plus.png',
         summary: 'RK3328 四核,双千兆网口,1GB 内存,支持 OpenWRT。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/orange-pi-R1-Plus.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_R1_Plus',
       },
       {
         name: 'Orange Pi R1',
@@ -374,6 +460,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-r1.png',
         summary: '全志 H2+ 四核,双百兆网口与板载 Wi-Fi。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-R1.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_R1',
       },
     ],
   },
@@ -387,6 +475,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-800.png',
         summary: 'RK3399 键盘电脑,4GB 内存 + 64GB eMMC。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/orange-pi-800.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_800',
       },
       {
         name: 'Orange Pi Prime',
@@ -394,6 +484,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-prime.png',
         summary: '全志 H5 四核,2GB 内存,千兆网口与 Wi-Fi+蓝牙。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Prime.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Prime',
       },
       {
         name: 'Orange Pi Win Plus',
@@ -401,6 +493,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-win-plus.png',
         summary: '全志 A64 四核 64 位,1GB/2GB 内存,千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-WinPlus.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Win_Plus',
       },
       {
         name: 'Orange Pi One Plus',
@@ -408,6 +502,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-one-plus.png',
         summary: '全志 H6 四核,1GB 内存,千兆网口,68×48mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-One-Plus.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_One_Plus',
       },
       {
         name: 'Orange Pi PC 2',
@@ -415,6 +511,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-pc-2.png',
         summary: '全志 H5 四核 64 位,1GB 内存,千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-PC-2.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_PC_2',
       },
       {
         name: 'Orange Pi Lite 2',
@@ -422,6 +520,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-lite-2.png',
         summary: '全志 H6 四核,板载 Wi-Fi + 蓝牙 4.1,69×48mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Lite-2.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Lite_2',
       },
       {
         name: 'Orange Pi Plus 2E',
@@ -429,6 +529,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-plus-2e.png',
         summary: '全志 H3 四核,2GB 内存,16GB eMMC 与千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Plus-2E.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Plus_2E',
       },
       {
         name: 'Orange Pi PC Plus',
@@ -436,6 +538,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-pc-plus.png',
         summary: '全志 H3 四核,1GB 内存,8GB eMMC 与板载 Wi-Fi。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-PC-Plus.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_PC_Plus',
       },
       {
         name: 'Orange Pi PC',
@@ -443,6 +547,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-pc.png',
         summary: '全志 H3 四核,1GB 内存,百兆网口与 3 个 USB 口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-PC.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_PC',
       },
       {
         name: 'Orange Pi One',
@@ -450,6 +556,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-one.png',
         summary: '全志 H3 四核,512MB 内存,百兆网口,69×48mm。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-One.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_One',
       },
       {
         name: 'Orange Pi Lite',
@@ -457,6 +565,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-lite.png',
         summary: '全志 H3 四核,512MB 内存,板载 Wi-Fi。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Lite.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Lite',
       },
     ],
   },
@@ -470,6 +580,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-msoc.png',
         summary: '高云 GW5AT-138 FPGA 扩展板,搭配 Kunpeng Pro v1.2 使用。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-MSOC.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/',
       },
       {
         name: 'Orange Pi 4G-IoT',
@@ -477,6 +589,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-4g-iot.png',
         summary: 'MT6737 四核,支持 4G 通信,GPS/Wi-Fi/蓝牙/FM。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4G-IoT.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_4G-IoT',
       },
       {
         name: 'Orange Pi 3G-IoT-A',
@@ -484,6 +598,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-3g-iot-a.png',
         summary: 'MT6572 双核,支持 3G 通信,GPS/Wi-Fi/蓝牙/FM。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3G-IoT-A.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3G-IoT-A',
       },
       {
         name: 'Orange Pi 3G-IoT-B',
@@ -491,6 +607,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-3g-iot-b.png',
         summary: 'MT6572 双核,支持 3G 通信,与 A 版存储配置不同。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3G-IoT-B.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3G-IoT-B',
       },
       {
         name: 'Orange Pi 2G-IoT',
@@ -498,6 +616,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-2g-iot.png',
         summary: 'RDA8810PL 单核,集成 256MB 内存,支持 2G 通信。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-2G-IoT.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_2G-IoT',
       },
       {
         name: 'Orange Pi i96',
@@ -505,6 +625,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-i96.png',
         summary: 'RDA8810PL 单核,256MB 内存,60×30mm 小尺寸。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-I96.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_i96',
       },
       {
         name: 'Orange Pi RK3399',
@@ -512,6 +634,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-rk3399.png',
         summary: 'RK3399 六核,2GB/4GB 内存,双频 Wi-Fi 与千兆网口。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-RK3399.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_RK3399',
       },
       {
         name: 'Orange Pi AI Stick Lite',
@@ -519,6 +643,8 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
         status: 'ready',
         image: '/img/products/orangepi-ai-stick-lite.png',
         summary: 'Lightspeeur SPR2801S USB AI 加速棒,即插即用。',
+        officialUrl: 'http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-AI-Stick-Lite.html',
+        wikiUrl: 'http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_AI_Stick_Lite',
       },
     ],
   },

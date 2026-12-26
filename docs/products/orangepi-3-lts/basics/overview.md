@@ -41,8 +41,10 @@ Orange Pi 3 LTS 采用全志 H6 四核处理器,板载 2GB 内存、8GB eMMC、�
 | [供电方式](/docs/products/orangepi-3-lts/guide/power) | Orange Pi 3 LTS 的供电要求与排针 5V 引脚供电说明。 |
 | [系统更新与软件源](/docs/products/orangepi-3-lts/guide/os-update) | Orange Pi 3 LTS 的 Linux 系统更新、软件源替换与版本升级注意事项。 |
 | [常见问题 FAQ](/docs/products/orangepi-3-lts/guide/faq) | Orange Pi 3 LTS 启动、显示、烧录、网络、串口与 GPIO 常见问题排查。 |
+
 ## 官方资料
 
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」(镜像、用户手册、原理图、官方工具)
+- **官网产品详情页**：[Orange Pi 3 LTS 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3-LTS.html)
+- **官方 Wiki 页面**：[Orange Pi 3 LTS · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3_LTS)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-3-LTS.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

@@ -45,6 +45,8 @@ Orange Pi MSOC 是一款专为 **Orange Pi Kunpeng Pro v1.2** 设计的国产 FP
 
 ## 官方资料
 
-- 中文官网详情页:[http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-MSOC.html](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-MSOC.html)
-- 配套开发板:[Orange Pi Kunpeng Pro 文档](/docs/products/orangepi-kunpeng/basics/overview)
-- 官方资料下载（MSOC 用户手册、Gowin License 申请说明、FPGA 示例源码压缩包）:官网对应型号「服务与支持 / 资料下载」页面
+- **官网产品详情页**：[Orange Pi MSOC 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-MSOC.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi MSOC 独立 Wiki 条目）
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-pi-MSOC.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)
+- 相关文档：[Orange Pi Kunpeng Pro 文档](/docs/products/orangepi-kunpeng/basics/overview)

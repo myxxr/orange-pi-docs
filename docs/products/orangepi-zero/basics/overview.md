@@ -35,7 +35,8 @@ Orange Pi Zero 采用全志 H2+ 四核处理器,集成 256MB/512MB DDR3 内存�
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi Zero](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi Zero 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-Zero.html)
+- **官网参数页**：[Orange Pi Zero 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-Zero.html)
+- **官方 Wiki 页面**：[Orange Pi Zero · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_Zero)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Zero.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

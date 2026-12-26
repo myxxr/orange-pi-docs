@@ -35,7 +35,8 @@ Orange Pi R1 Plus 采用瑞芯微 RK3328 四核处理器,配备 1GB 内存与双
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi R1 Plus](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_R1_Plus)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi R1 Plus 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/orange-pi-R1-Plus.html)
+- **官网参数页**：[Orange Pi R1 Plus 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/orange-pi-R1-Plus.html)
+- **官方 Wiki 页面**：[Orange Pi R1 Plus · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_R1_Plus)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-R1-Plus.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

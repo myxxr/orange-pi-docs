@@ -41,8 +41,10 @@ Orange Pi 5 采用瑞芯微 RK3588S 八核处理器,面向高性能单板机、�
 | [供电方式](/docs/products/orangepi-5/guide/power) | Orange Pi 5 的 Type-C 5V/4A 供电要求、双 Type-C 接口位置与 26Pin 5V 引脚供电说明。 |
 | [系统更新与软件源](/docs/products/orangepi-5/guide/os-update) | Orange Pi 5 的 Ubuntu / Debian 系统更新、软件源替换与版本升级注意事项。 |
 | [常见问题 FAQ](/docs/products/orangepi-5/guide/faq) | Orange Pi 5 启动、显示、烧录、网络、串口与 GPIO 常见问题排查。 |
+
 ## 官方资料
 
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」(镜像、用户手册、原理图、官方工具)
+- **官网产品详情页**：[Orange Pi 5 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5.html)
+- **官网参数页**：[Orange Pi 5 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-5.html)
+- **官方 Wiki 页面**：[Orange Pi 5 · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_5)
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

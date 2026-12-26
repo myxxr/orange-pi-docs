@@ -35,7 +35,8 @@ Orange Pi 800 是一台键盘形态的电脑,将 RK3399 主板嵌入 78 键键�
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi 800](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_800)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi 800 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/orange-pi-800.html)
+- **官网参数页**：[Orange Pi 800 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/orange-pi-800.html)
+- **官方 Wiki 页面**：[Orange Pi 800 · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_800)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/orange-pi-800.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

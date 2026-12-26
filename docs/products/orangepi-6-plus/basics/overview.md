@@ -45,6 +45,8 @@ Orange Pi 6 Plus 是一款面向端侧大模型与高性能边缘计算的旗舰
 
 ## 官方资料
 
-- 中文官网详情页:[http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html)
-- 中文官网参数页:[http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-6-Plus.html](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-6-Plus.html)
-- 官方资料下载（镜像、手册与烧录工具）:官网对应型号「服务与支持 / 资料下载」页面
+- **官网产品详情页**：[Orange Pi 6 Plus 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html)
+- **官网参数页**：[Orange Pi 6 Plus 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-6-Plus.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi 6 Plus 独立 Wiki 条目）
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-6-Plus.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

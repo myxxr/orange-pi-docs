@@ -41,12 +41,10 @@ Orange Pi 3 Plus 采用 AMLogic S905D3 四核处理器,内置 1.2 TOPS NPU,板�
 | [供电方式](/docs/products/orangepi-3-plus/guide/power) | Orange Pi 3 Plus 的 Type-C 5V/3A 供电要求与 40Pin 5V 供电注意事项。 |
 | [系统更新与软件源](/docs/products/orangepi-3-plus/guide/os-update) | Orange Pi 3 Plus 的 Ubuntu / Debian 系统更新、软件源替换与版本升级注意事项。 |
 | [常见问题 FAQ](/docs/products/orangepi-3-plus/guide/faq) | Orange Pi 3 Plus 启动、显示、烧录、网络、串口与 GPIO 常见问题排查。 |
+
 ## 官方资料
 
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」(镜像、用户手册、原理图、官方工具)
-
-:::note
-**手册说明**:本型号的官方用户手册 PDF 未收录在当前资料库中,guide 页面中的操作细节请以官网对应型号的用户手册为准。
-:::
+- **官网产品详情页**：[Orange Pi 3 Plus 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-pi-3-plus.html)
+- **官网参数页**：[Orange Pi 3 Plus 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-pi-3-plus.html)
+- **官方 Wiki**：[Orange Pi 官方 Wiki 主页](http://www.orangepi.cn/orangepiwiki/)（暂未收录 Orange Pi 3 Plus 独立 Wiki 条目）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

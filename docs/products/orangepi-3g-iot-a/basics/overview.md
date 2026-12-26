@@ -35,7 +35,8 @@ Orange Pi 3G-IoT-A 采用 MTK MT6572 双核处理器,支持 3G 通信与 GPS/Wi-
 
 ## 官方资料
 
-- [Orange Pi 官方 Wiki — Orange Pi 3G-IoT-A](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3G-IoT-A)
-- 中文官网:[orangepi.cn](http://www.orangepi.cn/)
-- 英文官网:[orangepi.org](http://www.orangepi.org/)
-- 官方资料下载:官网对应型号页面「服务与支持 / 资料下载」
+- **官网产品详情页**：[Orange Pi 3G-IoT-A 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3G-IoT-A.html)
+- **官网参数页**：[Orange Pi 3G-IoT-A 硬件参数](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/parameter/Orange-Pi-3G-IoT-A.html)
+- **官方 Wiki 页面**：[Orange Pi 3G-IoT-A · Orange Pi Wiki](http://www.orangepi.cn/orangepiwiki/index.php/Orange_Pi_3G-IoT-A)
+- **镜像与资料下载**：[官方「服务与支持 / 资料下载」页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-3G-IoT-A.html)（用户手册、镜像、原理图与工具）
+- 英文官网：[orangepi.org](http://www.orangepi.org/) · 中文官网：[orangepi.cn](http://www.orangepi.cn/)

@@ -96,25 +96,46 @@ function StepIcon({name}: {name: string}) {
 function ProductCard({product, groupLabel}: {product: Product; groupLabel?: string}) {
   const baseUrl = useBaseUrl('/');
   return (
-    <Link to={product.to} className={styles.card}>
-      <div className={styles.cardMedia}>
-        <img
-          src={`${baseUrl}${product.image.replace(/^\//, '')}`}
-          alt={product.name}
-          loading="lazy"
-          className={styles.cardImg}
-        />
-        {groupLabel && <span className={styles.cardBadge}>{groupLabel}</span>}
-      </div>
-      <div className={styles.cardBody}>
-        <h3 className={styles.cardTitle}>{product.name}</h3>
-        <p className={styles.cardSummary}>{product.summary}</p>
-        <div className={styles.cardFoot}>
-          <span>查看文档</span>
-          <span className={styles.cardArrow} aria-hidden="true">→</span>
+    <div className={styles.card}>
+      <Link to={product.to} className={styles.cardMain}>
+        <div className={styles.cardMedia}>
+          <img
+            src={`${baseUrl}${product.image.replace(/^\//, '')}`}
+            alt={product.name}
+            loading="lazy"
+            className={styles.cardImg}
+          />
+          {groupLabel && <span className={styles.cardBadge}>{groupLabel}</span>}
+        </div>
+        <div className={styles.cardBody}>
+          <h3 className={styles.cardTitle}>{product.name}</h3>
+          <p className={styles.cardSummary}>{product.summary}</p>
+        </div>
+      </Link>
+      <div className={styles.cardFoot}>
+        <Link to={product.to} className={styles.cardDocLink}>
+          查看文档 <span className={styles.cardArrow} aria-hidden="true">→</span>
+        </Link>
+        <div className={styles.cardExtLinks}>
+          <a
+            href={product.officialUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.cardExtBtn}
+            title={`${product.name} 官网页面（新窗口打开）`}>
+            官网 ↗
+          </a>
+          <a
+            href={product.wikiUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.cardExtBtn}
+            title={`${product.name} 官方 Wiki（新窗口打开）`}>
+            Wiki ↗
+          </a>
         </div>
       </div>
-    </Link>
+    </div>
   );
 }
 
