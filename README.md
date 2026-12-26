@@ -29,7 +29,7 @@ npm config set registry https://registry.npmmirror.com
 ./start.sh 3100
 ```
 
-然后访问 http://localhost:3100
+然后访问 http://localhost:3100/orange-pi-docs/
 
 > 注意:3000 端口已被本机其他应用占用,请使用其他端口。
 
@@ -45,11 +45,16 @@ npm run build
 
 ## 部署
 
-部署前请先修改 `docusaurus.config.ts` 中的站点配置:
+本站通过 GitHub Actions 自动部署到 GitHub Pages:
 
-- `url` - 站点正式地址
-- `organizationName` / `projectName` - 仓库信息
-- `editUrl` - 「编辑此页」链接地址
+- 仓库:https://github.com/myxxr/orange-pi-docs
+- 站点:https://myxxr.github.io/orange-pi-docs/
+- 工作流:`.github/workflows/deploy.yml`(push 到 main 或手动触发)
+- 仓库 Pages 设置中 Source 需为 **GitHub Actions**
+
+相关配置(`docusaurus.config.ts`):`url`、`baseUrl: '/orange-pi-docs/'`、`organizationName`、`projectName`、`editUrl`。
+
+> 若使用自定义域名,请同步修改 `url` 与 `baseUrl`。
 
 ## 官方资料
 
