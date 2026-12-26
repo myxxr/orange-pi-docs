@@ -12,143 +12,252 @@ export type ProductGroup = {
   label: string;
   description: string;
   products: Product[];
-  /** 子系列(如数字系列下的 Orange Pi 5 / 4 / 3 系列) */
+  /** 子系列(如数字系列下的 Orange Pi 6 / 5 / 4 / 3 系列) */
   children?: ProductGroup[];
 };
 
 /**
  * 产品目录(首页产品卡片与导航系列菜单共用),按系列分组。
- * 数字系列下再分 Orange Pi 5 系列 / 4 系列 / 3 系列。
- * 参数来源:香橙派官网参数页与官方 Wiki,详见各产品页。
+ * 数字系列下再分 Orange Pi 6 / 5 / 4 / 3 系列。
+ * 参数来源:香橙派官网参数页、官方 Wiki 与用户手册,详见各产品页。
  */
 export const PRODUCT_GROUPS: ProductGroup[] = [
   {
     label: '数字系列',
-    description: 'Orange Pi 3 / 4 / 5 系列开发板,按数字系列分组。',
+    description: 'Orange Pi 3 / 4 / 5 / 6 系列开发板,按数字系列分组。',
     products: [],
     children: [
+      {
+        label: 'Orange Pi 6 系列',
+        description: '此芯平台（CD8180 / P1）与 45 TOPS 端侧算力。',
+        products: [
+          {
+            name: 'Orange Pi 6',
+            to: '/docs/products/orangepi-6/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-6.webp',
+            summary: '此芯 12 核平台,45 TOPS 综合算力,双 2.5G 与双 NVMe。',
+          },
+          {
+            name: 'Orange Pi 6 Plus',
+            to: '/docs/products/orangepi-6-plus/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-6-plus.webp',
+            summary: '此芯 12 核平台,最高 64GB LPDDR5,双 5G 网口。',
+          },
+        ],
+      },
       {
         label: 'Orange Pi 5 系列',
         description: 'RK3588 / RK3588S 平台。',
         products: [
-      {
-        name: 'Orange Pi 5 Ultra',
-        to: '/docs/products/orangepi-5-ultra/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5-ultra.png',
-        summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与 HDMI 输入。',
-      },
-      {
-        name: 'Orange Pi 5 Max',
-        to: '/docs/products/orangepi-5-max/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5-max.png',
-        summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与双 HDMI 2.1。',
-      },
-      {
-        name: 'Orange Pi 5 Pro',
-        to: '/docs/products/orangepi-5-pro/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5-pro.png',
-        summary: 'RK3588S 八核,LPDDR5、Wi-Fi 5 与 M.2 NVMe / SATA。',
-      },
-      {
-        name: 'Orange Pi 5 Plus',
-        to: '/docs/products/orangepi-5-plus/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5-plus.png',
-        summary: 'RK3588 八核,双 2.5G 网口、双 HDMI 输出与 HDMI 输入。',
-      },
-      {
-        name: 'Orange Pi 5B',
-        to: '/docs/products/orangepi-5b/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5b.png',
-        summary: 'RK3588S 八核,板载 Wi-Fi 6、eMMC 与千兆网口。',
-      },
-      {
-        name: 'Orange Pi 5',
-        to: '/docs/products/orangepi-5/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-5.png',
-        summary: 'RK3588S 八核,HDMI 2.1 8K 输出,26Pin 扩展口。',
-      },
+          {
+            name: 'Orange Pi 5 Ultra',
+            to: '/docs/products/orangepi-5-ultra/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5-ultra.png',
+            summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与 HDMI 输入。',
+          },
+          {
+            name: 'Orange Pi 5 Max',
+            to: '/docs/products/orangepi-5-max/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5-max.png',
+            summary: 'RK3588 八核,2.5G 网口、Wi-Fi 6E 与双 HDMI 2.1。',
+          },
+          {
+            name: 'Orange Pi 5 Pro',
+            to: '/docs/products/orangepi-5-pro/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5-pro.png',
+            summary: 'RK3588S 八核,LPDDR5、Wi-Fi 5 与 M.2 NVMe / SATA。',
+          },
+          {
+            name: 'Orange Pi 5 Plus',
+            to: '/docs/products/orangepi-5-plus/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5-plus.png',
+            summary: 'RK3588 八核,双 2.5G 网口、双 HDMI 输出与 HDMI 输入。',
+          },
+          {
+            name: 'Orange Pi 5B',
+            to: '/docs/products/orangepi-5b/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5b.png',
+            summary: 'RK3588S 八核,板载 Wi-Fi 6、eMMC 与千兆网口。',
+          },
+          {
+            name: 'Orange Pi 5',
+            to: '/docs/products/orangepi-5/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-5.png',
+            summary: 'RK3588S 八核,HDMI 2.1 8K 输出,26Pin 扩展口。',
+          },
         ],
       },
       {
         label: 'Orange Pi 4 系列',
         description: 'RK3399 / 全志 A733 平台。',
         products: [
-      {
-        name: 'Orange Pi 4A',
-        to: '/docs/products/orangepi-4a/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-4a.jpeg',
-        summary: '全志 T527 八核,2 TOPS NPU,支持 2GB/4GB 内存与 NVMe。',
-      },
-      {
-        name: 'Orange Pi 4 Pro',
-        to: '/docs/products/orangepi-4-pro/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-4-pro.webp',
-        summary: '全志 A733 八核,LPDDR5、Wi-Fi 6 与完整上手指南。',
-      },
-      {
-        name: 'Orange Pi 4 LTS',
-        to: '/docs/products/orangepi-4-lts/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-4-lts.png',
-        summary: 'RK3399/RK3399-T 六核,3GB/4GB 内存,可选 16GB eMMC。',
-      },
-      {
-        name: 'Orange Pi 4B',
-        to: '/docs/products/orangepi-4b/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-4b.png',
-        summary: 'RK3399 六核 + 2.8 TOPS NPU,4GB LPDDR4,16GB eMMC。',
-      },
-      {
-        name: 'Orange Pi 4',
-        to: '/docs/products/orangepi-4/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-4.png',
-        summary: 'RK3399 六核,双通道 4GB LPDDR4,HDMI + DP 输出。',
-      },
+          {
+            name: 'Orange Pi 4A',
+            to: '/docs/products/orangepi-4a/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-4a.jpeg',
+            summary: '全志 T527 八核,2 TOPS NPU,支持 2GB/4GB 内存与 NVMe。',
+          },
+          {
+            name: 'Orange Pi 4 Pro',
+            to: '/docs/products/orangepi-4-pro/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-4-pro.webp',
+            summary: '全志 A733 八核,LPDDR5、Wi-Fi 6 与完整上手指南。',
+          },
+          {
+            name: 'Orange Pi 4 LTS',
+            to: '/docs/products/orangepi-4-lts/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-4-lts.png',
+            summary: 'RK3399/RK3399-T 六核,3GB/4GB 内存,可选 16GB eMMC。',
+          },
+          {
+            name: 'Orange Pi 4B',
+            to: '/docs/products/orangepi-4b/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-4b.png',
+            summary: 'RK3399 六核 + 2.8 TOPS NPU,4GB LPDDR4,16GB eMMC。',
+          },
+          {
+            name: 'Orange Pi 4',
+            to: '/docs/products/orangepi-4/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-4.png',
+            summary: 'RK3399 六核,双通道 4GB LPDDR4,HDMI + DP 输出。',
+          },
         ],
       },
       {
         label: 'Orange Pi 3 系列',
         description: 'RK3566 / S905D3 / 全志 H6 平台。',
         products: [
-      {
-        name: 'Orange Pi 3B',
-        to: '/docs/products/orangepi-3b/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-3b.png',
-        summary: 'RK3566 四核,板载 Wi-Fi 5,40Pin 扩展口。',
-      },
-      {
-        name: 'Orange Pi 3 Plus',
-        to: '/docs/products/orangepi-3-plus/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-3-plus.png',
-        summary: 'S905D3 四核,1.2 TOPS NPU,板载千兆网口。',
-      },
-      {
-        name: 'Orange Pi 3 LTS',
-        to: '/docs/products/orangepi-3-lts/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-3-lts.png',
-        summary: '全志 H6 四核,板载 8GB eMMC、Wi-Fi 5 与千兆网口。',
-      },
-      {
-        name: 'Orange Pi 3',
-        to: '/docs/products/orangepi-3/basics/overview',
-        status: 'ready',
-        image: '/img/products/orangepi-3.png',
-        summary: '全志 H6 四核,PCIe 扩展,板载 Wi-Fi + 蓝牙。',
-      },
+          {
+            name: 'Orange Pi 3B',
+            to: '/docs/products/orangepi-3b/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-3b.png',
+            summary: 'RK3566 四核,板载 Wi-Fi 5,40Pin 扩展口。',
+          },
+          {
+            name: 'Orange Pi 3 Plus',
+            to: '/docs/products/orangepi-3-plus/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-3-plus.png',
+            summary: 'S905D3 四核,1.2 TOPS NPU,板载千兆网口。',
+          },
+          {
+            name: 'Orange Pi 3 LTS',
+            to: '/docs/products/orangepi-3-lts/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-3-lts.png',
+            summary: '全志 H6 四核,板载 8GB eMMC、Wi-Fi 5 与千兆网口。',
+          },
+          {
+            name: 'Orange Pi 3',
+            to: '/docs/products/orangepi-3/basics/overview',
+            status: 'ready',
+            image: '/img/products/orangepi-3.png',
+            summary: '全志 H6 四核,PCIe 扩展,板载 Wi-Fi + 蓝牙。',
+          },
         ],
+      },
+    ],
+  },
+  {
+    label: 'AI 系列',
+    description: '昇腾、鲲鹏、算能与海思平台的 AI 推理及推理解析产品。',
+    products: [
+      {
+        name: 'Orange Pi AI Station',
+        to: '/docs/products/orangepi-ai-station/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-ai-station.webp',
+        summary: '昇腾 310 系列 176 TOPS,16 核 CPU,可独立运行。',
+      },
+      {
+        name: 'Orange Pi AI Studio Pro',
+        to: '/docs/products/orangepi-ai-studio-pro/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-ai-studio-pro.png',
+        summary: 'USB4 外接双芯推理解析卡,352 TOPS,最高 192GB。',
+      },
+      {
+        name: 'Orange Pi AI Studio',
+        to: '/docs/products/orangepi-ai-studio/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-ai-studio.png',
+        summary: 'USB4 外接推理解析卡,单颗 310P,176 TOPS。',
+      },
+      {
+        name: 'Orange Pi AIpro（20T）',
+        to: '/docs/products/orangepi-aipro-20t/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-aipro-20t.webp',
+        summary: '昇腾 20 TOPS,双 2.5G 网口,支持 OpenHarmony。',
+      },
+      {
+        name: 'Orange Pi AIpro（8T）',
+        to: '/docs/products/orangepi-aipro-8t/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-aipro-8t.png',
+        summary: '昇腾 8 TOPS,8/16GB 内存,支持 Ubuntu / openEuler。',
+      },
+      {
+        name: 'Orange Pi Kunpeng Pro',
+        to: '/docs/products/orangepi-kunpeng/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-kunpeng.png',
+        summary: '鲲鹏生态 8 TOPS 开发板,openEuler 原生开发。',
+      },
+      {
+        name: 'Orange Pi O1',
+        to: '/docs/products/orangepi-o1/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-o1.webp',
+        summary: '算能 BM1688,16 TOPS TPU,16 路视频解码与 4G/5G 扩展。',
+      },
+      {
+        name: 'Orange Pi AIFLY',
+        to: '/docs/products/orangepi-aifly/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-aifly.webp',
+        summary: '海思 Hi3403 10.4 TOPS,5.2W 低功耗机载视觉板。',
+      },
+    ],
+  },
+  {
+    label: 'RISC-V 系列',
+    description: 'RISC-V 指令集架构开发板与 RISC-V 网络板。',
+    products: [
+      {
+        name: 'Orange Pi RV2',
+        to: '/docs/products/orangepi-rv2/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-rv2.png',
+        summary: '开芯微 Ky X1 8 核 RISC-V,2 TOPS,双千兆网口。',
+      },
+      {
+        name: 'Orange Pi RV',
+        to: '/docs/products/orangepi-rv/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-rv.png',
+        summary: '昉·惊鸿 JH7110 四核 RISC-V,4× USB3.0 与 NVMe。',
+      },
+      {
+        name: 'Orange Pi R2S',
+        to: '/docs/products/orangepi-r2s/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-r2s.webp',
+        summary: 'Ky X1 RISC-V 四网口软路由板(2×1G + 2×2.5G)。',
       },
     ],
   },
@@ -353,8 +462,15 @@ export const PRODUCT_GROUPS: ProductGroup[] = [
   },
   {
     label: 'IoT 与扩展',
-    description: 'IoT 通信板、AI 加速棒与扩展板。',
+    description: 'IoT 通信板、AI 加速棒、FPGA 扩展板与配件。',
     products: [
+      {
+        name: 'Orange Pi MSOC',
+        to: '/docs/products/orangepi-msoc/basics/overview',
+        status: 'ready',
+        image: '/img/products/orangepi-msoc.png',
+        summary: '高云 GW5AT-138 FPGA 扩展板,搭配 Kunpeng Pro v1.2 使用。',
+      },
       {
         name: 'Orange Pi 4G-IoT',
         to: '/docs/products/orangepi-4g-iot/basics/overview',

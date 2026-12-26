@@ -38,6 +38,11 @@ sidebar_position: 2
 **无线连接**:Orange Pi 5 Plus 主板没有板载 Wi-Fi/蓝牙,需要安装 M.2 E-KEY 无线模块或使用 USB 无线网卡。官方 40Pin 中所有 GPIO 均为 3.3V 电平。
 :::
 
+
+:::note
+**Orange Pi 5 Plus（32GB）版本**：官网开发板列表中还单列了「Orange Pi 5 Plus（32GB）」版本，配备 **32GB LPDDR4X** 内存，并支持 SSD 及 Wi-Fi 6/BT 模块的 M.2 插槽。选购大内存版本时请注意与 4/8/16GB 版本区分。
+:::
+
 :::warning
 **供电**:仅支持 Type-C 5V@4A 供电,供电口不支持 PD 协商。请使用足功率的 5V 电源,不要使用高于 5V 的适配器或电脑 USB 口供电,否则可能损坏开发板。
 :::

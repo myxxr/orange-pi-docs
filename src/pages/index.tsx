@@ -34,10 +34,21 @@ const QUICK_LINKS = [
   },
 ];
 
+function sumGroupProducts(group: (typeof PRODUCT_GROUPS)[number]): number {
+  return group.children && group.children.length
+    ? group.children.reduce((sum, child) => sum + child.products.length, 0)
+    : group.products.length;
+}
+
+const TOTAL_PRODUCTS = PRODUCT_GROUPS.reduce(
+  (sum, group) => sum + sumGroupProducts(group),
+  0,
+);
+
 const STATS = [
-  {value: '47', label: '款开发板'},
-  {value: '350+', label: '篇中文文档'},
-  {value: '8', label: '大产品分类'},
+  {value: String(TOTAL_PRODUCTS), label: '款开发板'},
+  {value: '462', label: '篇中文文档'},
+  {value: String(PRODUCT_GROUPS.length), label: '大产品分类'},
 ];
 
 type Chip = {label: string; href: string; count: number};
@@ -119,7 +130,7 @@ function HomepageHeader() {
           {siteConfig.title}
         </Heading>
         <p className={styles.heroSubtitle}>
-          {siteConfig.tagline}。从开箱上手、镜像烧录到 GPIO、网络与系统开发,提供 47 款型号的结构化中文文档。
+          {siteConfig.tagline}。从开箱上手、镜像烧录到 GPIO、网络与系统开发,提供 {TOTAL_PRODUCTS} 款型号的结构化中文文档。
         </p>
         <div className={styles.heroButtons}>
           <Link
@@ -190,8 +201,29 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="首页"
-      description="香橙派(Orange Pi)开发板使用与开发文档,覆盖 47 款型号,从开箱上手到硬件参考。">
+      description={`香橙派(Orange Pi)开发板使用与开发文档,覆盖 ${TOTAL_PRODUCTS} 款型号,从开箱上手到硬件参考。`}>
       <HomepageHeader />
+      <div className="container">
+        <div className={styles.disclaimer} role="note" aria-label="免责声明">
+          <div className={styles.disclaimerIcon} aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+          </div>
+          <div className={styles.disclaimerBody}>
+            <strong className={styles.disclaimerTitle}>免责声明</strong>
+            <p className={styles.disclaimerText}>
+              本站文档<strong>尚未经过人工全面校对</strong>（部分内容由 AI 辅助整理），内容可能存在错误、遗漏或版本差异。涉及供电电压、引脚定义、镜像烧录等操作时，请务必以香橙派官方手册与实物丝印为准；因参考本站内容造成的硬件损坏或数据损失，请自行评估风险。
+            </p>
+          </div>
+          <Link className={styles.disclaimerQq} to="/docs/community/maker-group">
+            <span className={styles.disclaimerQqLabel}>问题反馈 QQ 群</span>
+            <span className={styles.disclaimerQqNum}>670714485</span>
+          </Link>
+        </div>
+      </div>
       <nav className={styles.chipBar} aria-label="产品系列导航">
         <div className={clsx('container', styles.chipRow)}>
           {SERIES_CHIPS.map((chip) => (

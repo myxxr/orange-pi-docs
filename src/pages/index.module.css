@@ -512,3 +512,117 @@
     font-size: 1.25rem;
   }
 }
+
+/* 首页免责声明横幅 */
+.disclaimer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.25rem auto 0.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(234, 140, 26, 0.45);
+  border-left: 6px solid #ea8c1a;
+  background: linear-gradient(135deg, rgba(255, 247, 230, 0.98), rgba(255, 238, 205, 0.92));
+  box-shadow: 0 6px 24px rgba(234, 140, 26, 0.12);
+  color: #4a2f05;
+}
+
+.disclaimerIcon {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(234, 140, 26, 0.16);
+  color: #d96b00;
+}
+
+.disclaimerIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.disclaimerBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.disclaimerTitle {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #b45309;
+  margin-bottom: 0.2rem;
+}
+
+.disclaimerText {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.disclaimerText strong {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.disclaimerQq {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.1rem;
+  border-radius: 10px;
+  background: #f97316;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.disclaimerQq:hover {
+  background: #ea580c;
+  transform: translateY(-1px);
+}
+
+.disclaimerQqLabel {
+  font-size: 0.75rem;
+  opacity: 0.95;
+}
+
+.disclaimerQqNum {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+[data-theme='dark'] .disclaimer {
+  background: linear-gradient(135deg, rgba(69, 45, 10, 0.85), rgba(52, 35, 12, 0.85));
+  border-color: rgba(234, 140, 26, 0.5);
+  color: #fde68a;
+}
+
+[data-theme='dark'] .disclaimerTitle,
+[data-theme='dark'] .disclaimerText strong {
+  color: #fbbf24;
+}
+
+[data-theme='dark'] .disclaimerIcon {
+  background: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+}
+
+@media screen and (max-width: 768px) {
+  .disclaimer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  .disclaimerQq {
+    width: 100%;
+  }
+}

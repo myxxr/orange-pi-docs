@@ -36,6 +36,11 @@ sidebar_position: 2
 **无线连接**:Orange Pi 5 无板载 Wi-Fi/蓝牙,需要外接官方支持的无线模块。不要按其他型号的网卡配置直接操作。
 :::
 
+
+:::note
+**Orange Pi 5（32GB）版本**：官网开发板列表中另列有「Orange Pi 5（32GB）」版本，内存标注为 **32GB LPDDR4X**。除内存容量外，接口布局与普通版 Orange Pi 5 相同（26Pin、无板载 Wi-Fi）。
+:::
+
 :::warning
 **别接错 Type-C 口**:板上有两个外观相同的 Type-C 接口,只有**右边那个**是电源口,中间那个 Type-C 接口没有供电功能,接错会无法开机。
 :::

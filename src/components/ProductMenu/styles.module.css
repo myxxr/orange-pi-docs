@@ -40,6 +40,8 @@
 
 .panelInner {
   display: flex;
+  flex-wrap: wrap;
+  max-width: 94vw;
   gap: 1.75rem;
   min-width: 560px;
   padding: 1.25rem 1.5rem;

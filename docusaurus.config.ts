@@ -79,6 +79,11 @@ const config: Config = {
         } as any,
         {
           type: 'custom-productMenu',
+          series: 'AI 系列',
+          position: 'right',
+        } as any,
+        {
+          type: 'custom-productMenu',
           series: 'CM 系列',
           position: 'right',
         } as any,
@@ -90,7 +95,7 @@ const config: Config = {
         {
           type: 'custom-productMenu',
           label: '更多系列',
-          series: ['R1 系列', '经典系列', 'IoT 与扩展'],
+          series: ['RISC-V 系列', 'R1 系列', '经典系列', 'IoT 与扩展'],
           position: 'right',
         } as any,
         {

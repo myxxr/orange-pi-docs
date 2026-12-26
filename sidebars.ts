@@ -5,7 +5,7 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 /**
  * 侧边栏配置：
  * - tutorialSidebar：文档主侧边栏（关于 / 快速入门 / 社区 / 硬件参考 / 参考资料）
- * - productsSidebar：产品文档侧边栏，按系列分组（数字系列[Orange Pi 5/4/3 系列] / CM 系列 / Zero 系列 / R1 系列 / 经典系列 / IoT 与扩展）
+ * - productsSidebar：产品文档侧边栏，数字系列下设 Orange Pi 6/5/4/3 系列子组，其余按 AI / RISC-V / CM / Zero / R1 / 经典 / IoT 与扩展分组
  *
  * 产品文档通过顶部系列菜单进入，各自独立于「硬件参考」。
  */
@@ -61,6 +61,53 @@ const sidebars: SidebarsConfig = {
       label: '数字系列',
       collapsed: false,
       items: [
+      {
+        type: 'category',
+        label: 'Orange Pi 6 系列',
+        collapsed: true,
+        items: [
+          {
+            type: 'category',
+            label: 'Orange Pi 6',
+            link: {type: 'doc', id: 'products/orangepi-6/basics/overview'},
+            collapsed: true,
+            items: [
+              {
+                type: 'category',
+                label: '基本特性',
+                collapsed: true,
+                items: ['products/orangepi-6/basics/hardware-specs'],
+              },
+              {
+                type: 'category',
+                label: '使用指南',
+                collapsed: true,
+                items: ['products/orangepi-6/guide/quick-start', 'products/orangepi-6/guide/storage-flashing', 'products/orangepi-6/guide/gpio', 'products/orangepi-6/guide/network', 'products/orangepi-6/guide/power', 'products/orangepi-6/guide/os-notes'],
+              },
+            ],
+          },
+          {
+            type: 'category',
+            label: 'Orange Pi 6 Plus',
+            link: {type: 'doc', id: 'products/orangepi-6-plus/basics/overview'},
+            collapsed: true,
+            items: [
+              {
+                type: 'category',
+                label: '基本特性',
+                collapsed: true,
+                items: ['products/orangepi-6-plus/basics/hardware-specs'],
+              },
+              {
+                type: 'category',
+                label: '使用指南',
+                collapsed: true,
+                items: ['products/orangepi-6-plus/guide/quick-start', 'products/orangepi-6-plus/guide/storage', 'products/orangepi-6-plus/guide/gpio', 'products/orangepi-6-plus/guide/network', 'products/orangepi-6-plus/guide/power-battery', 'products/orangepi-6-plus/guide/display-io'],
+              },
+            ],
+          }
+        ],
+      },
       {
         type: 'category',
         label: 'Orange Pi 5 系列',
@@ -382,6 +429,240 @@ const sidebars: SidebarsConfig = {
           }
         ],
       }
+      ],
+    },
+    {
+      type: 'category',
+      label: 'AI 系列',
+      collapsed: false,
+      items: [
+        {
+          type: 'category',
+          label: 'Orange Pi AI Station',
+          link: {type: 'doc', id: 'products/orangepi-ai-station/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-ai-station/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-ai-station/guide/quick-start', 'products/orangepi-ai-station/guide/storage-flashing', 'products/orangepi-ai-station/guide/serial-console', 'products/orangepi-ai-station/guide/gpio', 'products/orangepi-ai-station/guide/network', 'products/orangepi-ai-station/guide/power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi AI Studio Pro',
+          link: {type: 'doc', id: 'products/orangepi-ai-studio-pro/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-ai-studio-pro/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-ai-studio-pro/guide/quick-start', 'products/orangepi-ai-studio-pro/guide/host-system', 'products/orangepi-ai-studio-pro/guide/driver-setup', 'products/orangepi-ai-studio-pro/guide/npu-monitoring', 'products/orangepi-ai-studio-pro/guide/inference', 'products/orangepi-ai-studio-pro/guide/troubleshooting'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi AI Studio',
+          link: {type: 'doc', id: 'products/orangepi-ai-studio/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-ai-studio/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-ai-studio/guide/quick-start', 'products/orangepi-ai-studio/guide/host-system', 'products/orangepi-ai-studio/guide/driver-setup', 'products/orangepi-ai-studio/guide/npu-monitoring', 'products/orangepi-ai-studio/guide/inference', 'products/orangepi-ai-studio/guide/troubleshooting'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi AIpro（20T）',
+          link: {type: 'doc', id: 'products/orangepi-aipro-20t/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-aipro-20t/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-aipro-20t/guide/quick-start', 'products/orangepi-aipro-20t/guide/flashing', 'products/orangepi-aipro-20t/guide/firmware-openharmony', 'products/orangepi-aipro-20t/guide/serial-console', 'products/orangepi-aipro-20t/guide/gpio', 'products/orangepi-aipro-20t/guide/network-power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi AIpro（8T）',
+          link: {type: 'doc', id: 'products/orangepi-aipro-8t/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-aipro-8t/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-aipro-8t/guide/quick-start', 'products/orangepi-aipro-8t/guide/flashing', 'products/orangepi-aipro-8t/guide/serial-console', 'products/orangepi-aipro-8t/guide/gpio', 'products/orangepi-aipro-8t/guide/ai-development', 'products/orangepi-aipro-8t/guide/power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi Kunpeng Pro',
+          link: {type: 'doc', id: 'products/orangepi-kunpeng/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-kunpeng/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-kunpeng/guide/quick-start', 'products/orangepi-kunpeng/guide/flashing', 'products/orangepi-kunpeng/guide/serial-console', 'products/orangepi-kunpeng/guide/gpio', 'products/orangepi-kunpeng/guide/network', 'products/orangepi-kunpeng/guide/power-version'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi O1',
+          link: {type: 'doc', id: 'products/orangepi-o1/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-o1/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-o1/guide/quick-start', 'products/orangepi-o1/guide/storage', 'products/orangepi-o1/guide/gpio', 'products/orangepi-o1/guide/network-4g5g', 'products/orangepi-o1/guide/tpu-ai', 'products/orangepi-o1/guide/power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi AIFLY',
+          link: {type: 'doc', id: 'products/orangepi-aifly/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-aifly/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-aifly/guide/quick-start', 'products/orangepi-aifly/guide/vision-ai', 'products/orangepi-aifly/guide/storage', 'products/orangepi-aifly/guide/gpio', 'products/orangepi-aifly/guide/network', 'products/orangepi-aifly/guide/power'],
+            },
+          ],
+        }
+      ],
+    },
+    {
+      type: 'category',
+      label: 'RISC-V 系列',
+      collapsed: false,
+      items: [
+        {
+          type: 'category',
+          label: 'Orange Pi RV2',
+          link: {type: 'doc', id: 'products/orangepi-rv2/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-rv2/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-rv2/guide/quick-start', 'products/orangepi-rv2/guide/flashing', 'products/orangepi-rv2/guide/serial-console', 'products/orangepi-rv2/guide/gpio', 'products/orangepi-rv2/guide/network', 'products/orangepi-rv2/guide/power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi RV',
+          link: {type: 'doc', id: 'products/orangepi-rv/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-rv/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-rv/guide/quick-start', 'products/orangepi-rv/guide/flashing', 'products/orangepi-rv/guide/serial-console', 'products/orangepi-rv/guide/gpio', 'products/orangepi-rv/guide/network', 'products/orangepi-rv/guide/power'],
+            },
+          ],
+        },
+        {
+          type: 'category',
+          label: 'Orange Pi R2S',
+          link: {type: 'doc', id: 'products/orangepi-r2s/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-r2s/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-r2s/guide/quick-start', 'products/orangepi-r2s/guide/flashing', 'products/orangepi-r2s/guide/serial-console', 'products/orangepi-r2s/guide/network', 'products/orangepi-r2s/guide/ports-buttons', 'products/orangepi-r2s/guide/power'],
+            },
+          ],
+        }
       ],
     },
     {
@@ -917,6 +1198,26 @@ const sidebars: SidebarsConfig = {
       label: 'IoT 与扩展',
       collapsed: false,
       items: [
+        {
+          type: 'category',
+          label: 'Orange Pi MSOC',
+          link: {type: 'doc', id: 'products/orangepi-msoc/basics/overview'},
+          collapsed: true,
+          items: [
+            {
+              type: 'category',
+              label: '基本特性',
+              collapsed: true,
+              items: ['products/orangepi-msoc/basics/hardware-specs'],
+            },
+            {
+              type: 'category',
+              label: '使用指南',
+              collapsed: true,
+              items: ['products/orangepi-msoc/guide/quick-start', 'products/orangepi-msoc/guide/gowin-ide', 'products/orangepi-msoc/guide/bitstream', 'products/orangepi-msoc/guide/pinout', 'products/orangepi-msoc/guide/peripherals', 'products/orangepi-msoc/guide/power-heat'],
+            },
+          ],
+        },
         {
           type: 'category',
           label: 'Orange Pi 4G-IoT',

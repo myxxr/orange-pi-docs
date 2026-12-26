@@ -36,6 +36,11 @@ sidebar_position: 2
 **无线连接**:板载 Wi-Fi 6 + BT 5.3,无需额外模块。
 :::
 
+
+:::note
+**Orange Pi 5B（32GB）版本**：官网开发板列表中另列有「Orange Pi 5B（32GB）」版本，配备 **32GB LPDDR4X** 内存，保留板载 Wi-Fi 6 + BT 5.3 与板载 eMMC 配置。
+:::
+
 :::warning
 **供电**:仅支持 Type-C 5V@4A 供电,供电口不支持 PD 协商;不要使用高于 5V 的适配器或电脑 USB 口供电。
 :::
