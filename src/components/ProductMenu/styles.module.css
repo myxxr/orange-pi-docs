@@ -23,9 +23,14 @@
   white-space: nowrap;
 }
 
-.trigger:hover,
-.triggerOpen {
+.trigger:hover {
   background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-primary);
+}
+
+.triggerOpen,
+.triggerOpen:hover {
+  background: rgba(249, 115, 22, 0.11);
   color: var(--ifm-color-primary);
 }
 
@@ -52,56 +57,68 @@
   z-index: calc(var(--ifm-z-index-fixed, 200) + 20);
 }
 
-.panelCompact {
-  min-width: 236px;
-}
-
-.panelMega {
-  width: max-content;
-}
-
 .panelInner {
   background: var(--ifm-background-surface-color);
   border: 1px solid var(--ifm-color-emphasis-200);
   border-radius: 14px;
-  box-shadow: 0 16px 42px rgba(15, 23, 20, 0.14), 0 4px 12px rgba(15, 23, 20, 0.06);
+  box-shadow: 0 16px 40px rgba(15, 23, 20, 0.13), 0 4px 12px rgba(15, 23, 20, 0.06);
   color: var(--ifm-font-color-base);
 }
 
+/* 单系列紧凑面板 */
 .panelSingle {
-  display: flex;
-  flex-direction: column;
-  min-width: 236px;
-  padding: 0.55rem;
+  padding: 0.65rem;
+  min-width: 232px;
 }
 
-.listWrap {
+.compactHead {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.1rem 0.6rem 0.5rem;
+  margin-bottom: 0.35rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-100);
 }
 
-.panelInner:not(.panelSingle) {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
+.compactTitle {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ifm-color-content-secondary);
 }
 
+.compactCount {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  background: rgba(249, 115, 22, 0.1);
+  padding: 0.08rem 0.5rem;
+  border-radius: 999px;
+}
+
+.grid2 {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(136px, 1fr));
+  column-gap: 4px;
+  row-gap: 2px;
+}
+
+/* 多系列宽面板：列宽固定均衡，不拉到屏幕边缘 */
 .columnsRow {
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
-  gap: 1.5rem;
-  padding: 1.15rem 1.35rem 1rem;
+  gap: 1.15rem;
+  padding: 1rem 1.15rem 1.05rem;
 }
 
 .column {
-  min-width: 150px;
-  flex: 0 0 auto;
+  width: 174px;
+  flex: 0 0 174px;
 }
 
 .groupHead {
-  margin-bottom: 0.5rem;
-  padding: 0 0.5rem;
+  margin-bottom: 0.45rem;
+  padding: 0 0.6rem;
 }
 
 .groupLabel {
@@ -116,7 +133,6 @@
   line-height: 1.45;
   color: var(--ifm-color-content-secondary);
   margin-top: 0.2rem;
-  max-width: 190px;
 }
 
 .list {
@@ -132,17 +148,18 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.65rem;
-  padding: 0.42rem 0.65rem;
-  border-radius: 8px;
+  gap: 0.5rem;
+  padding: 0.36rem 0.6rem;
+  border-radius: 7px;
   color: var(--ifm-font-color-base);
   text-decoration: none;
-  font-size: 0.87rem;
+  font-size: 0.86rem;
+  line-height: 1.4;
   transition: background 0.14s ease, color 0.14s ease;
 }
 
 .item:hover {
-  background: rgba(249, 115, 22, 0.09);
+  background: rgba(249, 115, 22, 0.1);
   color: var(--ifm-color-primary);
   text-decoration: none;
 }
@@ -162,41 +179,6 @@
   color: var(--ifm-color-warning-contrast-foreground);
 }
 
-.panelFooter {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.65rem 1.35rem;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
-  background: var(--ifm-color-emphasis-100);
-  border-radius: 0 0 14px 14px;
-}
-
-.footerHint {
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--ifm-color-content-secondary);
-}
-
-.footerLinks {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-}
-
-.footerLink {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--ifm-color-content-secondary);
-  text-decoration: none;
-}
-
-.footerLink:hover {
-  color: var(--ifm-color-primary);
-  text-decoration: none;
-}
-
 @media (max-width: 996px) {
   .wrapper {
     width: 100%;
@@ -212,9 +194,7 @@
     border-radius: 6px;
   }
 
-  .panel,
-  .panelCompact,
-  .panelMega {
+  .panel {
     position: static;
     transform: none !important;
     width: 100%;
@@ -222,34 +202,24 @@
     max-height: none;
   }
 
-  .panelSingle {
-    min-width: 0;
+  .panelInner {
     box-shadow: none;
     border-radius: 0 0 8px 8px;
     border-top: none;
   }
 
-  .panelInner:not(.panelSingle) {
-    box-shadow: none;
-    border-radius: 0 0 8px 8px;
-    border-top: none;
+  .grid2 {
+    grid-template-columns: 1fr !important;
   }
 
   .columnsRow {
     flex-direction: column;
-    flex-wrap: nowrap;
     gap: 0.85rem;
     padding: 0.75rem 0.5rem;
   }
 
   .column {
-    min-width: 0;
-  }
-
-  .panelFooter {
-    border-radius: 0 0 8px 8px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4rem;
+    width: 100%;
+    flex: auto;
   }
 }

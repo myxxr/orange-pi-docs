@@ -38,6 +38,7 @@ export default function ProductMenu({series, label}: ProductMenuProps) {
   const isNested = matchedGroups.some((group) => group.children && group.children.length);
   const isSingle = typeof series === 'string';
   const compact = isSingle && !isNested;
+  const isLongCompact = compact && (columns[0]?.products.length ?? 0) > 4;
 
   const clearCloseTimer = () => {
     if (closeTimer.current) {
@@ -124,55 +125,57 @@ export default function ProductMenu({series, label}: ProductMenuProps) {
       {open && (
         <div
           ref={panelRef}
-          className={clsx(styles.panel, compact ? styles.panelCompact : styles.panelMega)}
+          className={styles.panel}
           style={shiftX ? {transform: `translateX(${shiftX}px)`} : undefined}
           role="menu">
           <div className={clsx(styles.panelInner, compact && styles.panelSingle)}>
-            <div className={compact ? styles.listWrap : styles.columnsRow}>
-              {columns.map((column) => (
-                <div key={column.label} className={styles.column}>
-                  {!compact && (
+            {compact ? (
+              <div>
+                <div className={styles.compactHead}>
+                  <span className={styles.compactTitle}>{label ?? (typeof series === 'string' ? series : '产品')}</span>
+                  <span className={styles.compactCount}>{columns[0]?.products.length ?? 0} 款</span>
+                </div>
+                <ul className={clsx(styles.list, isLongCompact && styles.grid2)}>
+                  {columns[0]?.products.map((product) => (
+                    <li key={product.name}>
+                      <Link
+                        className={styles.item}
+                        to={product.to}
+                        onClick={() => setOpen(false)}>
+                        <span className={styles.itemName}>{product.name}</span>
+                        {product.status !== 'ready' && (
+                          <span className={styles.badgeWip}>待完善</span>
+                        )}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : (
+              <div className={styles.columnsRow}>
+                {columns.map((column) => (
+                  <div key={column.label} className={styles.column}>
                     <div className={styles.groupHead}>
                       <div className={styles.groupLabel}>{column.label}</div>
                       <div className={styles.groupDesc}>{column.description}</div>
                     </div>
-                  )}
-                  <ul className={styles.list}>
-                    {column.products.map((product) => (
-                      <li key={product.name}>
-                        <Link
-                          className={styles.item}
-                          to={product.to}
-                          onClick={() => setOpen(false)}>
-                          <span className={styles.itemName}>{product.name}</span>
-                          {product.status !== 'ready' && (
-                            <span className={styles.badgeWip}>待完善</span>
-                          )}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-            {!compact && (
-              <div className={styles.panelFooter}>
-                <span className={styles.footerHint}>更多资源</span>
-                <div className={styles.footerLinks}>
-                  <Link to="/docs/community/maker-group" onClick={() => setOpen(false)} className={styles.footerLink}>
-                    创客交流群
-                  </Link>
-                  <Link to="/docs/about" onClick={() => setOpen(false)} className={styles.footerLink}>
-                    关于本站
-                  </Link>
-                  <a
-                    href="http://www.orangepi.cn/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={styles.footerLink}>
-                    香橙派官网 ↗
-                  </a>
-                </div>
+                    <ul className={styles.list}>
+                      {column.products.map((product) => (
+                        <li key={product.name}>
+                          <Link
+                            className={styles.item}
+                            to={product.to}
+                            onClick={() => setOpen(false)}>
+                            <span className={styles.itemName}>{product.name}</span>
+                            {product.status !== 'ready' && (
+                              <span className={styles.badgeWip}>待完善</span>
+                            )}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             )}
           </div>
