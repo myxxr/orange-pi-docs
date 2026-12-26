@@ -22,3 +22,5 @@ yarn-error.log*
 
 # deployment archive
 build.tar.gz
+build-gh.tar.gz
+build-custom-base.tar.gz
