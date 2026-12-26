@@ -1,126 +1,514 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * 首页样式(美化版):品牌橙 + 深绿 Hero、数据统计、系列快捷导航、卡片化产品展示。
+ * 使用 Infima CSS 变量以适配亮色 / 暗色模式。
  */
 
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+/* ---------- Hero ---------- */
+.hero {
   position: relative;
   overflow: hidden;
+  padding: 5.5rem 0 4.25rem;
+  text-align: center;
+  color: #f4fbf7;
+  background:
+    radial-gradient(1100px 480px at 88% -12%, rgba(255, 122, 24, 0.38), transparent 62%),
+    radial-gradient(820px 420px at 6% 112%, rgba(37, 194, 160, 0.24), transparent 60%),
+    linear-gradient(135deg, #0e1f18 0%, #143326 52%, #1a4231 100%);
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.heroGlow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 0%, transparent 72%);
 }
 
-.buttons {
+.heroInner {
+  position: relative;
+  z-index: 1;
   display: flex;
+  flex-direction: column;
   align-items: center;
+}
+
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.95rem;
+  margin-bottom: 1.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #ffd9b8;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+
+.heroBadge::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff8a2b;
+  box-shadow: 0 0 0 4px rgba(255, 138, 43, 0.25);
+}
+
+.heroTitle {
+  margin-bottom: 0.75rem;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+
+.heroSubtitle {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: rgba(232, 246, 238, 0.82);
+}
+
+.heroButtons {
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 0.75rem;
-  flex-wrap: wrap;
+  margin-bottom: 2.6rem;
 }
 
+.btnPrimary {
+  padding: 0.8rem 1.7rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #ff8a2b, #ff6a00);
+  border: none;
+  box-shadow: 0 12px 26px -10px rgba(255, 106, 0, 0.75);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btnPrimary:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #ff9a3c, #ff7a18);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 30px -10px rgba(255, 106, 0, 0.85);
+}
+
+.btnGhost {
+  padding: 0.8rem 1.7rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(6px);
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.btnGhost:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+.stats {
+  display: flex;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+}
+
+.stat {
+  min-width: 132px;
+  padding: 1rem 2rem;
+}
+
+.stat + .stat {
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.statValue {
+  font-size: 1.7rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffb066;
+}
+
+.statLabel {
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  color: rgba(232, 246, 238, 0.75);
+}
+
+/* ---------- 系列快捷导航 ---------- */
+.chipBar {
+  position: sticky;
+  top: var(--ifm-navbar-height);
+  z-index: 20;
+  background: var(--ifm-background-color);
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.chipRow {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.7rem 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chipRow::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ifm-font-color-base);
+  white-space: nowrap;
+  text-decoration: none;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 999px;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.chip:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-1px);
+}
+
+.chipCount {
+  padding: 0.05rem 0.42rem;
+  font-size: 0.72rem;
+  color: var(--ifm-color-emphasis-800);
+  background: var(--ifm-color-emphasis-200);
+  border-radius: 999px;
+}
+
+/* ---------- 产品分组 ---------- */
 .productSection {
-  padding: 2.5rem 0 0.5rem;
+  padding: 3.25rem 0 1.25rem;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 72px);
 }
 
-.quickSection {
-  padding: 2rem 0 3.5rem;
+.productSectionAlt {
+  background: var(--ifm-color-emphasis-100);
+}
+
+[data-theme='dark'] .productSectionAlt {
+  background: rgba(255, 255, 255, 0.025);
 }
 
 .sectionHeader {
+  margin-bottom: 2rem;
   text-align: center;
-  margin-bottom: 1.5rem;
 }
 
-.sectionHeader h2 {
-  margin-bottom: 0.35rem;
+.sectionEyebrow {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #e0620a;
+}
+
+[data-theme='dark'] .sectionEyebrow {
+  color: #ffb066;
+}
+
+.sectionTitle {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 800;
 }
 
 .sectionDesc {
-  color: var(--ifm-color-emphasis-700);
+  max-width: 680px;
   margin: 0 auto;
-  max-width: 720px;
+  color: var(--ifm-color-emphasis-700);
 }
 
-.productCard,
-.quickCard {
+.subSection {
+  margin-top: 2.25rem;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 72px);
+}
+
+.subSection:first-of-type {
+  margin-top: 0;
+}
+
+.subHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-left: 0.9rem;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid #ff7a18;
+}
+
+.subTitleWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.subTitle {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.subDesc {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.countPill {
+  padding: 0.1rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #e0620a;
+  background: rgba(255, 122, 24, 0.12);
+  border-radius: 999px;
+}
+
+[data-theme='dark'] .countPill {
+  color: #ffb066;
+  background: rgba(255, 138, 43, 0.18);
+}
+
+/* ---------- 产品卡片 ---------- */
+.productCard {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding: 1.25rem;
-  margin-bottom: 1rem;
-  border: 1px solid var(--ifm-color-emphasis-200);
-  border-radius: 14px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
   background: var(--ifm-background-surface-color);
-  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 16px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.productCard:hover,
-.quickCard:hover {
-  border-color: var(--ifm-color-primary);
-  box-shadow: var(--ifm-global-shadow-lw);
+.productCard:hover {
+  color: inherit;
+  text-decoration: none;
+  border-color: rgba(255, 122, 24, 0.55);
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px -18px rgba(15, 60, 40, 0.35);
+}
+
+[data-theme='dark'] .productCard:hover {
+  box-shadow: 0 18px 38px -18px rgba(0, 0, 0, 0.75);
+}
+
+.productMedia {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 172px;
+  padding: 1rem 1.25rem 0;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(255, 122, 24, 0.1), transparent 65%),
+    linear-gradient(180deg, var(--ifm-color-emphasis-100), transparent);
+}
+
+[data-theme='dark'] .productMedia {
+  background:
+    radial-gradient(circle at 50% 30%, rgba(255, 138, 43, 0.12), transparent 65%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent);
 }
 
 .productImage {
   display: block;
   width: 100%;
-  height: 150px;
+  height: 100%;
   object-fit: contain;
-  margin-bottom: 0.75rem;
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.18));
+  transition: transform 0.25s ease;
 }
 
-.cardTop {
-  margin-bottom: 0.5rem;
+.productCard:hover .productImage {
+  transform: scale(1.05);
+}
+
+.productBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1rem 1.25rem 1.15rem;
 }
 
 .productName {
-  font-size: 1.15rem;
   margin-bottom: 0.4rem;
+  font-size: 1.12rem;
+  font-weight: 700;
 }
 
 .productSummary {
-  color: var(--ifm-color-emphasis-700);
   flex: 1;
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--ifm-color-emphasis-700);
 }
 
-.cardActions {
-  margin-top: auto;
+.productMore {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
 }
 
-.badgeReady,
+.productCard:hover .productMore {
+  color: #ff7a18;
+}
+
 .badgeWip {
-  display: inline-block;
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  padding: 0.1rem 0.6rem;
   font-size: 0.75rem;
   line-height: 1.5;
-  padding: 0.1rem 0.6rem;
+  color: var(--ifm-color-warning-contrast-foreground);
+  background: var(--ifm-color-warning-contrast-background);
   border-radius: 999px;
 }
 
-.badgeReady {
-  background: var(--ifm-color-success-contrast-background);
-  color: var(--ifm-color-success-contrast-foreground);
+/* ---------- 快速入口 ---------- */
+.quickSection {
+  padding: 3rem 0 4.25rem;
 }
 
-.badgeWip {
-  background: var(--ifm-color-warning-contrast-background);
-  color: var(--ifm-color-warning-contrast-foreground);
-}
-
-.subSection {
-  margin-bottom: 2rem;
-}
-
-.subHeader {
-  text-align: center;
+.quickCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  padding: 1.5rem;
   margin-bottom: 1rem;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 16px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-.subHeader h3 {
-  margin-bottom: 0.25rem;
+.quickCard:hover {
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-3px);
+  box-shadow: var(--ifm-global-shadow-lw);
+}
+
+.quickIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 0.9rem;
+  color: #e0620a;
+  background: rgba(255, 122, 24, 0.12);
+  border-radius: 12px;
+}
+
+[data-theme='dark'] .quickIcon {
+  color: #ffb066;
+  background: rgba(255, 138, 43, 0.16);
+}
+
+.quickIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.quickTitle {
+  margin-bottom: 0.45rem;
+  font-size: 1.1rem;
+}
+
+.quickLink {
+  margin-top: auto;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+.quickLink:hover {
+  color: #ff7a18;
+  text-decoration: none;
+}
+
+/* ---------- 响应式 ---------- */
+@media screen and (max-width: 996px) {
+  .hero {
+    padding: 3.5rem 0 3rem;
+  }
+
+  .stat {
+    min-width: 104px;
+    padding: 0.85rem 1.25rem;
+  }
+
+  .statValue {
+    font-size: 1.45rem;
+  }
+
+  .subHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .hero {
+    padding: 2.75rem 0 2.5rem;
+  }
+
+  .heroButtons {
+    width: 100%;
+  }
+
+  .heroButtons a {
+    flex: 1 1 auto;
+  }
+
+  .stats {
+    width: 100%;
+  }
+
+  .stat {
+    flex: 1;
+    min-width: 0;
+    padding: 0.75rem 0.5rem;
+  }
+
+  .statValue {
+    font-size: 1.25rem;
+  }
 }
