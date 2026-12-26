@@ -28,3 +28,21 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+
+/* 页脚非官方声明 */
+.footer__copyright .footer-nonofficial {
+  max-width: 880px;
+  margin: 0 auto 0.75rem;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.83rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+}
+
+.footer__copyright .footer-nonofficial strong {
+  color: #ffb26b;
+}
