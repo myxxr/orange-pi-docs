@@ -19,3 +19,6 @@ yarn-error.log*
 # local workspace / tool artifacts
 .workbuddy/
 *.miora
+
+# deployment archive
+build.tar.gz

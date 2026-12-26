@@ -133,7 +133,6 @@ export default function ProductMenu({series, label}: ProductMenuProps) {
               <div>
                 <div className={styles.compactHead}>
                   <span className={styles.compactTitle}>{label ?? (typeof series === 'string' ? series : '产品')}</span>
-                  <span className={styles.compactCount}>{columns[0]?.products.length ?? 0} 款</span>
                 </div>
                 <ul className={clsx(styles.list, isLongCompact && styles.grid2)}>
                   {columns[0]?.products.map((product) => (

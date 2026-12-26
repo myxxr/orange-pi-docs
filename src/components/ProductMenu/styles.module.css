@@ -86,15 +86,6 @@
   color: var(--ifm-color-content-secondary);
 }
 
-.compactCount {
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--ifm-color-primary);
-  background: rgba(249, 115, 22, 0.1);
-  padding: 0.08rem 0.5rem;
-  border-radius: 999px;
-}
-
 .grid2 {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(136px, 1fr));
