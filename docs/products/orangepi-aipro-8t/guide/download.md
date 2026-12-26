@@ -9,58 +9,33 @@ sidebar_position: 7
 
 本文汇总 **Orange Pi AIpro（8T）** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi AIpro（8T）**（4 核 64 位处理器 + AI 处理器）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 系统镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1aJhlo0E5Su0o8KrADic1OdcK4DENNkrK?usp=sharing) |
-| openEuler 镜像（openeuler） | [Google Drive](https://drive.google.com/drive/folders/1-EZxa5y4vH47flbLPFSZ28lPGOtiMH6v?usp=sharing) |
-
-### 官方资料与工具（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| 外壳及散热器安装资料（Installation information for shell and radiator） | [Google Drive](https://drive.google.com/drive/folders/1HudcTemXu_s1SJ8JnjEvaNOl1pwAwi6H?usp=sharing) |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1HeVEDG9Yp6oUU-TjDpPEQ-fq-7oJYcPJ?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1Y7dyeMU3GE9YrGqvKOt9k0GdekE8Uq7D/view?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1A5twfEHXHBrmsM5Vr7-GJYYEZNBfx9aK?usp=sharing) |
-| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/1uYLd2HgFcup-y5UpMEXLATNFfv_vtlh0/view?usp=sharing) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi AIpro（8T） 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1csbugZiKsuL_NHCOmyi1BA?pwd=ma6z) | `ma6z` |
-| openeuler镜像 | [百度网盘](https://pan.baidu.com/s/1m932mWh82ShJnSaVuh1ipA?pwd=is63) | `is63` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1csbugZiKsuL_NHCOmyi1BA?pwd=ma6z) | `ma6z` | [Google Drive](https://drive.google.com/drive/folders/1aJhlo0E5Su0o8KrADic1OdcK4DENNkrK?usp=sharing) |
+| openeuler镜像 | [百度网盘](https://pan.baidu.com/s/1m932mWh82ShJnSaVuh1ipA?pwd=is63) | `is63` | [Google Drive](https://drive.google.com/drive/folders/1-EZxa5y4vH47flbLPFSZ28lPGOtiMH6v?usp=sharing) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi AIpro（8T） 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 外壳及散热器安装资料 | [百度网盘](https://pan.baidu.com/s/1BK3AS5mhrUntJKegU0NMqg?pwd=87ne) | `87ne` |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1Jho73pw91r5GJD2KijY45Q?pwd=3xuz) | `3xuz` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1clOIklNzsHSigsrZzeWWMA?pwd=va56) | `va56` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/15tVnYKyeRQd9Ora38Q9orw?pwd=xe5p) | `xe5p` |
-| 机械图 | [百度网盘](https://pan.baidu.com/s/1vp9RHJQa6WOckskJhc2JAw?pwd=ydq5) | `ydq5` |
-| Linux 源码 | [百度网盘](https://pan.baidu.com/s/16ee2y0N0g79vWXLzWKvC2A?pwd=rth7) | `rth7` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 外壳及散热器安装资料 | [百度网盘](https://pan.baidu.com/s/1BK3AS5mhrUntJKegU0NMqg?pwd=87ne) | `87ne` | [Google Drive](https://drive.google.com/drive/folders/1HudcTemXu_s1SJ8JnjEvaNOl1pwAwi6H?usp=sharing) |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1Jho73pw91r5GJD2KijY45Q?pwd=3xuz) | `3xuz` | [Google Drive](https://drive.google.com/drive/folders/1A5twfEHXHBrmsM5Vr7-GJYYEZNBfx9aK?usp=sharing) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1clOIklNzsHSigsrZzeWWMA?pwd=va56) | `va56` | [Google Drive](https://drive.google.com/drive/folders/1HeVEDG9Yp6oUU-TjDpPEQ-fq-7oJYcPJ?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/15tVnYKyeRQd9Ora38Q9orw?pwd=xe5p) | `xe5p` | [Google Drive](https://drive.google.com/file/d/1Y7dyeMU3GE9YrGqvKOt9k0GdekE8Uq7D/view?usp=sharing) |
+| 机械图 | [百度网盘](https://pan.baidu.com/s/1vp9RHJQa6WOckskJhc2JAw?pwd=ydq5) | `ydq5` | [Google Drive](https://drive.google.com/file/d/1uYLd2HgFcup-y5UpMEXLATNFfv_vtlh0/view?usp=sharing) |
+| Linux 源码 | [百度网盘](https://pan.baidu.com/s/16ee2y0N0g79vWXLzWKvC2A?pwd=rth7) | `rth7` | — |
 
 ## 系统怎么选
 

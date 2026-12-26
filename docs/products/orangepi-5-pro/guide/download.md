@@ -9,75 +9,46 @@ sidebar_position: 15
 
 本文汇总 **Orange Pi 5 Pro** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 5 Pro**（Rockchip RK3588S）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 系统镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| OpenWRT 镜像（OpenWRT Image） | [Google Drive](https://drive.google.com/drive/folders/1u-NGIehfgSPRN74YRtHDMxZWHFODyrrd?usp=sharing) |
-| Orange Pi OS (Arch) | [Google Drive](https://drive.google.com/drive/folders/1MADshGYBZWTPIeDg7XofnZZidyBbGOaB?usp=sharing) |
-| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1tbhUMYw5eewfg-ZYyB1gjLALDoq3QpGR?usp=sharing) |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/11tj_ivEBwvJx4vdNtK91YQeGOKDC4JNy?usp=sharing) |
-| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1KnmBQ3Z0M_5snRC24LjhKb8_tKbcfOkw?usp=sharing) |
-| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/drive/folders/1iguSxkAL88nT8hkZsyp21FDiSQjj4Oe8?usp=sharing) |
-| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1d9Lecq4-Tl6H6-MFaDSOHNuxZooGK_Zw?usp=sharing) |
-
-### 官方资料与工具（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1j3gmf31XBuKPBeNIQOqqh9X_7SFCOv0s?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1qs1DratHuh7C6J6MEtQIwUsiSrg8qgTi/view?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1S9a9BTJJIzAeYbIFPSE5e0tgfU5kw4Vp?usp=sharing) |
-| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/10j5W9Dki9KfirN4JE5pp6X2RujavGOyS/view?usp=sharing) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi 5 Pro 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1CjcZpGU_eKt7NyEQD11wpg?pwd=w56e) | `w56e` |
-| Orange Pi OS (Arch) | [百度网盘](https://pan.baidu.com/s/1aX6vOxout9rRde5AhoEI6g?pwd=k3kk) | `k3kk` |
-| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1xV_hERwSXcDBBhacXYBZrQ?pwd=8iju) | `8iju` |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1-21e0zyUJxUiTsZ3A76j7A?pwd=7n43) | `7n43` |
-| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1c4K8O6keQrWacTQMJOcvQg?pwd=4pei) | `4pei` |
-| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1tJtqZvzhf9NO6l54eU8yTg?pwd=k6d6) | `k6d6` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1CjcZpGU_eKt7NyEQD11wpg?pwd=w56e) | `w56e` | [Google Drive](https://drive.google.com/drive/folders/1u-NGIehfgSPRN74YRtHDMxZWHFODyrrd?usp=sharing) |
+| Orange Pi OS (Arch) | [百度网盘](https://pan.baidu.com/s/1aX6vOxout9rRde5AhoEI6g?pwd=k3kk) | `k3kk` | [Google Drive](https://drive.google.com/drive/folders/1MADshGYBZWTPIeDg7XofnZZidyBbGOaB?usp=sharing) |
+| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1xV_hERwSXcDBBhacXYBZrQ?pwd=8iju) | `8iju` | [Google Drive](https://drive.google.com/drive/folders/1tbhUMYw5eewfg-ZYyB1gjLALDoq3QpGR?usp=sharing) |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1-21e0zyUJxUiTsZ3A76j7A?pwd=7n43) | `7n43` | [Google Drive](https://drive.google.com/drive/folders/11tj_ivEBwvJx4vdNtK91YQeGOKDC4JNy?usp=sharing) |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1c4K8O6keQrWacTQMJOcvQg?pwd=4pei) | `4pei` | [Google Drive](https://drive.google.com/drive/folders/1KnmBQ3Z0M_5snRC24LjhKb8_tKbcfOkw?usp=sharing) |
+| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1tJtqZvzhf9NO6l54eU8yTg?pwd=k6d6) | `k6d6` | [Google Drive](https://drive.google.com/drive/folders/1iguSxkAL88nT8hkZsyp21FDiSQjj4Oe8?usp=sharing) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 5 Pro 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1tY-5J8BggrdCX0SDHLjyYg?pwd=q5hg) | `q5hg` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1VwT5m8QhGhMi77QBOR3Ung?pwd=q5z7) | `q5z7` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/1ZhDfdBh9Sv-ITYT_xnlpOg?pwd=udm3) | `udm3` |
-| 机械图 | [百度网盘](https://pan.baidu.com/s/1ssQxEouGiA1_19XE6_Mdjg?pwd=xhxv) | `xhxv` |
-| Android 源码 | [百度网盘](https://pan.baidu.com/s/1nrDxWYdsKQLVBShI2N6zZQ?pwd=ahus) | `ahus` |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1tY-5J8BggrdCX0SDHLjyYg?pwd=q5hg) | `q5hg` | [Google Drive](https://drive.google.com/drive/folders/1S9a9BTJJIzAeYbIFPSE5e0tgfU5kw4Vp?usp=sharing) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1VwT5m8QhGhMi77QBOR3Ung?pwd=q5z7) | `q5z7` | [Google Drive](https://drive.google.com/drive/folders/1j3gmf31XBuKPBeNIQOqqh9X_7SFCOv0s?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/1ZhDfdBh9Sv-ITYT_xnlpOg?pwd=udm3) | `udm3` | [Google Drive](https://drive.google.com/file/d/1qs1DratHuh7C6J6MEtQIwUsiSrg8qgTi/view?usp=sharing) |
+| 机械图 | [百度网盘](https://pan.baidu.com/s/1ssQxEouGiA1_19XE6_Mdjg?pwd=xhxv) | `xhxv` | [Google Drive](https://drive.google.com/file/d/10j5W9Dki9KfirN4JE5pp6X2RujavGOyS/view?usp=sharing) |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1nrDxWYdsKQLVBShI2N6zZQ?pwd=ahus) | `ahus` | [Google Drive](https://drive.google.com/drive/folders/1d9Lecq4-Tl6H6-MFaDSOHNuxZooGK_Zw?usp=sharing) |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 | — |
 
 ## 第三方镜像
 
 除官方系统外，Orange Pi 5 Pro 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 |
-| FydeOS | [官方网站](https://fydeos.com/download/device/orangepi5-fydeos/) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 | — |
+| FydeOS | [官方网站](https://fydeos.com/download/device/orangepi5-fydeos/) | 无需提取码 | — |
 
 ## 系统怎么选
 

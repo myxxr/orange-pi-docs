@@ -9,29 +9,25 @@ sidebar_position: 7
 
 本文汇总 **Orange Pi AI Studio** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方整理了中文站官方网盘与提取码；关于国际站 Google Drive 的支持情况，请先阅读下方的 Google Drive 说明。
+下方整理了中文站官方下载链接与提取码（国际站暂未为该型号提供 Google Drive 下载入口，见下方说明）。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi AI Studio**（1× Ascend 310P 处理器）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
 :::note
-香橙派国际站（orangepi.org）**暂未为 Orange Pi AI Studio 上线包含 Google Drive 链接的独立资料页**（官方部分新型号仅在中文站提供资料网盘）。请使用下方中文站官方网盘链接与提取码，或通过 [官方 GitHub 组织](https://github.com/orangepi-xunlong) 获取源码与构建脚本。
+**Google Drive 入口说明**：香橙派国际站（orangepi.org）暂未为该型号上线提供 Google Drive 链接的独立资料页。请使用下方中文站官方网盘链接（提取码已列出），或通过 [官方 GitHub](https://github.com/orangepi-xunlong) 获取源码。
 :::
-
-
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi AI Studio 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1Gik8ghnBnZBlUUkAlaM8Tg?pwd=psjb) | `psjb` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1DtZLHFdJ91fMgftyfINxvg?pwd=tdp7) | `tdp7` |
-| 固件与驱动 | [百度网盘](https://pan.baidu.com/s/1b1hkpebtRXxawnoKQSV--Q?pwd=2m6f) | `2m6f` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1Gik8ghnBnZBlUUkAlaM8Tg?pwd=psjb) | `psjb` | — |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1DtZLHFdJ91fMgftyfINxvg?pwd=tdp7) | `tdp7` | — |
+| 固件与驱动 | [百度网盘](https://pan.baidu.com/s/1b1hkpebtRXxawnoKQSV--Q?pwd=2m6f) | `2m6f` | — |
 
 ## 下载、校验与解压注意事项
 

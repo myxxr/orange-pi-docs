@@ -9,70 +9,43 @@ sidebar_position: 2
 
 本文汇总 **Orange Pi 800** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 800**（RK3399 1.8GHz 2核A72 1.4GHz 4核A53）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 系统镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1yTtwznI-eETqgGxdFwqFkvbH1xhgSxow?usp=share_link) |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1eWpg6uNvjKGoPyB2wWFopYe4qL_Ojys9?usp=sharing) |
-| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1EG_0B7JXCqNnksmOyoJy6dyB_1e4duAk?usp=sharing) |
-| Manjaro 镜像（Manjaro Image） | [Google Drive](https://drive.google.com/drive/folders/1G_2M3CCXBrbjZlOXH4BorLnWzKRWsG4o?usp=sharing) |
-| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1XNwjJeaMQ_h4EcdJm-7Gkm2wAdIYL5p1?usp=sharing) |
-
-### 官方资料与工具（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/file/d/1P4yJj75NGyQe4t8vrE8maQ_haUodlxt-/view?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1-bk4y6kkh5CQXQLok582IvtFZRN7lJD_/view?usp=sharing) |
-| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/1VwhkypzBBblfRp2JdDFTkFtq_g58DSGh?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1tZCeuJKsId6AaHOfwGdT6J5-vPpwrCzS?usp=sharing) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi 800 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1mfdm1AKJx1ft4iXnObi1pA?pwd=bqiu) | `bqiu` |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1NieNPeHfnEm50TOftXLsWQ?pwd=dxdo) | `dxdo` |
-| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1BHkv5Da2QfyTAuqLMNobCg?pwd=irtx) | `irtx` |
-| Manjaro镜像 | [百度网盘](https://pan.baidu.com/s/1pbYR3nbkA6XL_ydX48GlrA?pwd=pb70) | `pb70` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1mfdm1AKJx1ft4iXnObi1pA?pwd=bqiu) | `bqiu` | [Google Drive](https://drive.google.com/drive/folders/1yTtwznI-eETqgGxdFwqFkvbH1xhgSxow?usp=share_link) |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1NieNPeHfnEm50TOftXLsWQ?pwd=dxdo) | `dxdo` | [Google Drive](https://drive.google.com/drive/folders/1eWpg6uNvjKGoPyB2wWFopYe4qL_Ojys9?usp=sharing) |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1BHkv5Da2QfyTAuqLMNobCg?pwd=irtx) | `irtx` | [Google Drive](https://drive.google.com/drive/folders/1EG_0B7JXCqNnksmOyoJy6dyB_1e4duAk?usp=sharing) |
+| Manjaro镜像 | [百度网盘](https://pan.baidu.com/s/1pbYR3nbkA6XL_ydX48GlrA?pwd=pb70) | `pb70` | [Google Drive](https://drive.google.com/drive/folders/1G_2M3CCXBrbjZlOXH4BorLnWzKRWsG4o?usp=sharing) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 800 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1GrW13p_QwzYpP-_eXBByLw?pwd=k41o) | `k41o` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1ehdZFHWHSlNHSMsU1Xovww?pwd=7cr7) | `7cr7` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/10EcnWl973hz1-Er-esCdsQ?pwd=e8cd) | `e8cd` |
-| 认证 | [百度网盘](https://pan.baidu.com/s/1tDxiotJMFSa5AFQKb29UPQ?pwd=9twu) | `9twu` |
-| Android 源码 | [百度网盘](https://pan.baidu.com/s/1cdamzAYT6yuWzG4J8mwkHQ?pwd=v9nh) | `v9nh` |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1GrW13p_QwzYpP-_eXBByLw?pwd=k41o) | `k41o` | [Google Drive](https://drive.google.com/drive/folders/1tZCeuJKsId6AaHOfwGdT6J5-vPpwrCzS?usp=sharing) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1ehdZFHWHSlNHSMsU1Xovww?pwd=7cr7) | `7cr7` | [Google Drive](https://drive.google.com/file/d/1P4yJj75NGyQe4t8vrE8maQ_haUodlxt-/view?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/10EcnWl973hz1-Er-esCdsQ?pwd=e8cd) | `e8cd` | [Google Drive](https://drive.google.com/file/d/1-bk4y6kkh5CQXQLok582IvtFZRN7lJD_/view?usp=sharing) |
+| 认证 | [百度网盘](https://pan.baidu.com/s/1tDxiotJMFSa5AFQKb29UPQ?pwd=9twu) | `9twu` | [Google Drive](https://drive.google.com/drive/folders/1VwhkypzBBblfRp2JdDFTkFtq_g58DSGh?usp=sharing) |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1cdamzAYT6yuWzG4J8mwkHQ?pwd=v9nh) | `v9nh` | [Google Drive](https://drive.google.com/drive/folders/1XNwjJeaMQ_h4EcdJm-7Gkm2wAdIYL5p1?usp=sharing) |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 | — |
 
 ## 第三方镜像
 
 除官方系统外，Orange Pi 800 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| ManjaroOS | [GitHub](https://github.com/manjaro-arm/opi-800-images) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| ManjaroOS | [GitHub](https://github.com/manjaro-arm/opi-800-images) | 无需提取码 | — |
 
 ## 系统怎么选
 

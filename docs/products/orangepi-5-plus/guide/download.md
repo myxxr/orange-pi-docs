@@ -9,88 +9,57 @@ sidebar_position: 15
 
 本文汇总 **Orange Pi 5 Plus** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 5 Plus**（Rockchip RK3588）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 系统镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| Orange Pi OS (OH) | [Google Drive](https://drive.google.com/drive/folders/1NF1N4SRSql9vPJ5O80vw8ZJ6EH0JjKwk?usp=sharing) |
-| OpenWRT 镜像（OpenWRT Image） | [Google Drive](https://drive.google.com/drive/folders/1WjaxnJXHz1-SEgNnw8HIfUTQN_1_gBKq?usp=shar) |
-| Orange Pi OS (Arch) | [Google Drive](https://drive.google.com/drive/folders/1MgMxx8oyLqSpWMS3E4srTOpRzCWxJVVY?usp=shar) |
-| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1gyT4bwfOihKos8DXnfzT4ZHs7wiLbpNN?usp=shar) |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1wOmKUla8CwUPTfxvfCGutj8lbMZFtFCm?usp=shar) |
-| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1I_asEsyjMf_nixpymLdco7SCxr9AveYH?usp=shar) |
-| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/drive/folders/1rTOnBuTJA8k8ip1chh_EtnA6zz6c0UZL?usp=shar) |
-| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1UA1QQCR84ngd2umk7Cz24KqgC30hg9Df?usp=shar) |
-
-### 官方资料与工具（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1Ov3mZqnMOf_8wpNt9rDxoGIR1ray2iiy?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1cVT7lSLlgtIvHh4PllijP5E4zz7pxCyh/view?usp=sharing) |
-| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/1dqO8cY4n6b4uEBVBJdW2aGSA8HOSwEOw?usp=sharing) |
-| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/1rW0tlabPHQ-_rhFcBBpHRGK9TQmT1JEP/view?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1DQv_OoJvMRIQDsKskkb75hBUnUTr1HS0?usp=shar) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi 5 Plus 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1rHzWWvQOBrzT9F0qzOyfRw?pwd=zd9n) | `zd9n` |
-| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/15FGnU8sdSuFSJvK5KOphhw?pwd=crge) | `crge` |
-| Orange Pi OS（Arch） | [百度网盘](https://pan.baidu.com/s/1HhkWppPuzrvC6W_XsoFQrQ?pwd=fyx9) | `fyx9` |
-| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1g8pwijxc7r4_dlmSWmXpDQ?pwd=21hr) | `21hr` |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1cQR1pcca0P-xuQbTrnGXAw?pwd=pjhv) | `pjhv` |
-| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1_cj7P94P51BeJJd5L56kmA?pwd=9jcn) | `9jcn` |
-| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1VkSHlV0QASa61Vdts9UfEw?pwd=yeqj) | `yeqj` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1rHzWWvQOBrzT9F0qzOyfRw?pwd=zd9n) | `zd9n` | [Google Drive](https://drive.google.com/drive/folders/1NF1N4SRSql9vPJ5O80vw8ZJ6EH0JjKwk?usp=sharing) |
+| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/15FGnU8sdSuFSJvK5KOphhw?pwd=crge) | `crge` | [Google Drive](https://drive.google.com/drive/folders/1WjaxnJXHz1-SEgNnw8HIfUTQN_1_gBKq?usp=shar) |
+| Orange Pi OS（Arch） | [百度网盘](https://pan.baidu.com/s/1HhkWppPuzrvC6W_XsoFQrQ?pwd=fyx9) | `fyx9` | [Google Drive](https://drive.google.com/drive/folders/1MgMxx8oyLqSpWMS3E4srTOpRzCWxJVVY?usp=shar) |
+| Orange Pi OS（Droid） | [百度网盘](https://pan.baidu.com/s/1g8pwijxc7r4_dlmSWmXpDQ?pwd=21hr) | `21hr` | [Google Drive](https://drive.google.com/drive/folders/1gyT4bwfOihKos8DXnfzT4ZHs7wiLbpNN?usp=shar) |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1cQR1pcca0P-xuQbTrnGXAw?pwd=pjhv) | `pjhv` | [Google Drive](https://drive.google.com/drive/folders/1wOmKUla8CwUPTfxvfCGutj8lbMZFtFCm?usp=shar) |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1_cj7P94P51BeJJd5L56kmA?pwd=9jcn) | `9jcn` | [Google Drive](https://drive.google.com/drive/folders/1I_asEsyjMf_nixpymLdco7SCxr9AveYH?usp=shar) |
+| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1VkSHlV0QASa61Vdts9UfEw?pwd=yeqj) | `yeqj` | [Google Drive](https://drive.google.com/drive/folders/1rTOnBuTJA8k8ip1chh_EtnA6zz6c0UZL?usp=shar) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 5 Plus 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1OYATa2_Q_3GCCv01DpjLVg?pwd=37wm) | `37wm` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1lP7N7GKC_JcGKjQ94nMAUg?pwd=8sf6) | `8sf6` |
-| 认证证书 | [百度网盘](https://pan.baidu.com/s/1IM43J_KM_zPwH2cVpjLHMw?pwd=whai) | `whai` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/1k2hgH9m7erZd9KM8ECjBbA?pwd=stin) | `stin` |
-| 机械图 | [百度网盘](https://pan.baidu.com/s/1wadU7pRefw4nRj5CdtlEEg?pwd=qafn) | `qafn` |
-| Android 源码 | [百度网盘](https://pan.baidu.com/s/1QrrIlT0aTjFUKIKfKj83rw?pwd=gpfw) | `gpfw` |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1OYATa2_Q_3GCCv01DpjLVg?pwd=37wm) | `37wm` | [Google Drive](https://drive.google.com/drive/folders/1DQv_OoJvMRIQDsKskkb75hBUnUTr1HS0?usp=shar) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1lP7N7GKC_JcGKjQ94nMAUg?pwd=8sf6) | `8sf6` | [Google Drive](https://drive.google.com/drive/folders/1Ov3mZqnMOf_8wpNt9rDxoGIR1ray2iiy?usp=sharing) |
+| 认证证书 | [百度网盘](https://pan.baidu.com/s/1IM43J_KM_zPwH2cVpjLHMw?pwd=whai) | `whai` | [Google Drive](https://drive.google.com/drive/folders/1dqO8cY4n6b4uEBVBJdW2aGSA8HOSwEOw?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/1k2hgH9m7erZd9KM8ECjBbA?pwd=stin) | `stin` | [Google Drive](https://drive.google.com/file/d/1cVT7lSLlgtIvHh4PllijP5E4zz7pxCyh/view?usp=sharing) |
+| 机械图 | [百度网盘](https://pan.baidu.com/s/1wadU7pRefw4nRj5CdtlEEg?pwd=qafn) | `qafn` | [Google Drive](https://drive.google.com/file/d/1rW0tlabPHQ-_rhFcBBpHRGK9TQmT1JEP/view?usp=sharing) |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1QrrIlT0aTjFUKIKfKj83rw?pwd=gpfw) | `gpfw` | [Google Drive](https://drive.google.com/drive/folders/1UA1QQCR84ngd2umk7Cz24KqgC30hg9Df?usp=shar) |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 | — |
 
 ## 第三方镜像
 
 除官方系统外，Orange Pi 5 Plus 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Batocera.linux | [官方网站](https://batocera.org/download) | 无需提取码 |
-| DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 |
-| FydeOS | [官方网站](https://fydeos.com/download/device/orangepi5-fydeos/) | 无需提取码 |
-| Windows on Arm | [官方网站](https://worproject.com/guides/how-to-install/on-rockchip) | 无需提取码 |
-| Kali Linux | [GitHub](https://github.com/leeboby/kali-images?tab=readme-ov-file) | 无需提取码 |
-| PersonalBSD | [官方网站](https://personalbsd.org/) | 无需提取码 |
-| BredOS(Bred OS是Reborn OS的官方ARM分支) | [官方网站](https://bredos.org/download.html) | 无需提取码 |
-| Ubuntu | [GitHub](https://github.com/Joshua-Riek/ubuntu-rockchip) | 无需提取码 |
-| openFyde | [GitHub](https://github.com/openFyde/overlay-orangepi5-openfyde) | 无需提取码 |
-| rocky-linux | [GitHub](https://github.com/leeboby/rocky-linux-images) | 无需提取码 |
-| CentOS | [GitHub](https://github.com/leeboby/centos-images) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Batocera.linux | [官方网站](https://batocera.org/download) | 无需提取码 | — |
+| DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 | — |
+| FydeOS | [官方网站](https://fydeos.com/download/device/orangepi5-fydeos/) | 无需提取码 | — |
+| Windows on Arm | [官方网站](https://worproject.com/guides/how-to-install/on-rockchip) | 无需提取码 | — |
+| Kali Linux | [GitHub](https://github.com/leeboby/kali-images?tab=readme-ov-file) | 无需提取码 | — |
+| PersonalBSD | [官方网站](https://personalbsd.org/) | 无需提取码 | — |
+| BredOS(Bred OS是Reborn OS的官方ARM分支) | [官方网站](https://bredos.org/download.html) | 无需提取码 | — |
+| Ubuntu | [GitHub](https://github.com/Joshua-Riek/ubuntu-rockchip) | 无需提取码 | — |
+| openFyde | [GitHub](https://github.com/openFyde/overlay-orangepi5-openfyde) | 无需提取码 | — |
+| rocky-linux | [GitHub](https://github.com/leeboby/rocky-linux-images) | 无需提取码 | — |
+| CentOS | [GitHub](https://github.com/leeboby/centos-images) | 无需提取码 | — |
 
 ## 系统怎么选
 

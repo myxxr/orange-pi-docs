@@ -9,59 +9,36 @@ sidebar_position: 2
 
 本文汇总 **Orange Pi Zero LTS** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi Zero LTS**（全志H2+ ARM Cortex-A7四核）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 资料与镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/open?id=1sWenDO3C6QnKKJutue1mtijb227hCvqQ) |
-| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/open?id=1-i4b8kJ4v_T76sUMIsTrMqymu6VYSaqU) |
-| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/open?id=1ZsnIBe010cZ9MZf6CkkF-06XAIH6X-SP) |
-| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/open?id=1V4kcdc0SoS60yk0mMfkqT9Vq6MkclysW) |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/file/d/1hwMUxBMNKfwRgfgSTnc4huhwVRFj7Rwt/view?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/drive/folders/1kmPudPO9dENdBm_Z1IHar8vu_lmzNXFR?usp=sharing) |
-| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/16Rq8v6ZHuAeUXTJrQ5kUmGvMMwrvjnsM?usp=sharing) |
-| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/1PdUvuiRMivSiTJIaaU97NU-bgHW3lvn5/view?usp=sharing) |
-| 芯片手册（Datasheet） | [Google Drive](https://drive.google.com/file/d/1Gj4C0R3EiQHVtyb_NS1BOYiPQS2CvOzi/view?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/open?id=1cfip1KP6xrf0xWa9f5bfXuLnsR1jYXEY) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi Zero LTS 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1DVEjP83jTwK7sVxKtRMdiA?pwd=ed32) | `ed32` |
-| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1Kzx8sRP8i_aeyQ2ibhoOKQ?pwd=fqbo) | `fqbo` |
-| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1GCXxt7OLwdooaGOT-h0ppA?pwd=q8rv) | `q8rv` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1DVEjP83jTwK7sVxKtRMdiA?pwd=ed32) | `ed32` | [Google Drive](https://drive.google.com/open?id=1sWenDO3C6QnKKJutue1mtijb227hCvqQ) |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1Kzx8sRP8i_aeyQ2ibhoOKQ?pwd=fqbo) | `fqbo` | [Google Drive](https://drive.google.com/open?id=1-i4b8kJ4v_T76sUMIsTrMqymu6VYSaqU) |
+| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1GCXxt7OLwdooaGOT-h0ppA?pwd=q8rv) | `q8rv` | [Google Drive](https://drive.google.com/open?id=1ZsnIBe010cZ9MZf6CkkF-06XAIH6X-SP) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Zero LTS 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1E-z7C5ybB6d43O6lVUngXw?pwd=fybd) | `fybd` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1hBThzp3Sx149XZQSFFDKzw?pwd=5idd) | `5idd` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/11VVO5TSlZCssInr5iq3H1A?pwd=jpxq) | `jpxq` |
-| 认证 | [百度网盘](https://pan.baidu.com/s/1eHCxLBt_qh9nSIAVynFnpg?pwd=29yw) | `29yw` |
-| 机械图 | [百度网盘](https://pan.baidu.com/s/16VHM1PzD1SGDFav-lZjMYg?pwd=h3hy) | `h3hy` |
-| 芯片手册 | [百度网盘](https://pan.baidu.com/s/101C9Hb9APSRDPGGTwKIHtQ?pwd=i7w4) | `i7w4` |
-| Android 源码 | [百度网盘](https://pan.baidu.com/s/1qKXiOIqS35YXbGNldikmNg?pwd=gxvi) | `gxvi` |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1E-z7C5ybB6d43O6lVUngXw?pwd=fybd) | `fybd` | [Google Drive](https://drive.google.com/open?id=1cfip1KP6xrf0xWa9f5bfXuLnsR1jYXEY) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1hBThzp3Sx149XZQSFFDKzw?pwd=5idd) | `5idd` | [Google Drive](https://drive.google.com/file/d/1hwMUxBMNKfwRgfgSTnc4huhwVRFj7Rwt/view?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/11VVO5TSlZCssInr5iq3H1A?pwd=jpxq) | `jpxq` | [Google Drive](https://drive.google.com/drive/folders/1kmPudPO9dENdBm_Z1IHar8vu_lmzNXFR?usp=sharing) |
+| 认证 | [百度网盘](https://pan.baidu.com/s/1eHCxLBt_qh9nSIAVynFnpg?pwd=29yw) | `29yw` | [Google Drive](https://drive.google.com/drive/folders/16Rq8v6ZHuAeUXTJrQ5kUmGvMMwrvjnsM?usp=sharing) |
+| 机械图 | [百度网盘](https://pan.baidu.com/s/16VHM1PzD1SGDFav-lZjMYg?pwd=h3hy) | `h3hy` | [Google Drive](https://drive.google.com/file/d/1PdUvuiRMivSiTJIaaU97NU-bgHW3lvn5/view?usp=sharing) |
+| 芯片手册 | [百度网盘](https://pan.baidu.com/s/101C9Hb9APSRDPGGTwKIHtQ?pwd=i7w4) | `i7w4` | [Google Drive](https://drive.google.com/file/d/1Gj4C0R3EiQHVtyb_NS1BOYiPQS2CvOzi/view?usp=sharing) |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1qKXiOIqS35YXbGNldikmNg?pwd=gxvi) | `gxvi` | [Google Drive](https://drive.google.com/open?id=1V4kcdc0SoS60yk0mMfkqT9Vq6MkclysW) |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong) | 无需提取码 | — |
 
 ## 系统怎么选
 

@@ -9,48 +9,44 @@ sidebar_position: 2
 
 本文汇总 **Orange Pi Win Plus** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方整理了中文站官方网盘与提取码；关于国际站 Google Drive 的支持情况，请先阅读下方的 Google Drive 说明。
+下方整理了中文站官方下载链接与提取码（国际站暂未为该型号提供 Google Drive 下载入口，见下方说明）。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi Win Plus**（全志 A64 芯片，4 核 64 位 Cortex-A53）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
 :::note
-香橙派国际站（orangepi.org）的该型号资料页**暂未提供 Google Drive 下载入口**。如需从国内网盘以外的渠道获取资料，可查看[国际站该型号资料页](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Win-Plus.html)或下方中文站官方入口。
+**Google Drive 入口说明**：香橙派国际站（orangepi.org）虽有该型号资料页，但未提供 Google Drive 下载链接。请使用下方中文站官方网盘链接（提取码已列出），或通过 [官方 GitHub](https://github.com/orangepi-xunlong) 获取源码。
 :::
-
-
 
 ## 官方镜像
 
 以下是 Orange Pi Win Plus 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1itGqvJFoUR189uWQW7Zn-w) | 分享页内查看 |
-| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1gNwE105BX0BGqXv97HKQDw) | 分享页内查看 |
-| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1OfWy9XMbQveqY8cSp7oPoQ) | 分享页内查看 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1itGqvJFoUR189uWQW7Zn-w) | 分享页内查看 | — |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1gNwE105BX0BGqXv97HKQDw) | 分享页内查看 | — |
+| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1OfWy9XMbQveqY8cSp7oPoQ) | 分享页内查看 | — |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Win Plus 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1DtNfVFKcCzuu9ApqH2aehQ?pwd=提取码：qmwj) | `提取码：qmwj` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1B8VeyhOBAzspDtO3X2OM5A?pwd=w667) | `w667` |
-| Android 源码 | [百度网盘](https://pan.baidu.com/s/1ntPu8WNwB_XD8exodMVY6A) | 分享页内查看 |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1DtNfVFKcCzuu9ApqH2aehQ?pwd=提取码：qmwj) | `提取码：qmwj` | — |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1B8VeyhOBAzspDtO3X2OM5A?pwd=w667) | `w667` | — |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1ntPu8WNwB_XD8exodMVY6A) | 分享页内查看 | — |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 | — |
 
 ## 第三方镜像
 
 除官方系统外，Orange Pi Win Plus 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| Armbian镜像 | [官方网站](https://www.armbian.com/orange-pi-win/) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| Armbian镜像 | [官方网站](https://www.armbian.com/orange-pi-win/) | 无需提取码 | — |
 
 ## 系统怎么选
 

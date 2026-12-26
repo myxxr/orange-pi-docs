@@ -9,66 +9,41 @@ sidebar_position: 7
 
 本文汇总 **Orange Pi RV2** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+下方表格已并排提供 **中文站官方网盘（含提取码）** 与 **国际站 Google Drive** 两个下载入口，可按网络环境任选。
 
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi RV2**（Ky X1 8 核 RISC-V AI CPU，2 TOPS A…）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-## Google Drive 下载（国际站）
-
-以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
-
-### 系统镜像（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| OpenWRT 镜像（OpenWRT Image） | [Google Drive](https://drive.google.com/drive/folders/13cz1kLpb300xcpz-4vv-L3AvyjI9Qjlg?usp=sharing) |
-| Orange Pi OS (OH) | [Google Drive](https://drive.google.com/drive/folders/1d2x1uIywi8xkmJWcnRl9QOxaD4DDIPO0?usp=sharing) |
-| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1QgQRX-wtvsTJnOoMBVct-g5HLWb7g6n-?usp=sharing) |
-
-### 官方资料与工具（Google Drive）
-
-| 资料 / 镜像名称 | Google Drive |
-| --- | --- |
-| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1EAS0zgeR0cbZlLHeph5I_Y43rhKoS5af?usp=sharing) |
-| 原理图（Schematic） | [Google Drive](https://drive.google.com/drive/folders/1pcI_U0C3VJKTCg8A1zj08CwNbohnONSR?usp=sharing) |
-| 芯片手册（Datasheet） | [Google Drive](https://drive.google.com/drive/folders/18c02WWy73Qx8Bfa0Jo40CboMnndXyzBt?usp=sharing) |
-| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1DIkPsgz2sy1DCYnHO-nH3knJrORUdAhB?usp=sharing) |
-
-> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
-
-
-
 ## 官方镜像
 
 以下是 Orange Pi RV2 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1Dv-yWEv3qnxX4jzAQpk2Ug?pwd=7hnj) | `7hnj` |
-| Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1U-yB8sqNLOMCFWge9MX3TA?pwd=irjg) | `irjg` |
-| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1rqy5RbSFhsVve0fx4PmXNg?pwd=7mir) | `7mir` |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1Dv-yWEv3qnxX4jzAQpk2Ug?pwd=7hnj) | `7hnj` | [Google Drive](https://drive.google.com/drive/folders/13cz1kLpb300xcpz-4vv-L3AvyjI9Qjlg?usp=sharing) |
+| Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1U-yB8sqNLOMCFWge9MX3TA?pwd=irjg) | `irjg` | [Google Drive](https://drive.google.com/drive/folders/1d2x1uIywi8xkmJWcnRl9QOxaD4DDIPO0?usp=sharing) |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1rqy5RbSFhsVve0fx4PmXNg?pwd=7mir) | `7mir` | [Google Drive](https://drive.google.com/drive/folders/1QgQRX-wtvsTJnOoMBVct-g5HLWb7g6n-?usp=sharing) |
 
 ## 官方资料
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi RV2 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| 官方工具 | [百度网盘](https://pan.baidu.com/s/1R9_rSDia-GnqtSW8o6Bipw?pwd=ji6b) | `ji6b` |
-| 用户手册 | [百度网盘](https://pan.baidu.com/s/1tnYMv-2MJKAcpGL4toWIoQ?pwd=imqu) | `imqu` |
-| 原理图 | [百度网盘](https://pan.baidu.com/s/12j45L_g3CEzdN2SZzVICVw?pwd=nynb) | `nynb` |
-| 芯片手册 | [百度网盘](https://pan.baidu.com/s/1jj8_WrilsQnvE-UETF9MMw?pwd=4kcs) | `4kcs` |
-| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1R9_rSDia-GnqtSW8o6Bipw?pwd=ji6b) | `ji6b` | [Google Drive](https://drive.google.com/drive/folders/1DIkPsgz2sy1DCYnHO-nH3knJrORUdAhB?usp=sharing) |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1tnYMv-2MJKAcpGL4toWIoQ?pwd=imqu) | `imqu` | [Google Drive](https://drive.google.com/drive/folders/1EAS0zgeR0cbZlLHeph5I_Y43rhKoS5af?usp=sharing) |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/12j45L_g3CEzdN2SZzVICVw?pwd=nynb) | `nynb` | [Google Drive](https://drive.google.com/drive/folders/1pcI_U0C3VJKTCg8A1zj08CwNbohnONSR?usp=sharing) |
+| 芯片手册 | [百度网盘](https://pan.baidu.com/s/1jj8_WrilsQnvE-UETF9MMw?pwd=4kcs) | `4kcs` | [Google Drive](https://drive.google.com/drive/folders/18c02WWy73Qx8Bfa0Jo40CboMnndXyzBt?usp=sharing) |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 | — |
 
 ## 第三方镜像
 
 除官方系统外，Orange Pi RV2 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口 | 提取码 |
-| --- | --- | --- |
-| BredOS | [官方网站](https://wiki.bredos.org/en/orangepi-rv) | 无需提取码 |
+| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| --- | --- | --- | --- |
+| BredOS | [官方网站](https://wiki.bredos.org/en/orangepi-rv) | 无需提取码 | — |
 
 ## 系统怎么选
 
