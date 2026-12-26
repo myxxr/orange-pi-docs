@@ -9,7 +9,7 @@ const siteUrl = process.env.SITE_URL || 'https://orangepi-docs.myxxr.top';
 const siteBaseUrl = process.env.SITE_BASE_URL || '/';
 
 const config: Config = {
-  title: '香橙派文档',
+  title: 'Orange Pi Docs',
   tagline: 'Orange Pi 开发板使用与开发指南',
   favicon: 'img/favicon.ico',
 
@@ -57,7 +57,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: '香橙派文档',
+      title: 'Orange Pi Docs',
       logo: {
         alt: 'Orange Pi Logo',
         src: 'img/logo.png',
@@ -149,7 +149,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `<div class="footer-nonofficial"><strong>非官方声明：</strong>本站为社区/个人整理的非官方文档站，与香橙派官方（深圳市迅龙软件有限公司）无任何隶属、授权或官方背书关系。文中资料未经官方审核校对，仅供学习交流参考；硬件参数、供电电压与烧录步骤请务必以香橙派官方文档与实物丝印为准。</div><div>Copyright © ${new Date().getFullYear()} 香橙派文档 · Built with Docusaurus</div>`,
+      copyright: `<div class="footer-nonofficial"><strong>非官方声明：</strong>本站为社区/个人整理的非官方文档站，与香橙派官方（深圳市迅龙软件有限公司）无任何隶属、授权或官方背书关系。文中资料未经官方审核校对，仅供学习交流参考；硬件参数、供电电压与烧录步骤请务必以香橙派官方文档与实物丝印为准。</div><div>Copyright © ${new Date().getFullYear()} Orange Pi Docs</div>`,
     },
     prism: {
       theme: prismThemes.github,

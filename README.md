@@ -29,7 +29,7 @@ npm config set registry https://registry.npmmirror.com
 ./start.sh 3100
 ```
 
-然后访问 http://localhost:3100/orange-pi-docs/
+然后访问 http://localhost:3100/（或使用 start.bat 默认 8097 端口：http://localhost:8097/）
 
 > 注意:3000 端口已被本机其他应用占用,请使用其他端口。
 

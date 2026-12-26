@@ -6,26 +6,28 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #f26a0a;
+  --ifm-color-primary-dark: #d95d06;
+  --ifm-color-primary-darker: #cc5705;
+  --ifm-color-primary-darkest: #a84804;
+  --ifm-color-primary-light: #f57c24;
+  --ifm-color-primary-lighter: #f68738;
+  --ifm-color-primary-lightest: #f79f63;
+  --ifm-navbar-link-hover-color: #f26a0a;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-color-primary: #fb923c;
+  --ifm-color-primary-dark: #f97a1a;
+  --ifm-color-primary-darker: #f86e0e;
+  --ifm-color-primary-darkest: #ea580c;
+  --ifm-color-primary-light: #fca15e;
+  --ifm-color-primary-lighter: #fdaf76;
+  --ifm-color-primary-lightest: #fec494;
+  --ifm-navbar-link-hover-color: #fb923c;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
@@ -45,4 +47,32 @@
 
 .footer__copyright .footer-nonofficial strong {
   color: #ffb26b;
+}
+
+
+/* 顶栏与侧边栏品牌细节 */
+.navbar {
+  box-shadow: 0 1px 0 rgba(15, 23, 20, 0.06), 0 4px 16px rgba(15, 23, 20, 0.04);
+}
+
+.navbar__brand {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  font-size: 1.08rem;
+}
+
+.navbar__logo img {
+  height: 34px;
+  width: 34px;
+}
+
+.navbar__link {
+  font-weight: 600;
+  font-size: 0.94rem;
+  border-radius: 8px;
+  margin: 0 0.12rem;
+}
+
+.theme-doc-sidebar-container .menu__link {
+  border-radius: 7px;
 }

@@ -213,7 +213,7 @@ export default function Home(): ReactNode {
             <div className={styles.heroText}>
               <div className={styles.eyebrow}>
                 <span className={styles.eyebrowDot} />
-                Orange Pi 开发者文档中心
+                Orange Pi Docs · 开发者文档中心
               </div>
               <h1 className={styles.title}>
                 让每一块香橙派，<br />
