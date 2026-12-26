@@ -15,7 +15,7 @@ Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同�
 
 ## 已支持型号
 
-站点共收录 **61 款** Orange Pi 开发板与算力/扩展产品（共 462 篇中文文档），按数字系列（下分 6/5/4/3 系列）、AI 系列、RISC-V 系列、CM 系列、Zero 系列、R1 系列、经典系列、IoT 与扩展八大类整理：
+站点共收录 **61 款** Orange Pi 开发板与算力/扩展产品（全站共 **517 篇**文档，产品专属文档 492 篇），按数字系列（下分 6/5/4/3 系列）、AI 系列、RISC-V 系列、CM 系列、Zero 系列、R1 系列、经典系列、IoT 与扩展八大类整理：
 
 ### 数字系列
 
@@ -36,7 +36,7 @@ Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同�
 **Orange Pi 4 系列**
 
 - [Orange Pi 4A](/docs/products/orangepi-4a/basics/overview) — 全志 T527 八核,2 TOPS NPU,支持 2GB/4GB 内存与 NVMe。
-- [Orange Pi 4 Pro](/docs/products/orangepi-4-pro/basics/overview) — 全志 A733 八核,LPDDR5、Wi-Fi 6 与完整上手指南。
+- [Orange Pi 4 Pro](/docs/products/orangepi-4-pro/basics/overview) — 全志 A733 八核,LPDDR5、Wi-Fi 6 与 NPU/GPU 支持。
 - [Orange Pi 4 LTS](/docs/products/orangepi-4-lts/basics/overview) — RK3399/RK3399-T 六核,3GB/4GB 内存,可选 16GB eMMC。
 - [Orange Pi 4B](/docs/products/orangepi-4b/basics/overview) — RK3399 六核 + 2.8 TOPS NPU,4GB LPDDR4,16GB eMMC。
 - [Orange Pi 4](/docs/products/orangepi-4/basics/overview) — RK3399 六核,双通道 4GB LPDDR4,HDMI + DP 输出。
@@ -122,7 +122,7 @@ Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同�
 3. [首次启动与登录](/docs/getting-started/first-boot)
 4. [网络配置](/docs/getting-started/network)
 
-> Orange Pi 4 Pro 用户也可直接看型号专属的[上手指南](/docs/products/orangepi-4-pro/guide/accessories)。
+> **61 款型号均配有专属文档**：在上方「已支持型号」列表、首页产品卡或顶部系列菜单中点进你的型号，即可查看该型号专属的**快速上手**、**下载镜像与资料**（含官方网盘提取码）和**硬件规格**。想看其他玩家的进阶折腾方案（主线内核、AI 推理等），可进入顶栏 [社区折腾](/docs/community-guides)。
 
 ## 文档结构
 
@@ -130,14 +130,16 @@ Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同�
 | --- | --- |
 | **关于本站** | 站点说明、覆盖范围、数据来源与免责声明 |
 | **快速入门** | 开箱、烧录镜像、首次启动、网络与软件源(通用流程) |
+| **产品专属文档（61 款）** | 每款型号的「基本特性」（概览/硬件规格）与「使用指南」（快速上手/下载镜像与资料/烧录/接口配置等），从上方型号列表或顶部系列菜单进入 |
+| **社区折腾** | 玩家与开发者分享的进阶非官方方案：主线内核移植、NPU 部署、桌面多媒体、软路由与硬件改造（非官方支持，注意风险） |
 | **硬件参考** | 通用硬件参考:开发板概览、规格参数、40Pin 引脚、板载接口与扩展板配件 |
 | **参考资料** | 命令速查、常见问题、资源下载 |
 | **社区与贡献** | 文档贡献、问题反馈与创客群 |
 
 ## 资源下载
 
-- [下载镜像与资料](/docs/products/orangepi-4-pro/guide/download) — 4 Pro 官方镜像、源码、原理图、工具
-- [资源下载](/docs/reference/downloads) — 通用镜像、源码与文档入口
+- **61 款型号官方下载直链总表**：[资源下载](/docs/reference/downloads) — 汇总全部 61 款型号的本站「下载镜像与资料」页链接（内含官方网盘地址、提取码、手册与源码入口），也可从上方对应型号页左侧菜单进入。
+- [通用源码与工具入口](/docs/reference/downloads) — orangepi-build、wiringOP、烧录工具与官方资料入口说明。
 
 ## 社区与贡献
 
@@ -152,5 +154,5 @@ Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同�
 :::
 
 :::warning
-**供电安全**:只使用 5V Type-C 电源,并确认电流满足型号要求(Orange Pi 5 / 5 Plus 为 5V@4A,其余常见型号为 5V/3A)。供电不足会导致反复重启,电压高于 5V 可能损坏开发板。详见 [使用 40 pin 接口 5V 引脚供电](/docs/products/orangepi-4-pro/guide/power-40pin-5v)。
+**供电安全**：不同系列供电规格差异很大——部分型号仅支持固定 5V Type-C 输入（如 5 / 5 Plus / 5B 为 5V@4A，5 Max / 5 Pro / 5 Ultra 参数页为 5V@5A，多数 4 系与 Zero 3/2 为 5V/3A），**不支持 PD 协商**；而 6 系列、AIpro、O1、Kunpeng 等需要 **Type-C PD 20V** 电源，AI Station / AI Studio 系列使用 **DC 圆口 12V** 电源。接线前务必在对应型号的「硬件规格 / 供电方式」页核对电压与接口，切勿把 5V 电源误用到 20V PD 板子或反过来，也不要套用其他型号的排针引脚表。通用参数速查见 [规格参数](/docs/hardware/specifications)。
 :::
