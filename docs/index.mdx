@@ -1,34 +1,136 @@
 ---
 title: Orange Pi 文档
-description: 香橙派(Orange Pi)开发板使用与开发文档,从入门上手到内核驱动开发（咕咕）。
-sidebar_position: 1
+description: 香橙派(Orange Pi)开发板系列使用与开发文档,覆盖多款型号,从开箱上手到内核驱动开发。
 slug: /
 ---
 
-# 香橙派文档
+# Orange Pi 文档
 
-欢迎来到香橙派(Orange Pi)开发板文档站。这里汇集了从开箱使用、系统安装,到外设开发、内核驱动编译的完整资料。
+欢迎来到香橙派(Orange Pi)开发板文档站。这里覆盖 Orange Pi 系列多款开发板,提供从开箱上手、系统安装,到外设开发、内核驱动编译的资料。
+
+## 关于 Orange Pi
+
+Orange Pi 是香橙派系列单板计算机的统称。不同型号采用不同的 SoC 与接口(例如 RK3588S、RK3566、全志 H618 等平台),引脚定义与参数因型号而异,具体请以各型号官方资料为准。
+
+## 已支持型号
+
+站点共收录 47 款 Orange Pi 开发板(数字系列 15 款、CM 系列 2 款、Zero 系列 9 款、R1 系列 3 款、经典系列 11 款、IoT 与扩展 7 款),按官方 Wiki 开发板系列与官网产品线整理:
+
+
+
+### 数字系列
+
+Orange Pi 3 / 4 / 5 系列开发板,按数字系列分组。
+
+#### Orange Pi 5 系列
+
+- [Orange Pi 5 Ultra](/docs/products/orangepi-5-ultra/basics/overview) — RK3588 八核,2.5G 网口、Wi-Fi 6E 与 HDMI 输入。
+- [Orange Pi 5 Max](/docs/products/orangepi-5-max/basics/overview) — RK3588 八核,2.5G 网口、Wi-Fi 6E 与双 HDMI 2.1。
+- [Orange Pi 5 Pro](/docs/products/orangepi-5-pro/basics/overview) — RK3588S 八核,LPDDR5、Wi-Fi 5 与 M.2 NVMe / SATA。
+- [Orange Pi 5 Plus](/docs/products/orangepi-5-plus/basics/overview) — RK3588 八核,双 2.5G 网口、双 HDMI 输出与 HDMI 输入。
+- [Orange Pi 5B](/docs/products/orangepi-5b/basics/overview) — RK3588S 八核,板载 Wi-Fi 6、eMMC 与千兆网口。
+- [Orange Pi 5](/docs/products/orangepi-5/basics/overview) — RK3588S 八核,HDMI 2.1 8K 输出,26Pin 扩展口。
+
+#### Orange Pi 4 系列
+
+- [Orange Pi 4A](/docs/products/orangepi-4a/basics/overview) — 全志 T527 八核,2 TOPS NPU,支持 2GB/4GB 内存与 NVMe。
+- [Orange Pi 4 Pro](/docs/products/orangepi-4-pro/basics/overview) — 全志 A733 八核,LPDDR5、Wi-Fi 6 与完整上手指南。
+- [Orange Pi 4 LTS](/docs/products/orangepi-4-lts/basics/overview) — RK3399/RK3399-T 六核,3GB/4GB 内存,可选 16GB eMMC。
+- [Orange Pi 4B](/docs/products/orangepi-4b/basics/overview) — RK3399 六核 + 2.8 TOPS NPU,4GB LPDDR4,16GB eMMC。
+- [Orange Pi 4](/docs/products/orangepi-4/basics/overview) — RK3399 六核,双通道 4GB LPDDR4,HDMI + DP 输出。
+
+#### Orange Pi 3 系列
+
+- [Orange Pi 3B](/docs/products/orangepi-3b/basics/overview) — RK3566 四核,板载 Wi-Fi 5,40Pin 扩展口。
+- [Orange Pi 3 Plus](/docs/products/orangepi-3-plus/basics/overview) — S905D3 四核,1.2 TOPS NPU,板载千兆网口。
+- [Orange Pi 3 LTS](/docs/products/orangepi-3-lts/basics/overview) — 全志 H6 四核,板载 8GB eMMC、Wi-Fi 5 与千兆网口。
+- [Orange Pi 3](/docs/products/orangepi-3/basics/overview) — 全志 H6 四核,PCIe 扩展,板载 Wi-Fi + 蓝牙。
+
+### CM 系列
+
+- [Orange Pi CM4](/docs/products/orangepi-cm4/basics/overview) — RK3566 核心板,0.8 TOPS NPU,55×40mm。
+- [Orange Pi CM5](/docs/products/orangepi-cm5/basics/overview) — RK3588S 核心板,6 TOPS NPU,3×100Pin 连接器,可选 CM5 Base 底板。
+
+### Zero 系列
+
+- [Orange Pi Zero 4](/docs/products/zero-4/basics/overview) — 全志 A733 八核,3 TOPS NPU,千兆网口与 Wi-Fi 6,50×55mm。
+- [Orange Pi Zero 3W](/docs/products/zero-3w/basics/overview) — 全志 A733 八核,3 TOPS NPU,Wi-Fi 6 + BT 5.4,65×32mm。
+- [Orange Pi Zero 3](/docs/products/zero-3/basics/overview) — 50×55mm 小尺寸,板载 Wi-Fi 5 与千兆网口。
+- [Orange Pi Zero 2W](/docs/products/zero-2w/basics/overview) — 30×65mm 超小尺寸,板载 Wi-Fi 5 与 16MB SPI Flash。
+- [Orange Pi Zero 2](/docs/products/zero-2/basics/overview) — 53×60mm 小尺寸,全志 H616、Wi-Fi 5 与千兆网口。
+- [Orange Pi Zero LTS](/docs/products/orangepi-zero-lts/basics/overview) — 全志 H2+ 四核,百兆网口与 Wi-Fi,低功耗版本。
+- [Orange Pi Zero Plus 2](/docs/products/orangepi-zero-plus-2/basics/overview) — 全志 H3 四核,Wi-Fi + 蓝牙与 8GB eMMC,45×46mm。
+- [Orange Pi Zero Plus](/docs/products/orangepi-zero-plus/basics/overview) — 全志 H5 四核,千兆网口与板载 Wi-Fi,46×48mm。
+- [Orange Pi Zero](/docs/products/orangepi-zero/basics/overview) — 全志 H2+ 四核,45×46mm,百兆网口与 Wi-Fi。
+
+### R1 系列
+
+- [Orange Pi R1 Plus LTS](/docs/products/orangepi-r1-plus-lts/basics/overview) — RK3328 四核,双千兆网口与 16MB SPI Flash,软路由优选。
+- [Orange Pi R1 Plus](/docs/products/orangepi-r1-plus/basics/overview) — RK3328 四核,双千兆网口,1GB 内存,支持 OpenWRT。
+- [Orange Pi R1](/docs/products/orangepi-r1/basics/overview) — 全志 H2+ 四核,双百兆网口与板载 Wi-Fi。
+
+### 经典系列
+
+- [Orange Pi 800](/docs/products/orangepi-800/basics/overview) — RK3399 键盘电脑,4GB 内存 + 64GB eMMC。
+- [Orange Pi Prime](/docs/products/orangepi-prime/basics/overview) — 全志 H5 四核,2GB 内存,千兆网口与 Wi-Fi+蓝牙。
+- [Orange Pi Win Plus](/docs/products/orangepi-win-plus/basics/overview) — 全志 A64 四核 64 位,1GB/2GB 内存,千兆网口。
+- [Orange Pi One Plus](/docs/products/orangepi-one-plus/basics/overview) — 全志 H6 四核,1GB 内存,千兆网口,68×48mm。
+- [Orange Pi PC 2](/docs/products/orangepi-pc-2/basics/overview) — 全志 H5 四核 64 位,1GB 内存,千兆网口。
+- [Orange Pi Lite 2](/docs/products/orangepi-lite-2/basics/overview) — 全志 H6 四核,板载 Wi-Fi + 蓝牙 4.1,69×48mm。
+- [Orange Pi Plus 2E](/docs/products/orangepi-plus-2e/basics/overview) — 全志 H3 四核,2GB 内存,16GB eMMC 与千兆网口。
+- [Orange Pi PC Plus](/docs/products/orangepi-pc-plus/basics/overview) — 全志 H3 四核,1GB 内存,8GB eMMC 与板载 Wi-Fi。
+- [Orange Pi PC](/docs/products/orangepi-pc/basics/overview) — 全志 H3 四核,1GB 内存,百兆网口与 3 个 USB 口。
+- [Orange Pi One](/docs/products/orangepi-one/basics/overview) — 全志 H3 四核,512MB 内存,百兆网口,69×48mm。
+- [Orange Pi Lite](/docs/products/orangepi-lite/basics/overview) — 全志 H3 四核,512MB 内存,板载 Wi-Fi。
+
+### IoT 与扩展
+
+- [Orange Pi 4G-IoT](/docs/products/orangepi-4g-iot/basics/overview) — MT6737 四核,支持 4G 通信,GPS/Wi-Fi/蓝牙/FM。
+- [Orange Pi 3G-IoT-A](/docs/products/orangepi-3g-iot-a/basics/overview) — MT6572 双核,支持 3G 通信,GPS/Wi-Fi/蓝牙/FM。
+- [Orange Pi 3G-IoT-B](/docs/products/orangepi-3g-iot-b/basics/overview) — MT6572 双核,支持 3G 通信,与 A 版存储配置不同。
+- [Orange Pi 2G-IoT](/docs/products/orangepi-2g-iot/basics/overview) — RDA8810PL 单核,集成 256MB 内存,支持 2G 通信。
+- [Orange Pi i96](/docs/products/orangepi-i96/basics/overview) — RDA8810PL 单核,256MB 内存,60×30mm 小尺寸。
+- [Orange Pi RK3399](/docs/products/orangepi-rk3399/basics/overview) — RK3399 六核,2GB/4GB 内存,双频 Wi-Fi 与千兆网口。
+- [Orange Pi AI Stick Lite](/docs/products/orangepi-ai-stick-lite/basics/overview) — Lightspeeur SPR2801S USB AI 加速棒,即插即用。
+
+> 也可从顶部「数字系列 / CM 系列 / Zero 系列 / 更多系列」菜单进入对应产品页。更多型号的文档欢迎通过 [社区与贡献](/docs/community/contributing) 参与补充。
+
+## 第一次使用?从通用流程开始
+
+1. [开箱与配件](/docs/getting-started/unboxing)
+2. [系统镜像烧录](/docs/getting-started/flash-image)
+3. [首次启动与登录](/docs/getting-started/first-boot)
+4. [网络配置](/docs/getting-started/network)
+
+> Orange Pi 4 Pro 用户也可直接看型号专属的[上手指南](/docs/products/orangepi-4-pro/guide/accessories)。
 
 ## 文档结构
 
 | 章节 | 内容 |
 | --- | --- |
-| **快速入门** | 开箱、烧录镜像、首次启动、网络与软件源配置 |
-| **硬件参考** | 规格参数、40Pin 引脚图、板载接口、扩展板选型 |
-| **外设与扩展** | GPIO / I2C / SPI / UART / PWM / ADC 实战案例 |
-| **系统开发** | 交叉编译、U-Boot、内核、设备树、Buildroot、驱动开发 |
+| **关于本站** | 站点说明、覆盖范围、数据来源与免责声明 |
+| **快速入门** | 开箱、烧录镜像、首次启动、网络与软件源(通用流程) |
+| **硬件参考** | 通用硬件参考:开发板概览、规格参数、40Pin 引脚、板载接口与扩展板配件 |
 | **参考资料** | 命令速查、常见问题、资源下载 |
-| **社区与贡献** | 文档贡献与问题反馈 |
+| **社区与贡献** | 文档贡献、问题反馈与创客群 |
 
-## 从哪里开始?
+## 资源下载
 
-- **第一次使用开发板** → [开箱与配件](/docs/getting-started/unboxing)
-- **想烧录系统** → [系统镜像烧录](/docs/getting-started/flash-image)
-- **想接传感器/外设** → [外设与扩展](/docs/peripherals/gpio)
-- **想编译内核/写驱动** → [交叉编译环境](/docs/development/cross-compile)
+- [下载镜像与资料](/docs/products/orangepi-4-pro/guide/download) — 4 Pro 官方镜像、源码、原理图、工具
+- [资源下载](/docs/reference/downloads) — 通用镜像、源码与文档入口
 
-## 关于本文档
+## 社区与贡献
 
-本文档面向香橙派系列开发板,内容以通用主线流程为主,不同型号的具体差异请以官方资料为准。
+文档还在持续完善中。发现错误或有补充,欢迎 [参与贡献](/docs/community/contributing) 或 [提交问题反馈](/docs/community/report-issue)。也可以加入 [创客群](/docs/community/maker-group) 与其他玩家一起交流。
 
-如果你发现文档中的错误或有补充,欢迎通过 [社区与贡献](/docs/community/contributing) 反馈。
+更多关于本站的范围与免责说明,见 [关于 Orange Pi 文档](/docs/about)。
+
+## 说明与提示
+
+:::note
+**适用型号**:Orange Pi 各型号参数与接口定义不同,请以对应产品页与官方资料为准。本站产品页参数整理自官方参数页,接线前请再次核对型号与修订版本。
+:::
+
+:::warning
+**供电安全**:只使用 5V Type-C 电源,并确认电流满足型号要求(Orange Pi 5 / 5 Plus 为 5V@4A,其余常见型号为 5V/3A)。供电不足会导致反复重启,电压高于 5V 可能损坏开发板。详见 [使用 40 pin 接口 5V 引脚供电](/docs/products/orangepi-4-pro/guide/power-40pin-5v)。
+:::

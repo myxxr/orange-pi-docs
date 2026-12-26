@@ -15,10 +15,10 @@ const config: Config = {
   },
 
   // 部署时改为你的站点地址
-  url: 'https://your-docusaurus-site.example.com',
-  baseUrl: '/',
+  url: 'https://myxxr.github.io',
+  baseUrl: '/orange-pi-docs/',
 
-  organizationName: 'your-org',
+  organizationName: 'myxxr',
   projectName: 'orange-pi-docs',
 
   onBrokenLinks: 'throw',
@@ -37,7 +37,7 @@ const config: Config = {
           routeBasePath: 'docs',
           // 请改成你的仓库地址,设为 undefined 可去掉"编辑此页"链接
           editUrl:
-            'https://github.com/your-org/orange-pi-docs/tree/main/',
+            'https://github.com/myxxr/orange-pi-docs/tree/main/',
         },
         blog: false,
         theme: {
@@ -49,15 +49,15 @@ const config: Config = {
 
   themeConfig: {
     // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/social-card.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },
     navbar: {
       title: '香橙派文档',
       logo: {
-        alt: '香橙派 Logo',
-        src: 'img/logo.svg',
+        alt: 'Orange Pi Logo',
+        src: 'img/logo.png',
       },
       items: [
         {
@@ -67,6 +67,29 @@ const config: Config = {
           label: '文档',
         },
         {to: '/docs/getting-started/unboxing', label: '快速开始', position: 'left'},
+        {
+          // 自定义产品系列菜单（顶栏铺开），见 src/theme/NavbarItem/ComponentTypes.tsx
+          // 数字系列内部按 Orange Pi 5 / 4 / 3 系列再分组，菜单自动展开为三栏
+          type: 'custom-productMenu',
+          series: '数字系列',
+          position: 'right',
+        } as any,
+        {
+          type: 'custom-productMenu',
+          series: 'CM 系列',
+          position: 'right',
+        } as any,
+        {
+          type: 'custom-productMenu',
+          series: 'Zero 系列',
+          position: 'right',
+        } as any,
+        {
+          type: 'custom-productMenu',
+          label: '更多系列',
+          series: ['R1 系列', '经典系列', 'IoT 与扩展'],
+          position: 'right',
+        } as any,
         {
           href: 'http://www.orangepi.cn/',
           label: '官方网站',
@@ -83,12 +106,31 @@ const config: Config = {
       style: 'dark',
       links: [
         {
+          title: '产品',
+          items: [
+            {label: 'Orange Pi 5 Ultra', to: '/docs/products/orangepi-5-ultra/basics/overview'},
+            {label: 'Orange Pi 5 Max', to: '/docs/products/orangepi-5-max/basics/overview'},
+            {label: 'Orange Pi 5 Pro', to: '/docs/products/orangepi-5-pro/basics/overview'},
+            {label: 'Orange Pi 5 Plus', to: '/docs/products/orangepi-5-plus/basics/overview'},
+            {label: 'Orange Pi 5B', to: '/docs/products/orangepi-5b/basics/overview'},
+            {label: 'Orange Pi 5', to: '/docs/products/orangepi-5/basics/overview'},
+            {label: 'Orange Pi CM5', to: '/docs/products/orangepi-cm5/basics/overview'},
+            {label: 'Orange Pi CM4', to: '/docs/products/orangepi-cm4/basics/overview'},
+            {label: 'Orange Pi 4 Pro', to: '/docs/products/orangepi-4-pro/basics/overview'},
+            {label: 'Orange Pi 3B', to: '/docs/products/orangepi-3b/basics/overview'},
+            {label: 'Orange Pi 3 Plus', to: '/docs/products/orangepi-3-plus/basics/overview'},
+            {label: 'Orange Pi 3 LTS', to: '/docs/products/orangepi-3-lts/basics/overview'},
+            {label: 'Orange Pi Zero 3', to: '/docs/products/zero-3/basics/overview'},
+            {label: 'Orange Pi Zero 2W', to: '/docs/products/zero-2w/basics/overview'},
+            {label: 'Orange Pi Zero 2', to: '/docs/products/zero-2/basics/overview'},
+          ],
+        },
+        {
           title: '文档',
           items: [
             {label: '快速入门', to: '/docs/getting-started/unboxing'},
             {label: '硬件参考', to: '/docs/hardware/overview'},
-            {label: '外设与扩展', to: '/docs/peripherals/gpio'},
-            {label: '系统开发', to: '/docs/development/setup'},
+            {label: '关于', to: '/docs/about'},
           ],
         },
         {
@@ -104,6 +146,7 @@ const config: Config = {
           items: [
             {label: '如何贡献', to: '/docs/community/contributing'},
             {label: '问题反馈', to: '/docs/community/report-issue'},
+            {label: '创客群', to: '/docs/community/maker-group'},
             {label: '官方网站', href: 'http://www.orangepi.cn/'},
           ],
         },

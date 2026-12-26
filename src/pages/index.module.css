@@ -20,4 +20,107 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.productSection {
+  padding: 2.5rem 0 0.5rem;
+}
+
+.quickSection {
+  padding: 2rem 0 3.5rem;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.sectionHeader h2 {
+  margin-bottom: 0.35rem;
+}
+
+.sectionDesc {
+  color: var(--ifm-color-emphasis-700);
+  margin: 0 auto;
+  max-width: 720px;
+}
+
+.productCard,
+.quickCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 14px;
+  background: var(--ifm-background-surface-color);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.productCard:hover,
+.quickCard:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: var(--ifm-global-shadow-lw);
+}
+
+.productImage {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+}
+
+.cardTop {
+  margin-bottom: 0.5rem;
+}
+
+.productName {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.productSummary {
+  color: var(--ifm-color-emphasis-700);
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+.cardActions {
+  margin-top: auto;
+}
+
+.badgeReady,
+.badgeWip {
+  display: inline-block;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+}
+
+.badgeReady {
+  background: var(--ifm-color-success-contrast-background);
+  color: var(--ifm-color-success-contrast-foreground);
+}
+
+.badgeWip {
+  background: var(--ifm-color-warning-contrast-background);
+  color: var(--ifm-color-warning-contrast-foreground);
+}
+
+.subSection {
+  margin-bottom: 2rem;
+}
+
+.subHeader {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subHeader h3 {
+  margin-bottom: 0.25rem;
 }

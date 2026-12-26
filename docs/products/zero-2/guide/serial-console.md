@@ -1,0 +1,69 @@
+---
+title: 调试串口
+description: Orange Pi Zero 2 调试串口接线、波特率与电脑端连接方法。
+slug: serial-console
+sidebar_position: 5
+---
+
+# Orange Pi Zero 2 调试串口
+
+调试串口用于查看启动日志和登录系统。本页按官方用户手册整理。
+
+## 位置说明
+
+Orange Pi Zero 2 引出调试串口(UART-TX、UART-RX、GND),按官方手册位置接线。
+
+## 硬件准备
+
+- **3.3V USB 转 TTL 模块**(电平必须是 3.3V)
+- 杜邦线若干
+- 模块需支持 **115200** 波特率
+
+## 接线
+
+| USB 转 TTL 模块 | 开发板调试串口 |
+| --- | --- |
+| GND | GND |
+| RX | TX |
+| TX | RX |
+
+TX/RX 需要交叉连接,GND 对 GND;无输出时可交换 TX/RX 再试。
+
+## 波特率
+
+Orange Pi Zero 2 的调试串口波特率为 **115200**。
+
+## Ubuntu 电脑(PuTTY)
+
+```bash title="确认设备节点"
+ls /dev/ttyUSB*
+```
+
+```bash title="安装并运行 PuTTY"
+sudo apt update
+sudo apt install -y putty
+sudo putty
+```
+
+Serial 页面设置:
+
+- Serial line to connect to:`/dev/ttyUSB0`(按实际节点修改)
+- Speed(baud):`115200`
+- Flow control:`None`
+
+回到 Session 页面,Connection type 选择 `Serial`,点击 Open 后给开发板上电即可看到日志。
+
+## Windows 电脑(MobaXterm)
+
+1. 安装 USB 转 TTL 模块驱动。
+2. 打开 MobaXterm → Session → Serial。
+3. 选择实际 COM 口,波特率 `115200`,点击 OK。
+4. 给开发板上电查看日志。
+
+## 常见问题
+
+- 无输出:检查 TX/RX 是否接反、模块是否为 3.3V、波特率是否为 115200、接线位置是否对准。
+- 乱码:确认波特率与流控参数正确。
+- 登录:用户名 `orangepi` / `root`,默认密码 `orangepi`。
+
+更多排查见[常见问题 FAQ](/docs/products/zero-2/guide/faq)。
