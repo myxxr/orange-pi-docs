@@ -45,6 +45,12 @@ Orange Pi 4 Pro 采用了全志 A733 八核处理器，集成八核高性能 CPU
 | [供电方式](/docs/products/orangepi-4-pro/guide/power) | Orange Pi 4 Pro 的 Type-C 电源要求、PoE 供电与 40Pin 5V 引脚供电说明。 |
 | [系统更新与软件源](/docs/products/orangepi-4-pro/guide/os-update) | Orange Pi 4 Pro 的 Ubuntu / Debian 系统更新、软件源替换与版本升级注意事项。 |
 | [常见问题 FAQ](/docs/products/orangepi-4-pro/guide/faq) | Orange Pi 4 Pro 启动、显示、烧录、网络与 GPIO 常见问题排查。 |
+## 社区折腾精选
+
+以下内容由社区开发者提供，属于非官方进阶方案，动手前请注意备份并阅读风险说明：
+
+- [移植主线 Linux 7.3.6（GPU/NPU/HDMI 全打通）](/docs/community-guides/kernel/4pro-mainline-7-3) — 将原厂 6.6.98 内核升级为主线 7.3.6，支持 PowerVR GPU、VIP9000 NPU 与 HDMI 桌面，提供安全旁路安装步骤。
+
 ## Orange Pi 4 Pro 的用途
 
 我们可以用它实现：

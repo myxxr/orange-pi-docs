@@ -1,0 +1,219 @@
+---
+title: Orange Pi 4 Pro 移植主线 Linux 7.3.6（GPU/NPU/HDMI 全打通）
+description: 社区教程整理：将 Orange Pi 4 Pro（全志 A733）从原厂 6.6.98 内核移植到主线 Linux 7.3.6-sun60i+，点亮 PowerVR GPU、VIP9000 NPU、HDMI 桌面与双声卡，附旁路安全安装命令与避坑复盘。
+slug: 4pro-mainline-7-3
+sidebar_position: 2
+tags: [orangepi-4-pro, mainline-kernel, allwinner-a733, gpu, npu]
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+# Orange Pi 4 Pro 移植主线 Linux 7.3.6（GPU/NPU/HDMI 全打通）
+
+Orange Pi 4 Pro 官方镜像停留在 Linux `6.6.98` BSP 内核。社区开发者 **侧身抱葱** 基于上游 `v7.3.6` 完成了 A733（`sun60iw2`）的主线内核移植，并通过「主线树内驱动 + 最小化树外（OOT）模块」的混合方案，让 PowerVR GPU、VIP9000 NPU、HDMI 2.0 桌面、Wi-Fi 6、蓝牙 5.4 和双声卡全部冷启动自动就绪。
+
+本文是对其公开视频与开源仓库的**导读与操作整理**，方便检索与复制命令；完整细节请以原作者仓库文档为准。
+
+| 项目 | 信息 |
+| --- | --- |
+| 适用型号 | **Orange Pi 4 Pro**（全志 A733 / `sun60iw2`，AXP8191 PMIC） |
+| 原厂内核 | Linux `6.6.98`（官方 BSP） |
+| 目标内核 | Linux `7.3.6-sun60i+`（对应预编译 Release **`v7.3.6-r1`**） |
+| 原作者 | B 站 UP 主 [侧身抱葱](https://space.bilibili.com/509468505) |
+| 原视频 | [【AI 神力】给香橙派 4 Pro 硬上主线 Linux 7.3.6！](https://www.bilibili.com/video/BV1Xv1VzdEKk/)（2026-11-29 发布） |
+| 主集成仓 | [wzk4work/orangepi4pro-mainline](https://github.com/wzk4work/orangepi4pro-mainline)（构建脚本、OOT 源码、避坑文档） |
+| 内核源码仓 | [wzk4work/linux-allwinner-a733](https://github.com/wzk4work/linux-allwinner-a733)（`7.3.x` 分支为 **`a733-7.3`**） |
+| 开源许可 | 源码 **GPL-2.0-only**；PowerVR 固件遵循上游固件自身许可 |
+
+:::warning
+**版本时效与变砖风险提醒**
+- **仓库更新很快**：作者主分支后续已推进到 Linux `7.4`（内核版本字符串变为 `7.4.0-sun60i-net+`，包名和目录名随之改变）。**如果你要复现本视频对应的效果，请固定使用 Release `v7.3.6-r1` 和 `a733-7.3` 分支**，不要直接拿最新 `main` 分支 README 里的包名套用到旧压缩包上。
+- 作者基于带 **eMMC + AXP8191 PMIC** 的板子验证。不同内存/存储版本或批次在动手前请核对硬件配置。
+- `sudo tar -xzf ... -C /` 会向根目录（`/boot`、`/lib/modules`）写入文件。操作前请备份系统镜像或重要数据，并准备一根 3.3V USB 转 TTL 串口线（用法见[调试串口的使用方法](/docs/products/orangepi-4-pro/guide/serial-console)）。原作者第一版没有串口线盲切内核直接失联，串口是折腾内核的保命工具。
+:::
+
+## 视频与封面
+
+<div style={{maxWidth: '760px'}}>
+  <a href="https://www.bilibili.com/video/BV1Xv1VzdEKk/" target="_blank" rel="noopener noreferrer">
+    <img src={useBaseUrl('/img/community/4pro-mainline-bv.jpg')} alt="给香橙派 4 Pro 硬上主线 Linux 7.3.6 视频封面" style={{width: '100%', borderRadius: '12px'}} />
+  </a>
+</div>
+
+<details>
+  <summary>点击展开站内嵌入播放器（高画质与弹幕请前往 B 站原页观看）</summary>
+  <div style={{marginTop: '12px'}}>
+    <iframe
+      src="https://player.bilibili.com/player.html?bvid=BV1Xv1VzdEKk&page=1"
+      style={{width: '100%', aspectRatio: '16 / 9', border: 0, borderRadius: '8px'}}
+      scrolling="no"
+      allowFullScreen={true}
+      title="BV1Xv1VzdEKk Bilibili 播放器"
+    />
+  </div>
+</details>
+
+<details>
+  <summary>原视频时间轴</summary>
+
+- `00:00` 开篇成果预览
+- `00:19` 第一幕：没有串口线的 OpenClaw 初版翻车
+- `00:44` 第二幕：串口一接，50MB 踩内存元凶浮出水面
+- `01:09` 第三幕：破冰启动，核心骨架全面点亮
+- `01:32` 硬核排坑 #1：58 万次中断风暴 & 144ns 逻辑分析仪破案蓝牙 5.4
+- `02:02` 硬核排坑 #2：PowerVR 真实硅片 BVNC 36.56.104.183 + HDMI 桌面
+- `02:25` 硬核排坑 #3：双声卡、NPU 推理与清零全部内核告警
+- `02:52` 真机 Fastfetch 与全外设验收成绩单
+- `03:12` GitHub 双仓库开源介绍
+
+</details>
+
+## 能点亮什么（`v7.3.6-r1` 实测结果）
+
+| 子系统 | 实现方案 | 实测状态 |
+| --- | --- | --- |
+| CPU / 大小核调频 | 主线 `cpufreq-dt` + A733 CCU 驱动 | 8 核全上线（2× A76 + 6× A55），最高约 2.0 GHz |
+| 千兆以太网 | 主线 `dwmac-sun55i` + YT8531 PHY | `1000Mbps/Full`（接口名 `end0`） |
+| Wi-Fi 6 / 蓝牙 5.4 | 树内 `aic8800` 系列驱动，复用系统自带固件 | `wlan0` 自动连接、`hci0` UP RUNNING |
+| USB / PCIe | `xhci-hcd`、Cadence Combophy、主线 PCIe RC | USB 3.1/2.0 正常识别，PCIe 根桥枚举成功 |
+| PowerVR GPU | **主线 `powervr` 驱动**（`drivers/gpu/drm/imagination`）+ 官方固件 | 探测真实硅片 `BVNC 36.56.104.183`，生成 `/dev/dri/card0` |
+| HDMI 2.0 桌面 | `sunxidrm.ko`（显示控制器驱动）+ LightDM / XFCE4 | `/dev/dri/card1` 输出桌面，冷启动自动进入 |
+| 双声卡 | `snd_soc_es8323`（ES8389  codec）+ HDMI 声卡 + DMA 驱动 | 板载声卡与 HDMI 音频两路声卡均工作 |
+| VIP9000 NPU | `vipcore.ko`（VIPLite `2.0.3.5-AW`，已修内核锁兼容问题） | `vpm_run` 跑通 `yolov5.nb`（视频简介实测约 126ms） |
+| CedarX VPU | `sunxi-ve.ko` | `/dev/cedar_dev` 正常注册 |
+| 稳定性 | — | 冷启动至桌面、NPU 推理全程 **0 内核 `WARNING` / `BUG` / `Oops`** |
+
+## 快速上手：预编译包安全旁路安装（推荐）
+
+这套安装最大的优势是 **「旁路并存」**：默认不会修改 `/boot/orangepiEnv.txt`，原厂 `6.6.98` 依然是默认启动内核。你通过串口在 U-Boot 命令行手动引导一次 `7.3.6` 进行测试，**不满意直接断电重启就回到原厂 6.6 系统**。
+
+### 1. 下载并校验预编译包
+
+在 **Orange Pi 4 Pro 本机系统内**（已联网、能正常运行原厂 Debian/Ubuntu）执行：
+
+```bash title="下载 v7.3.6-r1 预编译包与校验文件"
+mkdir -p ~/mainline-test && cd ~/mainline-test
+# 浏览器或 curl/wget 下载以下两个文件到当前目录：
+# https://github.com/wzk4work/orangepi4pro-mainline/releases/tag/v7.3.6-r1
+#   - orangepi4pro-linux-7.3.6-sun60i-r1.tar.gz（约 32.1 MB）
+#   - SHA256SUMS
+
+sha256sum -c SHA256SUMS
+```
+
+确认输出 `orangepi4pro-linux-7.3.6-sun60i-r1.tar.gz: OK` 后再解包：
+
+```bash title="旁路解包并重建模块依赖"
+sudo tar -xzf orangepi4pro-linux-7.3.6-sun60i-r1.tar.gz -C /
+sudo depmod -a 7.3.6-sun60i+
+```
+
+### 2. 拉取 PowerVR GPU 固件
+
+为保持开源许可证干净，PowerVR 固件（`rogue_36.56.104.183_v1.fw`）不直接打包在 Release 里，需要用仓库脚本从上游拉取。先克隆一份主仓库（切到 `v7.3.6-r1` 标签）拿到 `scripts/`：
+
+```bash title="获取脚本并拉取 GPU 固件"
+git clone --branch v7.3.6-r1 https://github.com/wzk4work/orangepi4pro-mainline.git
+cd orangepi4pro-mainline
+./scripts/fetch-firmware.sh
+```
+
+:::note
+Wi-Fi/蓝牙使用的 AIC8800 固件会直接复用原厂系统里已有的 `/lib/firmware/aic8800D80`，无需另外下载。
+:::
+
+### 3. 通过串口在 U-Boot 里试启动新内核
+
+1. 接好调试串口线，电脑端串口工具设为 **`115200 8N1`**，给开发板上电，在倒计时阶段按任意键打断自动启动，进入 U-Boot 命令行。
+2. 先在正常启动的原厂 Linux 里查出**根分区的 PARTUUID**（或者看现有 `/proc/cmdline` 里的 `root=` 参数）：
+
+```bash title="在 Linux 下查询根分区 PARTUUID（任选其一）"
+cat /proc/cmdline
+sudo blkid
+```
+
+3. 回到 U-Boot 命令行，逐行执行（作者原命令默认根文件系统位于 eMMC，即 `mmc dev 2`；若你从 TF 卡启动，请先执行 `mmc list` 确认卡槽对应的设备号，并相应修改 `mmc dev` 与 `load mmc` 参数）：
+
+```text title="U-Boot 手动引导 7.3.6（不会写入任何配置文件）"
+mmc dev 2; mmc rescan
+load mmc 2:1 0x41000000 /boot/uImage-7.3.6-a733-test
+load mmc 2:1 0x43000000 /boot/dtb-7.3.6-a733-test/allwinner/sun60i-a733-orangepi-4-pro.dtb
+fdt addr 0x43000000; fdt resize 65536
+setenv bootargs 'console=ttyS0,115200 earlycon=uart,mmio32,0x02500000 root=PARTUUID=<替换成你的根分区PARTUUID> rootfstype=ext4 rootwait rw panic=5 oops=panic'
+bootm 0x41000000 - 0x43000000
+```
+
+注意把上面 `bootargs` 里的占位符替换为第 2 步查到的真实 PARTUUID（只保留 UUID 字符串本身，不要带尖括号）。
+
+启动后登录系统，可用以下命令检查内核版本与外设：
+
+```bash
+uname -r          # 应输出 7.3.6-sun60i+
+ls /dev/dri/      # 应有 card0（PowerVR）、card1（HDMI）等节点
+ls /dev/vipcore   # NPU 设备节点
+ip link           # 查看 end0 与 wlan0
+```
+
+### 4.（可选）确认满意后设为默认启动
+
+**只有当你确认所有业务在新内核下正常后**才执行这一步。它会真正修改 `/boot/orangepiEnv.txt`：
+
+```bash title="切换默认启动到 7.3.6-sun60i+"
+sudo cp /boot/uImage-7.3.6-a733-test /boot/uImage-7.3.6-sun60i+
+sudo cp /boot/uInitrd-7.3.6-a733-test /boot/uInitrd-7.3.6-sun60i+
+sudo mkdir -p /boot/dtb-7.3.6-sun60i+/allwinner
+sudo cp /boot/dtb-7.3.6-a733-test/allwinner/sun60i-a733-orangepi-4-pro.dtb \
+        /boot/dtb-7.3.6-sun60i+/allwinner/sun60i-a733-orangepi-4-pro.dtb
+sudo sed -i 's/^kernel_release=.*/kernel_release=7.3.6-sun60i+/' /boot/orangepiEnv.txt
+```
+
+**如何回退到原厂 6.6.98：**
+- 只做第 3 步（没执行第 4 步）：直接断电重启即可回到原厂 `6.6.98`。
+- 已执行第 4 步：把 `/boot/orangepiEnv.txt` 中的 `kernel_release=` 改回原厂值（可用 `sudo sed -i 's/^kernel_release=.*/kernel_release=6.6.98/' /boot/orangepiEnv.txt`，具体原厂完整版本号可在 `/boot/` 目录下查看原厂 `uImage-*` 文件名核对），保存后重启。若系统已无法进 Linux，可通过串口进 U-Boot 手动指定原厂内核启动，或重新烧录 TF 卡备份恢复。
+
+## 进阶：从源码编译
+
+需要改驱动或打补丁时，可从源码构建（支持板子本机原生编译，也支持 x86_64 主机交叉编译 `CROSS_COMPILE=aarch64-linux-gnu-`）。注意内核分支要对应 `a733-7.3`：
+
+```bash title="源码编译 7.3.x 版本（在主机构建或板端构建）"
+# 两个仓库并排克隆
+git clone https://github.com/wzk4work/orangepi4pro-mainline.git
+git clone --depth=1 -b a733-7.3 https://github.com/wzk4work/linux-allwinner-a733.git
+
+cd orangepi4pro-mainline
+
+# 1. 编译内核 Image、32 位 Legacy uImage、DTB 与树内模块
+KERNEL_SRC=../linux-allwinner-a733 ./scripts/build-kernel.sh
+
+# 2. 按依赖顺序编译全部 OOT 模块（DMA、DRM、声卡、NPU、VPU）
+./scripts/build-oot.sh
+
+# 3. 在板端执行旁路安装并拉取固件
+./scripts/install-safe.sh
+./scripts/fetch-firmware.sh
+```
+
+## 为什么难搞：原作者踩过的 6 个核心坑
+
+这部分对想做其他全志新平台移植的人尤其有参考价值（详见原仓库 [`docs/porting-guide.md`](https://github.com/wzk4work/orangepi4pro-mainline/blob/v7.3.6-r1/docs/porting-guide.md) 完整 15 项复盘）：
+
+1. **没有串口的「AI 盲改」直接失联**：第一版作者没有串口线，用 OpenClaw + ChatGPT 直接切内核，结果启动失联无法排错——有串口日志后才真正开始破案。
+2. **50.26 MiB 镜像踩爆内存 / uImage 尺寸红线**：全志原厂 U-Boot 走 **32 位 ARM Legacy uImage** 引导（`mkimage -A arm`，不能是 `-A arm64`），加载地址 `0x41000000` 与 DTB 地址 `0x43000000` 之间只隔 **32 MiB**。因此未压缩 `uImage` 必须严格 **小于 28 MiB**，否则内核还没启动就把后面的 DTB 区域踩坏了（`build-kernel.sh` 已内置大小检查）。
+3. **58 万次 UART 中断风暴**：早期内核配置下串口控制器触发海量中断把 CPU 拖死，需要从设备树/驱动中断配置上定位处理。
+4. **蓝牙 5.4 的 1.8V 与 3.4V 电平谜案**：蓝牙串口波形异常，作者现场写了约 20 行 C 代码在板子上当「144ns 级逻辑分析仪」，最终定位到蓝牙相关电源轨（`BLDO5/CLDO1` 1.8V）配置问题。
+5. **PowerVR 真实硅片版本探测**：A733 集成的 GPU 硅片版本为 `BVNC 36.56.104.183`，主线 `powervr` 驱动需要匹配准确的 BVNC 并配合对应官方固件，才能正常初始化。
+6. **双 DRM 设备抢桌面**：系统里同时存在 PowerVR GPU（`/dev/dri/card0`）和显示输出控制器 `sunxidrm`（`/dev/dri/card1`）两个 DRM 节点，X11 默认可能选错主显示设备。仓库通过 `configs/xorg/10-sunxi-drm.conf` 指定 `PrimaryGPU` 解决，保证 XFCE4 正确跑在 `sunxidrm` 上。
+
+## 已知限制（7.3.6 版本）
+
+- **PowerVR Vulkan 对 Mesa 版本有要求**：`7.3.6-r1` 的 GPU 内核驱动和固件已就绪，但原厂 Debian 12 自带 Mesa `22.3.6` / `libdrm 2.4.114` 太旧，**跑不了 PowerVR 开源 Vulkan**（需要 Mesa `24.1+` 且 `libdrm >= 2.4.119`）。作者后来在 Debian 13（`trixie-backports` 的 Mesa `26.1.6`）上跑通了 Vulkan 1.2 和 Zink OpenGL，可参考仓库的 [`docs/debian13-upgrade-guide.md`](https://github.com/wzk4work/orangepi4pro-mainline/blob/main/docs/debian13-upgrade-guide.md)。当前在 7.3.6 上 NPU 推理请直接用 `vipcore`。
+- **NPU 暂不能走主线 `etnaviv`**：A733 的 NPU 硬件 ID 是 VeriSilicon VIP9000（`chipModel=0x9000`），而 7.3.6 主线 `etnaviv_hwdb.c` 只收录到 `0x8000`，所以当前推理仍依赖 `vipcore.ko`。
+- **不要运行中热卸载 `sunxidrm`**：更新显示模块后请直接重启验证，不要 `rmmod sunxidrm`，否则容易导致显示栈异常。
+- **早期 `using dummy regulator` 日志非故障**：开机 0.99s～3.45s 左右部分 GPIO bank 或未接屏时的 `Goodix-TS` 出现该提示属于正常现象，与原厂 BSP 行为一致。
+
+## 相关链接
+
+- 原视频：[B 站 BV1Xv1VzdEKk](https://www.bilibili.com/video/BV1Xv1VzdEKk/) · 作者主页：[侧身抱葱](https://space.bilibili.com/509468505)
+- 主仓库（含脚本、OOT 源码）：[orangepi4pro-mainline](https://github.com/wzk4work/orangepi4pro-mainline) · [v7.3.6-r1 预编译包下载](https://github.com/wzk4work/orangepi4pro-mainline/releases/tag/v7.3.6-r1)
+- 内核源码仓：[linux-allwinner-a733](https://github.com/wzk4work/linux-allwinner-a733)（7.3.x 分支：`a733-7.3`）
+- 本站基础文档：[Orange Pi 4 Pro 基本介绍](/docs/products/orangepi-4-pro/basics/overview) · [调试串口的使用方法](/docs/products/orangepi-4-pro/guide/serial-console)

@@ -70,6 +70,7 @@ const config: Config = {
           label: '文档',
         },
         {to: '/docs/getting-started/unboxing', label: '快速开始', position: 'left'},
+        {to: '/docs/community-guides', label: '社区折腾', position: 'left'},
         {
           // 自定义产品系列菜单（顶栏铺开），见 src/theme/NavbarItem/ComponentTypes.tsx
           // 数字系列内部按 Orange Pi 5 / 4 / 3 系列再分组，菜单自动展开为三栏
@@ -129,6 +130,7 @@ const config: Config = {
           items: [
             {label: '快速入门', to: '/docs/getting-started/unboxing'},
             {label: '硬件参考', to: '/docs/hardware/overview'},
+            {label: '社区折腾', to: '/docs/community-guides'},
             {label: '关于', to: '/docs/about'},
           ],
         },
