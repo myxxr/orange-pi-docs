@@ -4,6 +4,10 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+// 站点地址:默认用于自有服务器根路径部署;GitHub Pages 构建时通过环境变量覆盖为子路径
+const siteUrl = process.env.SITE_URL || 'https://orangepi-docs.myxxr.top';
+const siteBaseUrl = process.env.SITE_BASE_URL || '/';
+
 const config: Config = {
   title: '香橙派文档',
   tagline: 'Orange Pi 开发板使用与开发指南',
@@ -14,9 +18,8 @@ const config: Config = {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
-  // 部署时改为你的站点地址
-  url: 'https://myxxr.github.io',
-  baseUrl: '/orange-pi-docs/',
+  url: siteUrl,
+  baseUrl: siteBaseUrl,
 
   organizationName: 'myxxr',
   projectName: 'orange-pi-docs',

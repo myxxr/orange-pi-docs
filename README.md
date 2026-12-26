@@ -45,16 +45,21 @@ npm run build
 
 ## 部署
 
-本站通过 GitHub Actions 自动部署到 GitHub Pages:
+### 自有服务器(主站)
+
+- 地址:https://orangepi-docs.myxxr.top/(根路径,默认构建即用此配置)
+- 构建:`npm run build`,把 `build/` 上传到服务器 `/var/www/orange-pi-docs/`
+- Nginx 配置见 [`deploy/nginx.conf`](./deploy/nginx.conf)
+- HTTPS:服务器上执行 `certbot --nginx -d orangepi-docs.myxxr.top`
+
+### GitHub Pages(备用)
 
 - 仓库:https://github.com/myxxr/orange-pi-docs
-- 站点:https://myxxr.github.io/orange-pi-docs/
-- 工作流:`.github/workflows/deploy.yml`(push 到 main 或手动触发)
+- 地址:https://myxxr.github.io/orange-pi-docs/
+- 工作流:`.github/workflows/deploy.yml`,构建时通过 `SITE_URL` / `SITE_BASE_URL` 环境变量把 baseUrl 设为 `/orange-pi-docs/`
 - 仓库 Pages 设置中 Source 需为 **GitHub Actions**
 
-相关配置(`docusaurus.config.ts`):`url`、`baseUrl: '/orange-pi-docs/'`、`organizationName`、`projectName`、`editUrl`。
-
-> 若使用自定义域名,请同步修改 `url` 与 `baseUrl`。
+相关配置(`docusaurus.config.ts`):默认 `url: 'https://orangepi-docs.myxxr.top'`、`baseUrl: '/'`,可用环境变量 `SITE_URL` / `SITE_BASE_URL` 覆盖。
 
 ## 官方资料
 
