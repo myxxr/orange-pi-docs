@@ -27,7 +27,7 @@ sidebar_position: 2
 | 按键 | 电源按键(SW4) |
 | 指示灯 | 黄灯、红灯(状态见下) |
 | 红外 | 支持香橙派红外遥控器 |
-| 供电 | Type-C 5V/2A(5V/3A 亦可;参数页标注 5V3A) |
+| 供电 | Type-C 5V/3A |
 | 支持系统 | Android 9.0、Ubuntu、Debian 等 |
 | 尺寸 / 重量 | 85mm × 56mm / 45g |
 
@@ -36,7 +36,7 @@ sidebar_position: 2
 :::
 
 :::warning
-**供电**:使用 Type-C 5V/2A(5V/3A 亦可)电源,不要接入高于 5V 的适配器。
+**供电**:使用 Type-C 5V/3A电源,不要接入高于 5V 的适配器。
 :::
 
 下一步建议查看[快速上手](/docs/products/orangepi-3-lts/guide/quick-start)或[镜像烧录](/docs/products/orangepi-3-lts/guide/flashing)。

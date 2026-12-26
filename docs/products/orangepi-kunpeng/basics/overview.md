@@ -42,6 +42,7 @@ Orange Pi Kunpeng Pro 是一款面向鲲鹏与昇腾原生开发生态的开发�
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-kunpeng/guide/gpio) | Kunpeng Pro 40Pin 排针功能（含 I2S）、引脚图与设备节点。 |
 | [网络与远程登录](/docs/products/orangepi-kunpeng/guide/network) | Kunpeng Pro openEuler 默认静态 IP 192.168.10.8 的修改、Wi-Fi 天线安装、SSH 与 VNC。 |
 | [供电、散热与硬件版本](/docs/products/orangepi-kunpeng/guide/power-version) | Kunpeng Pro 的 PD 供电、12V 风扇、3 串电池接口及 v1.1/v1.2 版本差异。 |
+| [下载镜像与资料](/docs/products/orangepi-kunpeng/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

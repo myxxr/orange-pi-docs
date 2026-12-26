@@ -42,6 +42,7 @@ Orange Pi AIFLY 是一款面向无人机机载视觉与低功耗边缘场景设�
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-aifly/guide/gpio) | AIFLY 40Pin 引脚图（支持 ADC 与 PCM）及外设接线说明。 |
 | [网络与数据回传](/docs/products/orangepi-aifly/guide/network) | AIFLY 千兆以太网与 Wi-Fi 5 网络配置及 SSH 远程管理。 |
 | [供电与低功耗设计](/docs/products/orangepi-aifly/guide/power) | AIFLY 的 5V Type-C 供电、5.2W 典型功耗与机载电池供电建议。 |
+| [下载镜像与资料](/docs/products/orangepi-aifly/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

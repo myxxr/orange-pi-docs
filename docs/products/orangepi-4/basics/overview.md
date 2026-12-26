@@ -21,7 +21,7 @@ Orange Pi 4 采用瑞芯微 RK3399 六核处理器,配备双通道 4GB LPDDR4 �
 - **内存**: 双通道 4GB LPDDR4
 - **存储**: 16GB EMMC （空贴 EMMC 的版本没有）; TF 卡插槽
 - **网络 / 无线**: 10/100/1000Mbps 以太网 ( Realtek RTL8211E )
-- **供电**: DC 5V/3A 或 DC 5V/4A; TYPE-C 5V/3A 或 TYPE-C 5V/4A
+- **供电**: DC 5V/3A 或 Type-C 5V/3A
 - **尺寸**: 91mm×55.7mm
 
 ## 文档导航
@@ -30,6 +30,7 @@ Orange Pi 4 采用瑞芯微 RK3399 六核处理器,配备双通道 4GB LPDDR4 �
 | --- | --- |
 | [Orange Pi 4 硬件规格](/docs/products/orangepi-4/basics/hardware-specs) | 处理器、内存、存储、接口、供电与尺寸完整参数表 |
 | [快速上手](/docs/products/orangepi-4/guide/quick-start) | 配件清单、烧录镜像与首次启动步骤 |
+| [下载镜像与资料](/docs/products/orangepi-4/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 通用流程可参考[快速入门](/docs/getting-started/unboxing)与[硬件参考](/docs/hardware/overview)。
 

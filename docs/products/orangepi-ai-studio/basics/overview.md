@@ -42,6 +42,7 @@ Orange Pi AI Studio 是基于昇腾 310P 处理器的高性能 USB4 推理解析
 | [状态监控与风扇](/docs/products/orangepi-ai-studio/guide/npu-monitoring) | AI Studio 的三个 LED 含义、npu-smi 温度/功率/利用率查询、风扇 PWM 与过温保护。 |
 | [大模型推理与预置案例](/docs/products/orangepi-ai-studio/guide/inference) | AI Studio 预装模型与案例路径、CANN/MindSpore 环境与 MindIE 推理快速体验。 |
 | [常见故障排查](/docs/products/orangepi-ai-studio/guide/troubleshooting) | AI Studio 不识别、USB4 不通、初始化失败、功率温度与风扇故障排查。 |
+| [下载镜像与资料](/docs/products/orangepi-ai-studio/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

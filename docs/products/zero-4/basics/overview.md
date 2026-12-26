@@ -53,6 +53,7 @@ Orange Pi Zero 4 是一款 50×55mm 的小尺寸单板计算机,搭载全志 A73
 | [网络配置](/docs/products/zero-4/guide/network) | 千兆网口、Wi-Fi 6、静态 IP 与 SSH |
 | [GPIO 与扩展接口](/docs/products/zero-4/guide/gpio) | 26Pin / 13Pin / 16Pin FPC 与官方引脚图 |
 | [供电方式](/docs/products/zero-4/guide/power) | Type-C 5V/3A 供电与双 Type-C 口区分 |
+| [下载镜像与资料](/docs/products/zero-4/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

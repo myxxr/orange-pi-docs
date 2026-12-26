@@ -42,6 +42,7 @@ Orange Pi 6 Plus 是一款面向端侧大模型与高性能边缘计算的旗舰
 | [双 5G 网络与 Wi-Fi 扩展](/docs/products/orangepi-6-plus/guide/network) | Orange Pi 6 Plus 双 5G 以太网配置与 M.2 KEY-E Wi-Fi 模块使用。 |
 | [供电与电池管理](/docs/products/orangepi-6-plus/guide/power-battery) | Orange Pi 6 Plus 的 100W PD 供电、板对板电池接口与充电指示灯。 |
 | [多屏显示与视频接口](/docs/products/orangepi-6-plus/guide/display-io) | Orange Pi 6 Plus 的 DP 1.4 / HDMI 2.0 / eDP / Type-C DP 多显示输出说明。 |
+| [下载镜像与资料](/docs/products/orangepi-6-plus/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

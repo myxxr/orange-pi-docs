@@ -24,7 +24,7 @@ sidebar_position: 12
 
 ## 备选方案:排针 5V 引脚供电
 
-26Pin 的 5V 引脚供电:使用 5V/2A 适配器与 USB A 转杜邦线电源线,红线接 5V、黑线接 GND,切勿接反;不稳定时换回 Type-C 供电。
+26Pin 的 5V 引脚供电:使用 5V/3A 适配器与 USB A 转杜邦线电源线,红线接 5V、黑线接 GND,切勿接反;不稳定时换回 Type-C 供电。
 
 详见 [GPIO 与排针](/docs/products/orangepi-3-lts/guide/gpio)。
 

@@ -23,7 +23,7 @@ sidebar_position: 2
 | 视频输入 | MIPI-CSIx2 摄像头接口 (MIPI_RX0、MIPI_TX1/RX1) |
 | 音频输出 | 3.5mm 耳机孔; HDMI2.0a |
 | 音频输入 | 板载 MIC; 耳机录音 |
-| 电源 | DC 5V/3A 或 DC 5V/4A; TYPE-C 5V/3A 或 TYPE-C 5V/4A |
+| 电源 | DC 5V/3A 或 Type-C 5V/3A |
 | USB 端口 | USB2.0 HOST x 2; USB3.0 HOST x 1; USB3.0 Type-C x 1 |
 | Low-level peripherals | 40pin 排针(带有 I2Cx2、SPIx1/UART 以及 GPIOx8) |
 | Mini-PCIE | 24pin mini-PCIE 接口 |

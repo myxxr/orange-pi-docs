@@ -14,14 +14,14 @@ sidebar_position: 1
 | 配件 | 说明 |
 | --- | --- |
 | TF 卡 | 8GB 及以上,Class 10 及以上,建议使用品牌卡 |
-| 电源 | DC 5V/3A 或 DC 5V/4A; TYPE-C 5V/3A 或 TYPE-C 5V/4A |
+| 电源 | DC 5V/3A 或 Type-C 5V/3A |
 | 显示器与线缆 | HDMI 2.0 x 1( Type-A ), 支持 4K@60 帧输出; DP 1.2 x1 (DisplayPort) , 支持 4K@60 帧输出; 支持双通道 MIPI-DSI （每通道 4 线） |
 | USB 键鼠 | 标准 USB 接口即可 |
 | 网线(可选) | 插入板载网口用于有线网络 |
 | USB 转 TTL(可选) | 3.3V 电平,用于查看启动日志；接线与波特率以官方手册为准 |
 
 :::warning
-**电源要求**:DC 5V/3A 或 DC 5V/4A; TYPE-C 5V/3A 或 TYPE-C 5V/4A。不要使用电压不符的电源适配器,也不要仅依赖电脑 USB 口为开发板供电。
+**电源要求**:DC 5V/3A 或 Type-C 5V/3A。不要使用电压不符的电源适配器,也不要仅依赖电脑 USB 口为开发板供电。
 :::
 
 ## 下载镜像

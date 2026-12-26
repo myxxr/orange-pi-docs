@@ -12,7 +12,7 @@ sidebar_position: 2
 | 配件 | 要求与说明 |
 | --- | --- |
 | TF 卡 | 最小 8GB,Class 10 及以上;建议使用闪迪 TF 卡 |
-| 电源 | Type-C **5V/2A**(5V/3A 亦可) |
+| 电源 | Type-C **5V/3A** |
 | 显示器与线材 | **Micro HDMI** 转 HDMI 线 + HDMI 显示器 |
 | USB 键鼠 | 通过 USB 接口连接(Type-C 转 USB/扩展板) |
 | 网线 | 可选,千兆网口 |
@@ -21,7 +21,7 @@ sidebar_position: 2
 
 ## 电源要求
 
-Type-C 5V/2A(5V/3A 亦可)。
+Type-C 5V/3A。
 
 :::warning
 **只使用 5V 电源**:不要使用高于 5V 的适配器。供电不足会导致无法启动、反复重启或外设不稳定。

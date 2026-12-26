@@ -43,6 +43,7 @@ Orange Pi 6 是搭载此芯（CIX）P1 平台处理器的高性能边缘与端�
 | [网络与 Wi-Fi 扩展](/docs/products/orangepi-6/guide/network) | Orange Pi 6 双 2.5G 网口配置与 M.2 KEY-E Wi-Fi 模块安装使用。 |
 | [供电、散热与接口布局](/docs/products/orangepi-6/guide/power) | Orange Pi 6 的 PD 20V 供电要求、风扇调速与板载按键/接口说明。 |
 | [多系统支持说明](/docs/products/orangepi-6/guide/os-notes) | Orange Pi 6 支持的 OpenHarmony、Debian、Ubuntu、Android、Windows 与 ROS2 系统特点。 |
+| [下载镜像与资料](/docs/products/orangepi-6/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

@@ -30,6 +30,7 @@ Orange Pi 4B 在 RK3399 六核平台基础上集成了 2.8 TOPS NPU(SPR2801S),�
 | --- | --- |
 | [Orange Pi 4B 硬件规格](/docs/products/orangepi-4b/basics/hardware-specs) | 处理器、内存、存储、接口、供电与尺寸完整参数表 |
 | [快速上手](/docs/products/orangepi-4b/guide/quick-start) | 配件清单、烧录镜像与首次启动步骤 |
+| [下载镜像与资料](/docs/products/orangepi-4b/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 通用流程可参考[快速入门](/docs/getting-started/unboxing)与[硬件参考](/docs/hardware/overview)。
 

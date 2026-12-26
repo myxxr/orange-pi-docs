@@ -42,6 +42,7 @@ Orange Pi AIpro（8T）是香橙派与华为昇腾生态合作的 AI 开发板�
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-aipro-8t/guide/gpio) | AIpro 8T 40Pin 排针功能、wiringOP 安装与引脚图。 |
 | [AI 应用与昇腾开发](/docs/products/orangepi-aipro-8t/guide/ai-development) | AIpro 8T 的昇腾 AI 环境、MindSpore 在线推理样例与内存/Swap 注意事项。 |
 | [供电、风扇与电池](/docs/products/orangepi-aipro-8t/guide/power) | AIpro 8T 的 20V PD-65W 供电、12V/风扇接口、3 串电池接口与按键说明。 |
+| [下载镜像与资料](/docs/products/orangepi-aipro-8t/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

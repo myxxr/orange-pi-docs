@@ -42,6 +42,7 @@ Orange Pi RV2 是一款 RISC-V 架构的 AI 开发板，搭载开芯微 Ky X1 �
 | [GPIO 与 26Pin 排针](/docs/products/orangepi-rv2/guide/gpio) | RV2 26Pin 排针功能、官方引脚图与 5V 引脚供电说明。 |
 | [网络配置](/docs/products/orangepi-rv2/guide/network) | RV2 双千兆网口、Wi-Fi 5（AP6256）连接与静态 IP 设置。 |
 | [供电与散热](/docs/products/orangepi-rv2/guide/power) | RV2 的 5V/5A 非 PD 供电要求、排针输出与按键说明。 |
+| [下载镜像与资料](/docs/products/orangepi-rv2/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

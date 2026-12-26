@@ -42,6 +42,7 @@ Orange Pi AI Station 是一款定位「176 TOPS 算力的 AI 迷你 PC」的独�
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-ai-station/guide/gpio) | AI Station 40Pin 扩展接口（I2C/SPI/PWM/GPIO/UART）与官方引脚图。 |
 | [网络配置](/docs/products/orangepi-ai-station/guide/network) | AI Station 双千兆网口、板贴 Wi-Fi/BT 模块与 SSH 网络管理。 |
 | [供电、散热与硬件接口](/docs/products/orangepi-ai-station/guide/power) | AI Station 的 DC 12V/10A 圆口供电、12V 风扇、USB 限流与按键说明。 |
+| [下载镜像与资料](/docs/products/orangepi-ai-station/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

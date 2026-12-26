@@ -14,7 +14,7 @@ sidebar_position: 1
 | 配件 | 说明 |
 | --- | --- |
 | TF 卡 | 最小 8GB,Class 10 及以上;建议使用品牌卡 |
-| 电源 | Type-C **5V/2A**(5V/3A 亦可) |
+| 电源 | Type-C **5V/3A** |
 | 显示器与线材 | **Micro HDMI** 转 HDMI 线 + HDMI 显示器 |
 | USB 键鼠 | 标准 USB 接口即可 |
 | 网线 | 可选,板载千兆网口 |
@@ -48,7 +48,7 @@ sidebar_position: 1
 6. 等待系统启动;需要看启动日志时连接[调试串口](/docs/products/zero-3/guide/serial-console)。
 
 :::warning
-**供电**:使用 Type-C 5V/2A(或 5V/3A)电源,不要接入高于 5V 的适配器,也不要仅依赖电脑 USB 口供电。外设较多时供电不足会导致不稳定。
+**供电**:使用 Type-C 5V/3A(或 5V/3A)电源,不要接入高于 5V 的适配器,也不要仅依赖电脑 USB 口供电。外设较多时供电不足会导致不稳定。
 :::
 
 ## 登录系统

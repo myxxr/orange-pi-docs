@@ -30,6 +30,7 @@ Orange Pi AI Stick Lite 是一款 USB AI 加速棒,内置 Lightspeeur SPR2801S �
 | --- | --- |
 | [Orange Pi AI Stick Lite 硬件规格](/docs/products/orangepi-ai-stick-lite/basics/hardware-specs) | AI 处理器、接口、带宽、支持模型与尺寸参数表 |
 | [快速上手](/docs/products/orangepi-ai-stick-lite/guide/quick-start) | 接入主机、识别设备与工具链说明 |
+| [下载镜像与资料](/docs/products/orangepi-ai-stick-lite/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

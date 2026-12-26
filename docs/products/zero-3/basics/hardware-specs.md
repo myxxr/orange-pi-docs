@@ -25,7 +25,7 @@ sidebar_position: 2
 | 扩展口 | 26Pin(含 I2C×1、SPI×1、UART×1 及多个 GPIO);13Pin(USB 2.0 HOST×2、TV-OUT、LINE OUT、IR-RX、3 个 GPIO) |
 | 调试串口 | 3Pin 调试串口(UART-TX、UART-RX、GND),波特率 115200 |
 | 指示灯 / 红外 | 红/绿双灯(软件控制:U-Boot 阶段红灯亮,进入系统后绿灯闪烁);支持红外遥控(通过 13Pin 扩展板) |
-| 供电 | Type-C 5V/2A(5V/3A 亦可) |
+| 供电 | Type-C 5V/3A |
 | 支持系统 | Android 12 TV、Debian 11/12、Ubuntu 20.04/22.04 |
 | 尺寸 | 50mm × 55mm |
 
@@ -34,7 +34,7 @@ sidebar_position: 2
 :::
 
 :::warning
-**供电**:使用 Type-C 5V/2A(5V/3A 亦可)电源,不要使用高于 5V 的电源,也不要仅依靠电脑 USB 口供电。
+**供电**:使用 Type-C 5V/3A电源,不要使用高于 5V 的电源,也不要仅依靠电脑 USB 口供电。
 :::
 
 :::note

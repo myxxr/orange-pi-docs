@@ -38,7 +38,7 @@ Orange Pi Zero 3 采用全志 H618 四核处理器,尺寸小巧(50mm × 55mm),�
 | [无线与蓝牙](/docs/products/zero-3/guide/wireless) | Orange Pi Zero 3 板载 Wi-Fi 5 与蓝牙 5.0 的连接方法。 |
 | [存储与启动介质](/docs/products/zero-3/guide/storage) | Orange Pi Zero 3 的 TF 卡与 SPI Flash 存储说明。 |
 | [显示与视频输出](/docs/products/zero-3/guide/display) | Orange Pi Zero 3 的 Micro HDMI 与 TV-OUT 显示输出说明。 |
-| [供电方式](/docs/products/zero-3/guide/power) | Orange Pi Zero 3 的 Type-C 5V/2A 供电要求与 26Pin / 13Pin 5V 引脚供电说明。 |
+| [供电方式](/docs/products/zero-3/guide/power) | Orange Pi Zero 3 的 Type-C 5V/3A 供电要求与 26Pin / 13Pin 5V 引脚供电说明。 |
 | [系统更新与软件源](/docs/products/zero-3/guide/os-update) | Orange Pi Zero 3 的 Debian / Ubuntu 系统更新、软件源替换与版本升级注意事项。 |
 | [常见问题 FAQ](/docs/products/zero-3/guide/faq) | Orange Pi Zero 3 启动、显示、烧录、网络、串口与 GPIO 常见问题排查。 |
 

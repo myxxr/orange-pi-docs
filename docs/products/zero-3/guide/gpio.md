@@ -51,9 +51,9 @@ git clone https://github.com/orangepi-xunlong/wiringOP.git -b next
 
 ## 使用 26Pin / 13Pin 的 5V 引脚供电
 
-官方**推荐使用 Type-C 5V/2A(或 5V/3A)供电**。如果确实要通过 26Pin 或 13Pin 的 5V 引脚供电:
+官方**推荐使用 Type-C 5V/3A(或 5V/3A)供电**。如果确实要通过 26Pin 或 13Pin 的 5V 引脚供电:
 
-- 使用能提供 5V/2A 或 5V/3A 的电源适配器与电源线;不建议用电脑 USB 口供电(外设较多时会不稳定)。
+- 使用能提供 5V/3A 的电源适配器与电源线;不建议用电脑 USB 口供电(外设较多时会不稳定)。
 - 红色线接 5V 引脚,黑色线接 GND,切勿接反。
 - 若出现不稳定,请换回 Type-C 电源供电。
 

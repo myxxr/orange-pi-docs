@@ -12,7 +12,7 @@ sidebar_position: 14
 ## 上电后 Micro HDMI 无画面
 
 1. 确认使用 **Micro HDMI** 转 HDMI 线,并选对显示器输入源。
-2. 确认使用 Type-C **5V/2A(5V/3A 亦可)** 电源,不要用高于 5V 的适配器。
+2. 确认使用 Type-C **5V/3A** 电源,不要用高于 5V 的适配器。
 3. 确认 TF 卡镜像匹配 Orange Pi Zero 3。
 4. 连接[调试串口](/docs/products/zero-3/guide/serial-console)(115200)查看启动日志。
 
@@ -40,9 +40,9 @@ sidebar_position: 14
 
 Zero 3 板载 Wi-Fi 5 + 蓝牙 5.0。先执行 `nmcli device status` 与 `rfkill list`,确认未被禁用;详见[无线与蓝牙](/docs/products/zero-3/guide/wireless)。
 
-## 供电用 5V/2A 还是 5V/3A?
+## 电源要用多大的?
 
-官方手册推荐 Type-C **5V/2A**,5V/3A 也可以;不要用高于 5V 的电源,外设较多时不要仅靠电脑 USB 口供电。详见[供电方式](/docs/products/zero-3/guide/power)。
+官方参数页标注供电为 Type-C **5V/3A**。请使用 5V/3A 电源适配器,不要用高于 5V 的电源,外设较多时不要仅靠电脑 USB 口供电。详见[供电方式](/docs/products/zero-3/guide/power)。
 
 ## 默认密码是什么?
 

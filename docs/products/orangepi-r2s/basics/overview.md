@@ -42,6 +42,7 @@ Orange Pi R2S 是一款面向软路由与网络设备的 RISC-V 开发板，采�
 | [四网口网络配置](/docs/products/orangepi-r2s/guide/network) | R2S 的 2 个千兆 + 2 个 2.5G 网口测试、IP 查看与静态 IP 设置。 |
 | [接口、按键与存储](/docs/products/orangepi-r2s/guide/ports-buttons) | R2S 的 USB 接口分工、TF 卡转接口、MASKROM 按键与存储说明。 |
 | [供电与常见故障排查](/docs/products/orangepi-r2s/guide/power) | R2S 的 5V/3A 非 PD 供电注意事项与常见开机/网络故障排查。 |
+| [下载镜像与资料](/docs/products/orangepi-r2s/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

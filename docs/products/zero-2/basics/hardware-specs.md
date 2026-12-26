@@ -25,7 +25,7 @@ sidebar_position: 2
 | 调试串口 | UART-TX、UART-RX、GND(波特率 115200) |
 | 指示灯 | 绿灯、红灯(状态见下) |
 | 红外 | 支持红外遥控(通过 13Pin 扩展板) |
-| 供电 | Type-C 5V/2A(5V/3A 亦可) |
+| 供电 | Type-C 5V/3A |
 | 支持系统 | Android 10 TV、Ubuntu、Debian 等 |
 | 尺寸 | 53mm × 60mm |
 
@@ -34,7 +34,7 @@ sidebar_position: 2
 :::
 
 :::warning
-**供电**:使用 Type-C 5V/2A(5V/3A 亦可)电源,不要使用高于 5V 的电源。
+**供电**:使用 Type-C 5V/3A电源,不要使用高于 5V 的电源。
 :::
 
 下一步建议查看[快速上手](/docs/products/zero-2/guide/quick-start)或[镜像烧录](/docs/products/zero-2/guide/flashing)。

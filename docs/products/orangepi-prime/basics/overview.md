@@ -21,7 +21,7 @@ Orange Pi Prime 采用全志 H5 四核 64 位处理器,配备 2GB DDR3 内存、
 - **内存**: 2GB DDR3 (与GPU共享)
 - **存储**: TF卡插槽，2MB SPI Flash(可选)
 - **网络 / 无线**: RTL8723BS, IEEE 802.11 b/g/n,BT4.0
-- **供电**: DC输入，MicroUSB (OTG)不能用作电源输入
+- **供电**: DC 圆口电源供电（官方适配器 5V/3A，接口 4.0×1.7mm）
 - **尺寸**: 98mm×60mm
 
 ## 文档导航
@@ -30,6 +30,7 @@ Orange Pi Prime 采用全志 H5 四核 64 位处理器,配备 2GB DDR3 内存、
 | --- | --- |
 | [Orange Pi Prime 硬件规格](/docs/products/orangepi-prime/basics/hardware-specs) | 处理器、内存、存储、接口、供电与尺寸完整参数表 |
 | [快速上手](/docs/products/orangepi-prime/guide/quick-start) | 配件清单、烧录镜像与首次启动步骤 |
+| [下载镜像与资料](/docs/products/orangepi-prime/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 通用流程可参考[快速入门](/docs/getting-started/unboxing)与[硬件参考](/docs/hardware/overview)。
 

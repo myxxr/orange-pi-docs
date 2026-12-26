@@ -27,7 +27,7 @@
 
 ## 二、目录结构(2026-12-26 校准,以本节为准)
 
-> 站点产品共 **61 款型号**(`docs/products/` 下 444 篇文档),产品元数据唯一来源是 **`src/data/products.ts`**(`PRODUCT_GROUPS`,支持 `children` 子系列)。
+> 站点产品共 **61 款型号**(`docs/products/` 下 **492 篇文档**,全站共 **517 篇** `.md/.mdx`),产品元数据唯一来源是 **`src/data/products.ts`**(`PRODUCT_GROUPS`,支持 `children` 子系列)。
 > 系列划分:数字系列 17(下分 Orange Pi 6/5/4/3 系列)、AI 系列 8、RISC-V 系列 3、CM 系列 2、Zero 系列 9、R1 系列 3、经典系列 11、IoT 与扩展 8(含 MSOC)。
 > **`peripherals/`、`development/` 目录已经不存在**,不要再往里写文件;外设/开发内容按型号放在 `products/<型号>/guide/`,跨型号进阶玩法放在 `community-guides/`。
 
@@ -361,7 +361,11 @@ uname -a
 ### products(各型号专属文档)
 
 - 新增型号优先按官方用户手册 PDF、官网参数页或官方 Wiki 真实资料编写,**不要拿现有某型号 8 篇/16 篇简单换型号名套模板**;按该板子真实外设特性定制 `guide/` 页面(例如 AI Studio 重点写 USB4 驱动与监控、MSOC 重点写 FPGA 引脚表)。
-- 每个型号必须含 `basics/overview.md`(slug: `overview`)与 `guide/` 下的上手/烧录等页;页面之间互链时使用完整绝对路径 `/docs/products/<型号>/guide/<slug>`。
+- 每个型号必须含 `basics/overview.md`(slug: `overview`)、`guide/download.md`(slug: `download`,「下载镜像与资料」)与 `guide/` 下的上手/烧录等页;页面之间互链时使用完整绝对路径 `/docs/products/<型号>/guide/<slug>`。
+- **61 款型号的「下载镜像与资料」已统一完善(2026-12-26)**:内容来自各型号官网「服务与支持」页原生下载区块的真实链接与提取码,按 `官方镜像` / `官方资料` / `第三方镜像` 分组;多硬件版本型号(如 Zero Plus 2 的 H3/H5)链接**必须带版本标签分开列出**。新增/更新下载页时把 `'products/<型号>/guide/download'` 挂进 `sidebars.ts` 该型号「使用指南」数组并在 `overview.md` 文档导航表加一行。
+- **例外**:Orange Pi 3 Plus(S905D3)在官网的 `service-and-support` 静态页是 0 字节空文件,其 `download.md` 已如实标注并给出官方详情/参数页等替代入口,不要给它编造网盘链接。AI Stick Lite 是外接 USB 加速棒本身不烧系统,它的「与AI配合使用的OPI镜像」是给搭配主板用的。
+- **已核实的易错供电事实(校对 2026-12-26)**:`Orange Pi 5 / 5 Plus / 5B` 为 Type-C **5V@4A**;`Orange Pi 5 Max / 5 Pro / 5 Ultra` 参数页为 **5V@5A**;`Zero 3 / Zero 2 / 3 LTS` 均为 **5V/3A**(只有 `Zero 2W` 才是 5V/2A/5V/3A,别把 2W 的供电套给其他 Zero!);`R2S` 为 5V/3A;`Orange Pi 4` 为 5V/3A(`4 LTS` 才是 5V/4A 且带 FUSB302B PD 芯片);`Orange Pi Prime` 是 DC 圆口 4.0×1.7mm 5V/3A 供电(不是 MicroUSB)。写参数前优先查官网 `parameter/` 页(注意 `3 LTS` 参数页 URL 是小写 `orange-pi-3-LTS.html`)。
+- **R2S 默认账号易错点**:R2S 出厂预装 **OpenWrt**(默认网关 `192.168.2.1`,最左侧千兆口为 WAN,其余 3 口为 LAN,用户 `root` **默认无密码**);`orangepi/orangepi` 是刷入 Ubuntu 镜像后的 Linux 密码。
 - 每个型号的基本介绍(`basics/overview.md`)底部应保留官网产品详情页、参数页、官方 Wiki 条目链接(无独立 Wiki 条目时明确说明并链向 Wiki 总站 `http://www.orangepi.cn/orangepiwiki/`,不要编造 Wiki 条目 URL)与资料下载页链接。
 
 ### community-guides(社区折腾 — 专门规范,防止忘记)

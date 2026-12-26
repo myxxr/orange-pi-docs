@@ -42,6 +42,7 @@ Orange Pi AIpro（20T）是基于昇腾 AI 处理器的高算力开发板，配�
 | [调试串口](/docs/products/orangepi-aipro-20t/guide/serial-console) | AIpro 20T 通过 Type-C USB 调试口或 40Pin uart0 调试串口的方法（115200）。 |
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-aipro-20t/guide/gpio) | AIpro 20T 40Pin 引脚图、复用功能与接线注意事项。 |
 | [网络、显示与供电](/docs/products/orangepi-aipro-20t/guide/network-power) | AIpro 20T 的双 2.5G 网口、Wi-Fi 天线、双 HDMI/MIPI 显示与 PD 供电要点。 |
+| [下载镜像与资料](/docs/products/orangepi-aipro-20t/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

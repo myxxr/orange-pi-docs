@@ -42,6 +42,7 @@ Orange Pi RV 是基于昉·惊鸿 7110（JH7110）四核 RISC-V 处理器的开�
 | [GPIO 与 40Pin 扩展](/docs/products/orangepi-rv/guide/gpio) | RV 40Pin 排针、30Pin CSI/DSI 连接器与官方引脚图。 |
 | [网络配置](/docs/products/orangepi-rv/guide/network) | RV 千兆以太网、Wi-Fi 5（AP6256）连接与网络排查。 |
 | [供电、按键与指示灯](/docs/products/orangepi-rv/guide/power) | RV 的 5V/4A 供电要求、长按开机行为与红/绿 LED 状态表。 |
+| [下载镜像与资料](/docs/products/orangepi-rv/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

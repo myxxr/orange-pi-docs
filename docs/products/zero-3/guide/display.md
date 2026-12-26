@@ -18,7 +18,7 @@ sidebar_position: 11
 ## Micro HDMI 输出
 
 - 使用 **Micro HDMI 转 HDMI** 线连接显示器;标准 HDMI 线插不进去,不要强行插入。
-- 上电后若没有画面,先确认显示器输入源、线材与供电(5V/2A 或 5V/3A),再用[调试串口](/docs/products/zero-3/guide/serial-console)查看启动日志。
+- 上电后若没有画面,先确认显示器输入源、线材与供电(官方要求 Type-C 5V/3A),再用[调试串口](/docs/products/zero-3/guide/serial-console)查看启动日志。
 
 ## TV-OUT 与 13Pin 扩展板
 

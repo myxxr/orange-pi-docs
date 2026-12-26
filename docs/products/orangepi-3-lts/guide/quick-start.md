@@ -14,7 +14,7 @@ sidebar_position: 1
 | 配件 | 说明 |
 | --- | --- |
 | TF 卡 | 最小 8GB,Class 10 及以上;建议使用闪迪 TF 卡 |
-| 电源 | Type-C **5V/2A**(5V/3A 亦可) |
+| 电源 | Type-C **5V/3A** |
 | 显示器与线材 | HDMI 线 + HDMI 显示器;也可用 AV 线输出 CVBS |
 | USB 键鼠 | 标准 USB 接口即可 |
 | 网线 | 可选,千兆网口 |
@@ -45,7 +45,7 @@ sidebar_position: 1
 5. 等待系统启动;需要日志时连接[调试串口](/docs/products/orangepi-3-lts/guide/serial-console)。
 
 :::warning
-使用 Type-C 5V/2A(5V/3A 亦可)电源,不要使用高于 5V 的适配器。
+使用 Type-C 5V/3A电源,不要使用高于 5V 的适配器。
 :::
 
 ## 登录系统

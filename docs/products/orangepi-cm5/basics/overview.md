@@ -50,6 +50,7 @@ Orange Pi CM5 是香橙派推出的核心板(Compute Module),基于瑞芯微 RK3
 | [网络配置](/docs/products/orangepi-cm5/guide/network) | 双 2.5G + 千兆网口、Wi-Fi 扩展、静态 IP 与 SSH |
 | [GPIO 与扩展接口](/docs/products/orangepi-cm5/guide/gpio) | 12Pin FPC 扩展接口与 ADC 说明 |
 | [供电方式](/docs/products/orangepi-cm5/guide/power) | Type-C 5V@4A/5V@5A 供电与排针/接口注意事项 |
+| [下载镜像与资料](/docs/products/orangepi-cm5/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

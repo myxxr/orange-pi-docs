@@ -1,51 +1,69 @@
 ---
 title: 下载镜像与资料
-description: 给出 Orange Pi 4 Pro 中文/英文官方资料下载入口，以及镜像、源码、原理图、官方工具的存放位置说明。
+description: Orange Pi 4 Pro 官方系统镜像、用户手册、原理图、源码与烧录工具的下载入口与提取码汇总。
 slug: download
-sidebar_position: 2
+sidebar_position: 20
 ---
 
 # 下载镜像与资料
 
-本页给出官方资料下载入口。所有镜像、源码和工具都从这里获取，第三方转载的镜像无法保证与开发板匹配。
+本文汇总 **Orange Pi 4 Pro** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
-## 下载网址
-
-| 版本 | 网址 |
-| --- | --- |
-| 中文版资料 | http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-4-Pro.html |
-| 英文版资料 | http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-4-Pro.html |
-
-## 资料包含内容
-
-| 资料 | 存放位置 |
-| --- | --- |
-| Linux 源码 | 保存在 Github 上 |
-| Android 镜像 | 保存在百度云盘和谷歌网盘上 |
-| Ubuntu 镜像 | 保存在百度云盘和谷歌网盘上 |
-| Debian 镜像 | 保存在百度云盘和谷歌网盘上 |
-| 用户手册和原理图 | 芯片相关的数据手册也会放在这里 |
-| 官方工具 | 主要包括开发板使用过程中需要用到的软件 |
-
-## 镜像命名规则
-
-官方 Linux 镜像的文件名形如 `Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.img`，命名规则为：
-
-```text
-开发板型号_版本号_Linux 发行版类型_发行版代号_服务器或桌面_内核版本
-```
-
-| 字段 | 说明 |
-| --- | --- |
-| 开发板型号 | 都是 `Orangepi4pro`。烧录镜像前，请确保镜像的这个型号名和开发板匹配 |
-| 版本号 | 如 `1.x.x`，随镜像功能更新而递增；开发板 Linux 镜像的版本号最后一个数字都是偶数 |
-| 发行版类型 | 目前支持 Ubuntu 和 Debian |
-| 发行版代号 | `jammy` 表示 Ubuntu 22.04，`bookworm` 表示 Debian 12，`bullseye` 表示 Debian 11 |
-| 服务器或桌面 | `server` 表示无桌面环境；`desktop_gnome` 表示默认安装 GNOME 桌面环境 |
-| 内核版本 | 目前支持 `linux5.15` |
-
-:::tip
-同一份镜像压缩包通常附带一个 `.sha` 校验和文件。解压后先校验再烧录，可以排除下载过程中损坏的镜像，避免把「烧录后起不来」误判成开发板故障。校验方法见 [Ubuntu 下烧录 Linux 镜像到 TF 卡](/docs/products/orangepi-4-pro/guide/flash-linux-ubuntu)。
+:::warning
+**镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 4 Pro**（A733，2 个 Cortex-A76 核心 + 6 个 Cor…）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
 
-下一步按你的电脑系统选择：[Windows 下烧录 Linux 镜像](/docs/products/orangepi-4-pro/guide/flash-linux-windows)或[Ubuntu 下烧录 Linux 镜像](/docs/products/orangepi-4-pro/guide/flash-linux-ubuntu)。
+## 官方镜像
+
+以下是 Orange Pi 4 Pro 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
+
+| 资料 / 镜像名称 | 下载入口 | 提取码 |
+| --- | --- | --- |
+| Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1ZPuodNPs8KR0fyphzHW3rw?pwd=vbbm) | `vbbm` |
+| Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1Go5t3ksq7uuMrFYAFml2HA?pwd=yhiu) | `yhiu` |
+| Android 镜像 | [百度网盘](https://pan.baidu.com/s/1vcWvTp3lNm3TP6tLM9jPxg?pwd=4uha) | `4uha` |
+
+## 官方资料
+
+官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 4 Pro 实际提供为准）。
+
+| 资料 / 镜像名称 | 下载入口 | 提取码 |
+| --- | --- | --- |
+| 官方工具 | [百度网盘](https://pan.baidu.com/s/1X0ras1E3s-NTvgSIopRkPA?pwd=23sf) | `23sf` |
+| 用户手册 | [百度网盘](https://pan.baidu.com/s/1qWc3PMlXhhNqaLpboi0pSQ?pwd=26x6) | `26x6` |
+| 原理图 | [百度网盘](https://pan.baidu.com/s/1J_Jk1ENIcbtSa9XQsMwReA?pwd=y7jh) | `y7jh` |
+| 机械图 | [百度网盘](https://pan.baidu.com/s/1J_Jk1ENIcbtSa9XQsMwReA?pwd=y7jh) | `y7jh` |
+| Android 源码 | [百度网盘](https://pan.baidu.com/s/1KiosFjOhNiEtJZWhKiu3Hw?pwd=q33x) | `q33x` |
+| Linux 源码 | [GitHub](https://github.com/orangepi-xunlong/orangepi-build) | 无需提取码 |
+
+## 系统怎么选
+
+官方网盘里通常按系统类型分子目录，新手可以按用途这样选：
+
+| 系统类别 | 适用场景 |
+| --- | --- |
+| Ubuntu 镜像 | 最通用的 Debian/Ubuntu 系桌面与服务器系统，社区资料最多，首次上手优先推荐 |
+| Debian 镜像 | 轻量稳定，适合服务器、脚本与长期后台运行 |
+| Android 镜像 | 适合接电视/显示屏做安卓盒子、多媒体播放或安卓应用开发 |
+
+## 下载、校验与解压注意事项
+
+- **核对提取码**：上方表格已列出官方页面公开的提取码；如果网盘链接跳转到「输入提取码」页，手动输入对应提取码（区分小写）即可。
+- **分卷压缩包合并**：如果下载下来是 `xxx.7z.001`、`xxx.7z.002` 或 `xxx.zip.001` 等多卷文件，**把所有分卷放在同一个文件夹里全部下载完整**，解压时只解压第一个分卷（或使用 7-Zip 直接右键解压第一个 `.001` 文件，软件会自动合并后续分卷）。
+- **校验镜像完整性**：大镜像在网盘下载过程中容易损坏，若分享目录附带 `MD5` / `SHA256` 校验文件，烧录前先用工具核对哈希值一致。Linux/macOS 下可用 `sha256sum 文件名.img` 查看。
+- **解压出 `.img` 再烧录**：下载的镜像多为压缩包，烧录工具需要的是解压后的 `.img` 镜像文件（部分烧录工具支持直接选压缩包，以工具说明为准）。
+- **烧录工具从官方渠道获取**：优先使用上方「官方资料」中「官方工具」网盘包里的工具，或常用开源工具（如 balenaEtcher），避免使用来源不明的修改版工具。
+
+## 首次登录账号与下一步
+
+- 香橙派官方 Ubuntu / Debian Linux 镜像常见默认账号为 `orangepi`（密码 `orangepi`）、`root`（密码 `orangepi`）。部分特殊镜像或版本密码不同，若默认密码提示错误，以所用镜像发布说明为准；首次登录后请用 `passwd` 修改密码。
+
+下载完成后：[镜像烧录教程](/docs/products/orangepi-4-pro/guide/flashing) · [快速上手](/docs/products/orangepi-4-pro/guide/quick-start) · [调试串口](/docs/products/orangepi-4-pro/guide/serial-console)。
+
+## 官方网页与社区通用渠道
+
+- **官网产品详情页**：[Orange Pi 4 Pro 官网详情页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-4-Pro.html)
+- **官网在线资料页**：[Orange Pi 4 Pro 服务与支持页](http://www.orangepi.cn/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-4-Pro.html)（若后续官方更新链接，以此页面实时内容为准）
+- **官方 Wiki**：[香橙派官方 Wiki](http://www.orangepi.cn/orangepiwiki/)
+- **官方用户手册 PDF 镜像仓库**：[GitHub - OrangePi_Documentation](https://github.com/myxxr/OrangePi_Documentation)（社区汇总的部分型号官方手册 PDF，可按型号文件夹名检索；版本可能滞后于官网网盘，最新版手册请优先下载上方「官方资料」里的用户手册）
+- **官方 GitHub 组织**：[github.com/orangepi-xunlong](https://github.com/orangepi-xunlong)

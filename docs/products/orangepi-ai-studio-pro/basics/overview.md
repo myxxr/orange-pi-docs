@@ -42,6 +42,7 @@ Orange Pi AI Studio Pro 采用「双芯」昇腾方案（2× Ascend 310P 处理�
 | [状态监控与散热](/docs/products/orangepi-ai-studio-pro/guide/npu-monitoring) | AI Studio Pro 的 npu-smi 温度/功率/利用率查询、双风扇 PWM 控制与指示灯。 |
 | [大模型推理与预置案例](/docs/products/orangepi-ai-studio-pro/guide/inference) | AI Studio Pro 的双芯推理、预装模型与 MindIE 推理服务部署建议。 |
 | [常见故障排查](/docs/products/orangepi-ai-studio-pro/guide/troubleshooting) | AI Studio Pro 的 240W 供电、双芯识别不全、USB4 链路与驱动问题排查。 |
+| [下载镜像与资料](/docs/products/orangepi-ai-studio-pro/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

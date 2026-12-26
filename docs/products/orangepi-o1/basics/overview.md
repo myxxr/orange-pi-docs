@@ -42,6 +42,7 @@ Orange Pi O1 是搭载算能（SOPHGO）BM1688 TPU 处理器的 AI 边缘计算�
 | [网络与 4G/5G 扩展](/docs/products/orangepi-o1/guide/network-4g5g) | Orange Pi O1 双千兆网口、Wi-Fi 6E 与 M.2 B-KEY 4G/5G 通信模块扩展。 |
 | [TPU 与大模型部署](/docs/products/orangepi-o1/guide/tpu-ai) | Orange Pi O1 算能 BM1688 TPU 的视觉推理与本地大语言模型部署能力。 |
 | [供电与散热接口](/docs/products/orangepi-o1/guide/power) | Orange Pi O1 的 Type-C 20V/3.25A 供电、DC12V 风扇与 RTC 电池接口。 |
+| [下载镜像与资料](/docs/products/orangepi-o1/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

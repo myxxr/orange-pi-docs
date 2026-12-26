@@ -42,6 +42,7 @@ Orange Pi MSOC 是一款专为 **Orange Pi Kunpeng Pro v1.2** 设计的国产 FP
 | [FPGA 引脚定义表](/docs/products/orangepi-msoc/guide/pinout) | MSOC 板载时钟、16 个 LED、拨码开关、按键、UART 与 30Pin FPC 的真实 FPGA 管脚号。 |
 | [板载外设与测试](/docs/products/orangepi-msoc/guide/peripherals) | MSOC 的 LED、按键、拨码开关、8 位数码管、UART 与 DDR 控制器测试说明。 |
 | [供电、散热与注意事项](/docs/products/orangepi-msoc/guide/power-heat) | MSOC 的 M.2 取电（3.3V 3A）、散热要求与拆装安全说明。 |
+| [下载镜像与资料](/docs/products/orangepi-msoc/guide/download) | 官方系统镜像、用户手册、原理图与工具下载入口（含提取码）。 |
 
 ## 官方资料
 

@@ -23,7 +23,7 @@ sidebar_position: 2
 | 视频输入 | CSI接口的摄像头 |
 | 视频输出 | HDMI和CVBS输出 |
 | 音频输出 | HDMI和3.5 mm音频口 |
-| 电源 | DC输入，MicroUSB (OTG)不能用作电源输入 |
+| 电源 | DC 圆口电源供电（官方适配器参数：5V/3A，接口 4.0×1.7mm） |
 | USB 2.0 端口 | 3个USB 2.0 HOST, 1个USB 2.0 OTG |
 | 40pin 接头 | 带有I2C、SPI、UART以及多个 GPIO 口 |
 | 按键 | Recovery键(SW2), U-boot键(SW3), 电源键 (SW4) |
