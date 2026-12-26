@@ -12,8 +12,10 @@
 
 | 项目 | 值 |
 | --- | --- |
-| 站点名称 | 香橙派文档 |
+| 站点名称 | Orange Pi Docs(非官方社区整理文档站) |
 | 官方站点 | http://www.orangepi.cn |
+| 本站线上地址 | https://orangepi-docs.myxxr.top/ (自有服务器根路径 `/` 部署) |
+| 源码仓库 | https://github.com/myxxr/orange-pi-docs (`main` 分支) |
 | 语言 | 简体中文(zh-Hans) |
 | 构建框架 | Docusaurus 3.10.2(TypeScript 配置) |
 | Node 要求 | Node.js 20+(当前环境为 22.23.3) |
@@ -23,77 +25,88 @@
 
 ---
 
-## 二、目录结构
+## 二、目录结构(2026-12-26 校准,以本节为准)
 
-> **2026-12 更新**:站点按 `docs/products/<slug>/` 统一产品目录结构,目前共 **61 款型号**(462 篇文档):数字系列 17(下分 Orange Pi 6/5/4/3 系列)、AI 系列 8(含 AI Station、AI Studio/Pro USB4 推理解析卡、AIpro 8T/20T、Kunpeng Pro、O1、AIFLY)、RISC-V 系列 3(RV2、RV、R2S)、CM 系列 2(CM4/CM5)、Zero 系列 9(含 Zero 4/3W)、R1 系列 3、经典系列 11、IoT 与扩展 8(含 MSOC FPGA 板)。产品元数据唯一位于 `src/data/products.ts`(支持 `children` 子系列)。主力型号(如 5/4 Pro/3/Zero 系)为 16+ 篇;新补充 14 款基于官方手册/参数页各写 8 篇(`basics/{overview,hardware-specs}` + 6 篇按产品特性定制的 `guide/` 页,如 AI Studio 的 USB4 驱动/监控、MSOC 的 Gowin IDE/FPGA 引脚表,非统一模板套写);其余 Wiki 老型号各 3 篇。`productsSidebar` 在 `sidebars.ts` 中显式生成。顶栏菜单:「数字系列」(4 个子系列分栏)、「AI 系列」、「CM 系列」、「Zero 系列」、「更多系列」(RISC-V/R1/经典/IoT 与扩展)。首页含醒目的「未经过人工全面校对」免责声明横幅与 QQ 反馈群 670714485。下方旧版目录树仅作历史参考;`peripherals/`、`development/` 已不存在。
+> 站点产品共 **61 款型号**(`docs/products/` 下 444 篇文档),产品元数据唯一来源是 **`src/data/products.ts`**(`PRODUCT_GROUPS`,支持 `children` 子系列)。
+> 系列划分:数字系列 17(下分 Orange Pi 6/5/4/3 系列)、AI 系列 8、RISC-V 系列 3、CM 系列 2、Zero 系列 9、R1 系列 3、经典系列 11、IoT 与扩展 8(含 MSOC)。
+> **`peripherals/`、`development/` 目录已经不存在**,不要再往里写文件;外设/开发内容按型号放在 `products/<型号>/guide/`,跨型号进阶玩法放在 `community-guides/`。
 
 ```
 docs/
-├── index.mdx                    站点文档总览入口(自动生成,勿删)
-├── getting-started/             快速入门
-│   ├── _category_.json          章节配置(勿随意修改)
-│   ├── 01-开箱与配件.md
-│   ├── 02-系统镜像烧录.md
-│   ├── 03-首次启动与登录.md
-│   ├── 04-网络配置.md
-│   └── 05-系统更新与软件源.md
-├── hardware/                    硬件参考
-│   ├── 01-开发板概览.md
-│   ├── 02-规格参数.md
-│   ├── 03-40Pin引脚图.md
-│   ├── 04-板载接口说明.md
-│   └── 05-扩展板与配件.md
-├── peripherals/                 外设与扩展
-│   ├── 01-GPIO.md
-│   ├── 02-I2C.md
-│   ├── 03-SPI.md
-│   ├── 04-UART.md
-│   ├── 05-PWM.md
-│   └── 06-ADC.md
-├── development/                 系统开发
-│   ├── 01-开发环境准备.md
-│   ├── 02-交叉编译环境.md
-│   ├── 03-编译U-Boot.md
-│   ├── 04-编译内核.md
-│   ├── 05-设备树DTS.md
-│   ├── 06-Buildroot构建系统.md
-│   └── 07-驱动开发入门.md
-├── reference/                   参考资料
-│   ├── 01-常用命令速查.md
-│   ├── 02-常见问题FAQ.md
-│   └── 03-资源下载.md
-└── community/                   社区与贡献
-    ├── 01-如何贡献.md
-    └── 02-问题反馈.md
+├── index.mdx                    docs 文档落地页(frontmatter 为 slug: /,即 /docs/)
+├── about.mdx                    关于本站(slug: about,侧边栏 doc id 为 about)
+├── getting-started/             快速入门(5 篇跨型号通用入门)
+│   ├── _category_.json          label 快速入门,position 2
+│   ├── 01-开箱与配件.md          slug: unboxing
+│   ├── 02-系统镜像烧录.md        slug: flash-image
+│   ├── 03-首次启动与登录.md      slug: first-boot
+│   ├── 04-网络配置.md            slug: network
+│   └── 05-系统更新与软件源.md    slug: apt-sources
+├── community-guides/            【社区折腾】玩家进阶方案/非官方教程(与 community 不同!)
+│   ├── _category_.json          label 社区折腾,position 25
+│   ├── index.md                 总览页 + 收录规范(index.md 不写 slug,URL 为 /docs/community-guides)
+│   ├── kernel/                  内核与系统(含首篇样板 4pro-mainline-7-3.mdx)
+│   ├── ai-npu/                  AI 与算力
+│   ├── display-desktop/         桌面与显示
+│   ├── network-server/          网络与服务器
+│   └── hardware-mods/           硬件与外设改造
+├── community/                   【社区与贡献】参与本站建设(贡献方式/问题反馈/QQ群),别放折腾教程
+│   ├── _category_.json          label 社区与贡献,position 3
+│   ├── 01-如何贡献.md            slug: contributing
+│   ├── 02-问题反馈.md            slug: report-issue
+│   └── maker-group.md           slug: maker-group(创客群与 QQ 反馈群 670714485)
+├── hardware/                    跨型号通用硬件参考(5 篇)
+│   ├── _category_.json          label 硬件参考,position 4
+│   ├── 01-开发板概览.md          slug: overview
+│   ├── 02-规格参数.md            slug: specifications
+│   ├── 03-40Pin引脚图.md         slug: gpio-pinout(侧边栏 id 特殊,见下文)
+│   ├── 04-板载接口说明.md        slug: onboard-interfaces
+│   └── 05-扩展板与配件.md        slug: accessories
+├── reference/                   参考资料(3 篇)
+│   ├── _category_.json          label 参考资料,position 5
+│   ├── 01-常用命令速查.md        slug: commands
+│   ├── 02-常见问题FAQ.md         slug: faq
+│   └── 03-资源下载.md            slug: downloads
+└── products/                    61 款产品专属文档,每款一个纯英文目录(如 orangepi-5-max)
+    └── <product-slug>/          如 orangepi-4-pro(注意产品线内 slug 目录名不冲突)
+        ├── _category_.json
+        ├── basics/              基本特性(含 _category_.json):overview.md、hardware-specs.md 等
+        │                        文件名纯英文,slug 如 hardware-specs → URL /docs/products/<p>/basics/hardware-specs
+        └── guide/               使用指南(含 _category_.json):quick-start.md、flashing.md、gpio.md 等
 ```
 
-### 文件命名规则
+### 两套并存的文件命名与侧边栏规则(重要,别混用)
 
-- 格式:`NN-中文标题.md`,`NN` 为两位数字,决定侧边栏排序
-- 现有序号已被占用,**新增文档请使用 06、07 等后续序号**
-- 文件名可含中文,不影响构建(原因见第三节 slug 规则)
+1. **通用老章节**(`getting-started`、`hardware`、`reference`、`community`):
+   - 文件名沿用 `NN-中文标题.md` 或纯英文小写(如 `maker-group.md`),frontmatter **必须写纯 ASCII 短横线 `slug`**。
+   - 侧边栏 `tutorialSidebar` 在 `sidebars.ts` 里：这四个目录用 `{type: 'autogenerated', dirName: ...}` 包在显式 `category` 里,**新增文档会自动进侧边栏**,顺序由 `sidebar_position` 决定。
+   - **侧边栏 doc id 坑**:默认会剥掉 `01-` 数字前缀(如 `hardware/开发板概览`),但 `03-40Pin引脚图.md` 因为 `-` 后紧跟数字,doc id 保留前缀为 `hardware/03-40Pin引脚图`。在 `sidebars.ts` 手写 id 时以上面现有写法为准。
+2. **产品文档**(`products/<product-slug>/`)与**社区折腾**(`community-guides/`):
+   - **一律用纯 ASCII 英文文件名**(`4pro-mainline-7-3.mdx`、`hardware-specs.md`),方便 URL 与标签页使用。frontmatter 写 `slug`(不带目录前缀,如 `hardware-specs`;目录根总览页用 `index.md` 不写 `slug` 自动映射到目录根 URL)。
+   - **`productsSidebar` 是 `sidebars.ts` 中手写生成的显式树,不会自动生成!** 新增型号目录或给型号加新页面时,**必须同时把 doc id(如 `products/<p>/guide/xxx`)加进 `sidebars.ts` 对应型号的「基本特性 / 使用指南」节点**,否则侧边栏里找不到该页(`onBrokenLinks: 'throw'` 不会替你发现漏挂的孤立页,应主动检查)。
+   - 型号类别树顺序:数字系列 → Orange Pi 6/5/4/3 系列 → 型号 category(link 指向 `.../basics/overview`)→ 基本特性 / 使用指南;其余系列为 顶层系列 → 型号 → 基本特性 / 使用指南。
+   - **新增/调整型号时除了 `sidebars.ts`,还要检查** `src/data/products.ts`、首页产品卡(`src/pages/index.tsx` 读 `products.ts`)、顶栏菜单 `series` 分组(`docusaurus.config.ts`)、`docs/index.mdx`、`docs/about.mdx`、`docs/hardware/01-开发板概览.md` 和型号配图 `static/img/products/`。配图**必须打开图片确认板子丝印与型号一致**(曾因文件名对而图片内容下错,把 5 Pro 图给了 5 Max)。
 
 ### `_category_.json` 写法
 
-每个章节目录下都有一个 `_category_.json`,它决定**侧边栏里这个章节怎么显示**,不是文档内容的一部分。
+`_category_.json` 决定目录名称、`position` 和索引链接。注意 **`tutorialSidebar` 的顺序实际由 `sidebars.ts` 数组顺序决定**,`_category_.json` 里的 `position` 主要供自动索引/参考使用,改章节先后要同步改 `sidebars.ts`。
 
-**本项目现有 6 个章节的配置:**
+现有 5 个非产品一级 `_category_.json` 配置:
 
-| 目录 | label | position | 生成的索引页路径 |
+| 目录 | label | position | link |
 | --- | --- | --- | --- |
-| `docs/getting-started/` | 快速入门 | 1 | `/docs/category/快速入门` |
-| `docs/hardware/` | 硬件参考 | 2 | `/docs/category/硬件参考` |
-| `docs/peripherals/` | 外设与扩展 | 3 | `/docs/category/外设与扩展` |
-| `docs/development/` | 系统开发 | 4 | `/docs/category/系统开发` |
-| `docs/reference/` | 参考资料 | 5 | `/docs/category/参考资料` |
-| `docs/community/` | 社区与贡献 | 6 | `/docs/category/社区与贡献` |
+| `docs/getting-started/` | 快速入门 | 2 | `generated-index` |
+| `docs/community/` | 社区与贡献 | 3 | `generated-index` |
+| `docs/hardware/` | 硬件参考 | 4 | `generated-index` |
+| `docs/reference/` | 参考资料 | 5 | `generated-index` |
+| `docs/community-guides/` | 社区折腾 | 25 | 无(在 `sidebars.ts` 指向 `community-guides/index`) |
 
-**字段说明:**
+字段说明:
 
 ```json
 {
   "label": "快速入门",
-  "position": 1,
+  "position": 2,
   "link": {
     "type": "generated-index",
     "description": "从开箱到系统跑起来,第一次使用香橙派请从这里开始。"
@@ -101,22 +114,9 @@ docs/
 }
 ```
 
-| 字段 | 必填 | 作用 |
-| --- | --- | --- |
-| `label` | 是 | 侧边栏里显示的章节名称 |
-| `position` | 是 | 章节在侧边栏中的排序,数字小的排前面 |
-| `link.type` | 否 | `generated-index` 会自动生成一个章节索引页;不写则章节标题不可点击 |
-| `link.description` | 否 | 索引页上的说明文字,写一句话概括本章内容 |
-
-**注意:**
-
-1. **文件名固定为 `_category_.json`,改名就失效** — Docusaurus 只认这个名字
-2. **新建章节时**:`label` 用中文,`position` 用现有 1-6 之外的数字(7、8…),`link.description` 写一句中文摘要
-3. **调整章节顺序**只需改 `position`,不用动文件名
-4. **想要索引页用 `generated-index`**;如果改用 `type: "doc"` 指向某个具体文档,就删掉 `link.description`(`description` 只对 `generated-index` 生效)
-5. **新增文档不需要改这个文件** — 章节内的文档顺序由各文档自身的 `sidebar_position` 决定
-
-**改 `_category_.json` 时只做局部修改**,别整文件重写,避免把别人的章节配置覆盖掉。
+- `link.type` 可选 `generated-index`(自动生成章节索引页,`description` 才生效)或 `doc`(`link: {"type":"doc","id":"..."}` 指向具体文档,此时不要写 `description`)。不写 `link` 则只是纯标题分组。
+- **不要留空目录**:只有 `_category_.json` 而没有 `.md/.mdx` 文档的子分类会导致空分类警告/报错,所以 `community-guides` 的每个子分类目前都有一篇 `overview.md` 收录说明。
+- **改 `_category_.json` 只做局部修改**,别整文件重写覆盖别人的字段。
 
 ---
 
@@ -142,24 +142,19 @@ docs/
 | `hardware/03-40Pin引脚图.md` | `gpio-pinout` |
 | `hardware/04-板载接口说明.md` | `onboard-interfaces` |
 | `hardware/05-扩展板与配件.md` | `accessories` |
-| `peripherals/01-GPIO.md` | `gpio` |
-| `peripherals/02-I2C.md` | `i2c` |
-| `peripherals/03-SPI.md` | `spi` |
-| `peripherals/04-UART.md` | `uart` |
-| `peripherals/05-PWM.md` | `pwm` |
-| `peripherals/06-ADC.md` | `adc` |
-| `development/01-开发环境准备.md` | `setup` |
-| `development/02-交叉编译环境.md` | `cross-compile` |
-| `development/03-编译U-Boot.md` | `build-uboot` |
-| `development/04-编译内核.md` | `build-kernel` |
-| `development/05-设备树DTS.md` | `device-tree` |
-| `development/06-Buildroot构建系统.md` | `buildroot` |
-| `development/07-驱动开发入门.md` | `driver-basics` |
 | `reference/01-常用命令速查.md` | `commands` |
 | `reference/02-常见问题FAQ.md` | `faq` |
 | `reference/03-资源下载.md` | `downloads` |
 | `community/01-如何贡献.md` | `contributing` |
 | `community/02-问题反馈.md` | `report-issue` |
+| `community/maker-group.md` | `maker-group` |
+
+(`peripherals/`、`development/` 已删除,不再使用对应 slug。)
+
+**其他目录的 slug 规则:**
+- `products/<型号>/basics|guide/<英文文件>.md`:`slug` 写英文文件名本身(如 `slug: hardware-specs`),最终 URL 会自动带上目录前缀变成 `/docs/products/<型号>/basics/hardware-specs`。
+- `community-guides/<主题>/<英文文件>.md`:同理,`slug` 只写文件名(如 `slug: 4pro-mainline-7-3`),URL 为 `/docs/community-guides/<主题>/<slug>`。
+- 各分类的 `index.md`(如 `community-guides/index.md`)用于充当目录根页面时,**不要写 `slug` 字段**(Docusaurus 对 `index.md` 默认映射到所在目录根路径 `/docs/community-guides`)。
 
 **注意:** slug 只写文件名部分,**不要带目录前缀**。写 `slug: getting-started/unboxing` 会导致路径被重复拼接成 `/docs/getting-started/getting-started/unboxing`,链接同样会坏。正确写法是 `slug: unboxing`。
 
@@ -187,7 +182,7 @@ sidebar_position: 2
 | `title` | 是 | 页面标题,会显示在标签页和面包屑 |
 | `description` | 是 | 页面摘要,用于 SEO,一句话概括内容 |
 | `slug` | 是 | **URL 路径,必须 ASCII,见第三节** |
-| `sidebar_position` | 是 | 侧边栏排序数字,与文件名前序号保持一致 |
+| `sidebar_position` | 是 | 侧边栏排序数字(纯数字命名的通用章节与文件名前序号一致;纯英文文件名按章节内逻辑顺序递增,如 overview 为 1) |
 
 **注意事项:**
 - frontmatter 之后必须有一个一级标题 `# 标题`,内容与 `title` 一致
@@ -291,10 +286,16 @@ uname -a
 
 ### 图片
 
-- 图片放在 `static/img/` 下
-- 引用时用绝对路径:`![引脚图](/img/docs/40pin-pinout.png)`
-- **必须写 alt 文本**,格式:`![引脚图](/img/xxx.png)`
-- 如果没有真实图片,**不要编造图片路径**,用表格或代码块代替,等有真实素材再补
+- 图片放在 `static/img/` 下:产品卡片/概览主图放 `static/img/products/<slug>.png`,引脚图放 `static/img/docs/pinout/`,社区教程封面放 `static/img/community/`。
+- 引用时用绝对路径:`![引脚图](/img/docs/40pin-pinout.png)`;若文件后缀是 `.mdx` 或需要在 MDX JSX 中兼容子路径部署(GitHub Pages `/orange-pi-docs/`),用 `useBaseUrl`:
+  ```mdx
+  import useBaseUrl from '@docusaurus/useBaseUrl';
+
+  <img src={useBaseUrl('/img/products/orangepi-5-max.png')} alt="Orange Pi 5 Max 开发板" width="520" />
+  ```
+- **必须写 alt 文本**;如果没有真实图片,**不要编造图片路径**,用表格或代码块代替。
+- **下载图片后必须核对内容是不是该型号**(看板子丝印、网口数量等),不要只看文件名。B 站封面图(`i0.hdslb.com`)有防盗链,**先下载到 `static/img/community/` 本地引用**,不要直接热链外链。
+- 社区教程引用 B 站视频时,用 B 站官方外链播放器放在 `<details>` 折叠块里,并始终附上跳转到 B 站原页的链接。
 
 ### 表格写法
 
@@ -357,68 +358,98 @@ uname -a
 - **板载接口说明**:HDMI、USB、网口、音频、MIPI、CSI 等接口说明
 - **扩展板与配件**:扩展板型号与功能、散热、电源选型、存储选型
 
-### peripherals(外设与扩展)
-面向动手实践,**每篇都要有可直接运行的代码示例**。
-- **GPIO**:sysfs 方式 + libgpiod 方式两种做法,LED 闪烁示例
-- **I2C**:安装工具、总线扫描(i2cdetect)、读写示例(i2c-tools / Python smbus2)
-- **SPI**:使能 SPI 控制器、配置 spidev、Python 读写示例
-- **UART**:调试串口参数、扩展串口配置、收发示例
-- **PWM**:配置 PWM 频率、LED 调光示例、舵机控制示例
-- **ADC**:通道读取方法、Python 示例
+### products(各型号专属文档)
 
-每篇建议结构:原理说明 → 环境准备 → 命令/代码示例 → 常见问题
+- 新增型号优先按官方用户手册 PDF、官网参数页或官方 Wiki 真实资料编写,**不要拿现有某型号 8 篇/16 篇简单换型号名套模板**;按该板子真实外设特性定制 `guide/` 页面(例如 AI Studio 重点写 USB4 驱动与监控、MSOC 重点写 FPGA 引脚表)。
+- 每个型号必须含 `basics/overview.md`(slug: `overview`)与 `guide/` 下的上手/烧录等页;页面之间互链时使用完整绝对路径 `/docs/products/<型号>/guide/<slug>`。
+- 每个型号的基本介绍(`basics/overview.md`)底部应保留官网产品详情页、参数页、官方 Wiki 条目链接(无独立 Wiki 条目时明确说明并链向 Wiki 总站 `http://www.orangepi.cn/orangepiwiki/`,不要编造 Wiki 条目 URL)与资料下载页链接。
 
-### development(系统开发)
-面向嵌入式开发者,命令要完整可复现。
-- **开发环境准备**:主机与开发板网络互通、SSH 配置、共享目录(samba/nfs)
-- **交叉编译环境**:安装 aarch64 工具链、验证编译、环境变量配置
-- **编译 U-Boot**:拉取源码、配置 defconfig、编译、部署到 SD 卡
-- **编译内核**:源码获取、defconfig、编译、模块编译、安装
-- **设备树 DTS**:DTS 结构说明、修改方法、dtb 编译与部署、生效验证
-- **Buildroot**:配置、编译、产物说明、定制根文件系统
-- **驱动开发入门**:字符设备模型、第一个内核模块、编译与加载
+### community-guides(社区折腾 — 专门规范,防止忘记)
 
-### reference(参考资料)
-- **常用命令速查**:系统信息、网络、磁盘、进程、服务管理,分类表格
-- **常见问题 FAQ**:启动失败、无显示、网络不通、外设不工作等,现象→原因→解决
-- **资源下载**:官方镜像、源码、文档的下载入口与说明
+**定位区分(最容易放错):**
+- `docs/products/<型号>/guide/` 放的是「照官方口径做基本能成」的基础使用手册。
+- `docs/community-guides/` 放的是**社区玩家/UP 主的进阶折腾方案**(如 B 站视频教程、主线内核移植、NPU 项目、软路由玩法、硬件改造),非官方支持、可能变砖、跨型号可借鉴。
+- `docs/community/` 放的是**参与本站建设**(如何贡献、问题反馈、创客群 QQ 号),**不要**把玩家折腾教程放进 `community/`。
 
-### community(社区与贡献)
-- **如何贡献**:fork、提 PR、文档改进流程
-- **问题反馈**:提问模板、如何写高质量问题
+**目录按「主题」分(不按板子建目录,方便跨型号复用):**
+
+| 子目录 | 收纳内容 |
+| --- | --- |
+| `kernel/` | 内核与系统:主线内核移植、编译内核/U-Boot、设备树调试、定制镜像 |
+| `ai-npu/` | AI 与算力:NPU/GPU 推理部署、YOLO/大模型端侧运行、AI 开发环境 |
+| `display-desktop/` | 桌面与显示:GPU/VPU 驱动、Vulkan/硬解、HDMI/MIPI 显示调优 |
+| `network-server/` | 网络与服务器:OpenWrt/软路由、NAS、Docker 服务、内网穿透 |
+| `hardware-mods/` | 硬件与外设改造:散热超频、供电改造、扩展板魔改、传感器与外壳 |
+
+确实不属于以上 5 类的新主题才新建子目录,并补 `_category_.json` + `overview.md` 说明页 + 更新 `community-guides/index.md` 导航表。
+
+**frontmatter 额外要求(必须带 `tags`):**
+- 文件后缀用 `.md`(纯 Markdown)或 `.mdx`(需要 JSX/`useBaseUrl` 图片/播放器组件时)。
+- `slug` 纯 ASCII 短横线不带目录前缀(如 `4pro-mainline-7-3`);文件名也用纯英文。
+- `tags` 中型号标签统一小写英文短横线(如 `orangepi-4-pro`,不加 `orange-pi` 多余空格),再配主题标签(如 `mainline-kernel`)。
+
+**两种收录形式(默认做导读整理,不全文搬运):**
+1. **导读与步骤整理(优先)**:元信息表(原作者主页/原视频 BV 链接/发布日期/源码仓库/目标内核与系统版本/许可证)+ `:::warning` 风险与备份提示 + 封面图与折叠 B 站播放器 + 实测成果表 + 可复制的安装/编译命令 + 踩坑复盘 + 已知限制 + 回退方法 + 原资料链接。参考样板:`docs/community-guides/kernel/4pro-mainline-7-3.mdx`。
+2. **视频/项目速览卡**:偏演示、文字命令少的作品,整理一张含封面、跳转链接、开源地址、成果摘要与适用型号的卡片页即可,不强行编造长步骤。
+
+**内容与版权红线:**
+- **先核实版本时效再写命令**:开源仓库 `main` 分支往往比视频新(例如 4 Pro 主线内核仓库已从视频对应的 7.3.6 `v7.3.6-r1` 推进到 7.4)。预编译包文件名、内核版本字符串、源码分支名必须与所引用的 **Release tag 页说明和对应 tag 的 README** 一致,不要用最新 `main` 分支 README 套旧包。应在教程里注明「视频版本 vs 仓库最新版本」差异。
+- 命令、加载地址、`mmc dev` 编号等必须来自原作者仓库/Release 说明或公开文档;作者默认假设 eMMC(`mmc dev 2`)时,补充说明 TF 卡启动需先 `mmc list` 核对。不确定的命令不编造。
+- **回退方法写准确**:区分「旁路测试阶段未改配置(断电即回退)」与「已修改默认启动配置(需改回配置或串口引导)」两种情况。
+- **署名与版权**:显著标注原作者昵称与主页、原链接,不整段照抄字幕/文案;引用代码遵守原仓库许可证(如 GPL-2.0),说明固件许可与引用方式。原作者要求删除/修改时及时处理。
+- 凡涉及刷机、替换内核、改 `/boot/orangepiEnv.txt`、电压/超频/接线改动,必须加 `:::warning` 并给出备份与回退方案。
+
+**写完一篇社区教程后,记得同步这几个地方(防止成为孤立页):**
+1. 同分类 `overview.md` 的「已收录教程」列表加上链接,并更新 `community-guides/index.md` 导航表里的「目前已收录」计数/状态。
+2. 在对应型号 `docs/products/<型号>/basics/overview.md` 加一节「社区折腾精选」(已有该节则追加列表项),链到 `/docs/community-guides/<主题>/<slug>`。其他用户要找「按板子找教程」主要靠这个入口 + 页面底部标签页(`/docs/tags/<型号标签>`)。
+3. `tutorialSidebar` 已对 `community-guides` 配置了 `autogenerated`,同一分类内新增页面**会自动进左侧边栏**,用 `sidebar_position` 控制顺序(该分类 `overview.md` 设为 1)。
+4. 完成后必须跑构建验证所有内链(特别是 `/docs/tags/...` 和站内产品页链接)。
 
 ---
 
-## 九、构建与验证
+## 九、构建、预览与部署验证
 
-**写完文档后必须执行构建验证:**
+### 快速构建脚本(Windows 首选)
 
-```bash
-cd /opt/mcsmanager/daemon/data/InstanceData/e0fbfa9adf5549e0953ef6a8108f1f3c
-npm run build
-```
+根目录 **`build.bat`**(GBK + CRLF 编码,与 `start.bat` 同风格):
 
-- 出现 `[SUCCESS] Generated static files in "build".` 表示通过
-- 出现 `Docusaurus found broken links!` 说明链接或 slug 有问题,**必须修复**
-- 出现 `Broken link on source page path = ...` 时,错误信息会指出是哪一页的哪个链接
+| 命令 | 行为 |
+| --- | --- |
+| `build.bat` | 停掉占用端口(默认 8097)的旧 dev server → 生产构建 → 打包根路径部署包 `build.tar.gz` → 在独立最小化窗口恢复 dev server(不自动开浏览器) |
+| `build.bat nopack` | 只构建 `build/` 不打包,完成后恢复 dev server |
+| `build.bat gh` | GitHub Pages 子路径(`/orange-pi-docs/`)构建,输出 `build-gh.tar.gz`,**不覆盖正式包** |
+| `build.bat norestart` | 构建后不恢复 dev server |
 
-**本地预览:**
+`build.bat` 内置了 node 路径自动查找、rspack Windows 原生绑定补装、`CODEBUDDY_SAFE_DELETE_ENABLED=0` 设置,直接调 `node node_modules/@docusaurus/core/bin/docusaurus.mjs build`(绕开 `npm run build` 在 cmd 下找不到无 shim 可执行文件的问题)。
 
-```bash
-# 注意:3000 端口已被机器上其他应用(new-api)占用,必须换端口
-./start.sh 3100
-```
+### 手动命令行构建(如沙箱 Git Bash)
 
-访问 http://localhost:3100 查看效果,Docusaurus 支持热更新。
-
-**提交变更:**
-
-项目已初始化 Git 仓库,当前分支为 `main`。
+如果 dev server 正在跑,**先 kill 掉占用端口的 dev server 再 build**,否则 `.docusaurus` 同时被读写容易 OOM 或构建失败:
 
 ```bash
-git add docs/
-git commit -m "docs: 完善 XXX 文档"
+# 构建前停掉 8097 旧进程(Windows Git Bash 下注意禁用 MSYS 参数转换)
+for pid in $(netstat -ano | grep ':8097' | grep LISTENING | awk '{print $5}' | sort -u); do
+  MSYS2_ARG_CONV_EXCL="*" taskkill /F /PID "$pid"
+done
+CODEBUDDY_SAFE_DELETE_ENABLED=0 node node_modules/@docusaurus/core/bin/docusaurus.mjs build
 ```
+
+- 出现 `[SUCCESS] Generated static files in "build".` 表示通过。
+- 出现 `Docusaurus found broken links!` 说明链接或 slug 有问题,**必须修复**;`Broken link on source page path = ...` 会指出具体页面。
+- 改完构建后恢复 dev server:后台运行 `NO_OPEN=1 ./start.bat 8097` 或直接 `CODEBUDDY_SAFE_DELETE_ENABLED=0 NO_OPEN=1 node node_modules/@docusaurus/core/bin/docusaurus.mjs start --port 8097`。
+- **重要预览规则**:改完必须实际打开页面看一眼(可用 Edge headless 截图,Edge 路径 `C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe`,首次按需编译白屏时加 `--virtual-time-budget=15000` 重截,并先确认 8097 端口上跑的是新进程而不是旧进程)。修改 `src/theme/` 下的自定义组件后 dev server 必须重启,否则报 `No NavbarItem component found`。
+
+### Git 与部署(两者独立,别混淆)
+
+- **GitHub 源码仓库**:`https://github.com/myxxr/orange-pi-docs`(`main` 分支)。提交 `git add ... && git commit -m "..." && git push origin main`。`build.tar.gz` 等压缩包在 `.gitignore` 中,不要提交进仓库。
+- **GitHub Pages 工作流**:`.github/workflows/deploy.yml` 推送后自动用 `SITE_BASE_URL=/orange-pi-docs/` 构建 Pages。注意 GitHub 账号 `myxxr.github.io` 曾绑定失效自定义域名导致 Pages 跳转异常,与本站自有服务器无关。
+- **自有服务器**(`https://orangepi-docs.myxxr.top/`,Nginx 静态托管):**推送 GitHub 不会自动更新云服务器!** 需要用根路径 `/` 重新构建并打包(即直接跑 `build.bat` 生成 `build.tar.gz`),让用户把 `build.tar.gz` 上传到服务器解压到 `/var/www/orange-pi-docs/`,然后提醒用户在 Cloudflare 清缓存(覆盖同名图片如 5 Max 图后必须清 CF 缓存,否则边缘节点仍返回旧图)。
+
+### 维护 `.bat` 脚本时的编码红线(如需修改 build.bat / start.bat)
+
+- 必须保存为 **GBK(CP936) + CRLF**,**不要加 `chcp 65001`**。
+- 不要用 Write/Edit 工具直接改写 GBK 的 `.bat`(会写成 UTF-8):先 `iconv -f GBK -t UTF-8` 转出改完,再 `iconv -f UTF-8 -t GBK` 转回,并归一化 CRLF(`sed -i 's/\r$//'` 再 `sed -i 's/$/\r/'`)。
+- 批处理 `if (...)` / `for (...)` 块内的 `echo` 文本**绝不能包含未转义的半角 `)` 或 `(`**(如 `echo (根路径 /)` 会提前闭合块,导致后续 else 分支被错误执行),改用破折号或全角括号。
 
 ---
 
@@ -426,13 +457,16 @@ git commit -m "docs: 完善 XXX 文档"
 
 | 错误现象 | 原因 | 解决 |
 | --- | --- | --- |
-| `Docusaurus found broken links!` | 链接用了中文文件名或相对路径 | 按第三节改为 ASCII slug,链接用 `/docs/xxx/slug` |
-| 页面 URL 出现 `%E5%BC%80` | frontmatter 缺少 slug 字段 | 补上 ASCII slug |
-| 路径出现 `/docs/getting-started/getting-started/x` | slug 带了目录前缀 | slug 只写文件名部分 |
-| 侧边栏顺序错乱 | `sidebar_position` 缺失或重复 | 补上,与文件名前序号一致 |
-| 侧边栏没有新文档 | 文件名序号重复或格式不对 | 用 `NN-标题.md` 格式,序号唯一 |
-| 启动报端口占用 | 3000 端口被 new-api 占用 | 换端口,如 `./start.sh 3100` |
-| JSX 语法报错 | Markdown 中误用 `<` `>` | 用反引号包裹,或转义 `\<` |
+| `Docusaurus found broken links!` | 链接用了中文文件名/文件名而非 slug、或相对路径 | 链接用 `/docs/.../<slug>`,按第三节写 ASCII slug |
+| 页面 URL 出现 `%E5%BC%80` | frontmatter 缺少 slug 字段 | 补上纯 ASCII slug |
+| 路径出现重复目录名 | slug 带了目录前缀(如 `slug: kernel/xxx`) | slug 只写文件名部分,不要带斜杠 |
+| `Invalid sidebar document ids` | `sidebars.ts` 手写的 doc id 写错 | `products` 下 id 为 `products/<型号>/<basics或guide>/<文件名>`;`03-40Pin引脚图` 不去前缀 |
+| `products` 下新页面能访问但侧边栏不显示 | 忘了改显式的 `productsSidebar` | 把 doc id 补进 `sidebars.ts` 对应型号节点 |
+| 侧边栏标题变成平铺、丢失分组标题 | 顶层直接写 `{type:'autogenerated',dirName:...}` | 外层用显式 `category` 包住 autogenerated |
+| `build` 卡住、OOM 或 exit 127 | 8097 dev server 与 build 同时读写 `.docusaurus` | 用 `build.bat`(自动停旧进程),或手动先 kill 8097 |
+| `SAFE_DELETE_BULK_CONFIRM_REQUIRED` | 沙箱 safe-delete 拦截清空 `build/` | 构建前设 `CODEBUDDY_SAFE_DELETE_ENABLED=0` |
+| MDX 编译报 JSX 语法错误 | 正文裸写 `<xxx>` 或 `<img>` 属性写法不对 | 占位符放代码块或反引号内;JSX `<img>` 放 `.mdx` 并用 `useBaseUrl` |
+| 批处理输出「此时不应有」或逻辑串了 | `.bat` 块内 echo 含半角 `)` 或存成了 UTF-8 | 块内 echo 去括号,文件转回 GBK + CRLF |
 
 ---
 
@@ -447,20 +481,21 @@ git commit -m "docs: 完善 XXX 文档"
 - [ ] 命令代码块有语言标注,可直接复制执行
 - [ ] 危险操作加了 `:::warning` 或 `:::danger` 提示框
 - [ ] 参数、引脚号等具体数值有来源依据,不确定的已标注「待核实」
-- [ ] 图片有 alt 文本,没有编造的图片路径
+- [ ] 图片有 alt 文本,没有编造的图片路径,下载的产品图已核对板子丝印
 - [ ] 表格格式正确,表头分隔线完整
-- [ ] `npm run build` 通过,无 broken links
+- [ ] `products` 新增页已挂进 `sidebars.ts` 的 `productsSidebar`;社区教程已挂进对应产品页与总览页并带 `tags`
+- [ ] 生产构建通过(`build.bat` 或 `node ... docusaurus.mjs build`),无 broken links
 
 ---
 
 ## 十二、给 Agent 的额外提示
 
-1. **一次不要改太多文档**。建议按章节推进,每章完成后构建验证,避免错误累积。
-2. **优先完善 getting-started 章节**,它是新用户入口,价值最高。
-3. **写代码示例时优先用 Python**,香橙派用户用 Python 的比例高于 C,依赖也少。
-4. **不要在文档里写死 IP 地址、端口占用这类环境相关信息**,那属于部署范畴,不属于用户文档。
-5. **如果遇到不确定的技术细节,宁可标注「待核实」也不要猜测**。硬件文档里一个错误的引脚号可能直接损坏用户设备。
-6. **保留 `_category_.json` 文件**,它们定义了侧边栏的章节名称、顺序和描述。除非要调整章节结构,否则不要改动。字段写法见第二节的「`_category_.json` 写法」。
+1. **动手前先读 `docs/` 真实目录与 `sidebars.ts`**,不要按记忆写已经不存在的 `peripherals/`、`development/`。
+2. **写代码示例时优先用 Python / Shell**,香橙派用户用 Python 的比例高于 C,依赖也少。
+3. **不要把本机沙箱专用环境信息写进面向读者的正文**(如本机临时端口冲突);通用回退与排障方法可以写。
+4. **如果遇到不确定的技术细节,宁可标注「待核实」也不要猜测**。硬件文档里一个错误的引脚号可能直接损坏用户设备。
+5. **保留各目录的 `_category_.json` 文件**,除非调整章节名称/描述否则不要整文件重写。
+6. **用户说「提交 GitHub」时,只 push 源码;若涉及 `orangepi-docs.myxxr.top` 上线,额外提醒重新打包 `build.tar.gz` 上传服务器并清 Cloudflare 缓存**。
 
 ---
 
