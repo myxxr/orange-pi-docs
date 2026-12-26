@@ -9,9 +9,38 @@ sidebar_position: 2
 
 本文汇总 **Orange Pi 800** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
+下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 800**（RK3399 1.8GHz 2核A72 1.4GHz 4核A53）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
+
+## Google Drive 下载（国际站）
+
+以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
+
+### 系统镜像（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1yTtwznI-eETqgGxdFwqFkvbH1xhgSxow?usp=share_link) |
+| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1eWpg6uNvjKGoPyB2wWFopYe4qL_Ojys9?usp=sharing) |
+| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1EG_0B7JXCqNnksmOyoJy6dyB_1e4duAk?usp=sharing) |
+| Manjaro 镜像（Manjaro Image） | [Google Drive](https://drive.google.com/drive/folders/1G_2M3CCXBrbjZlOXH4BorLnWzKRWsG4o?usp=sharing) |
+| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1XNwjJeaMQ_h4EcdJm-7Gkm2wAdIYL5p1?usp=sharing) |
+
+### 官方资料与工具（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| 用户手册（User Manual） | [Google Drive](https://drive.google.com/file/d/1P4yJj75NGyQe4t8vrE8maQ_haUodlxt-/view?usp=sharing) |
+| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1-bk4y6kkh5CQXQLok582IvtFZRN7lJD_/view?usp=sharing) |
+| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/1VwhkypzBBblfRp2JdDFTkFtq_g58DSGh?usp=sharing) |
+| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1tZCeuJKsId6AaHOfwGdT6J5-vPpwrCzS?usp=sharing) |
+
+> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
+
+
 
 ## 官方镜像
 

@@ -9,9 +9,19 @@ sidebar_position: 2
 
 本文汇总 **Orange Pi Win Plus** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
+下方整理了中文站官方网盘与提取码；关于国际站 Google Drive 的支持情况，请先阅读下方的 Google Drive 说明。
+
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi Win Plus**（全志 A64 芯片，4 核 64 位 Cortex-A53）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
+
+## Google Drive 下载（国际站）
+
+:::note
+香橙派国际站（orangepi.org）的该型号资料页**暂未提供 Google Drive 下载入口**。如需从国内网盘以外的渠道获取资料，可查看[国际站该型号资料页](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Win-Plus.html)或下方中文站官方入口。
+:::
+
+
 
 ## 官方镜像
 

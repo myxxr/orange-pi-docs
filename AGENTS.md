@@ -362,7 +362,7 @@ uname -a
 
 - 新增型号优先按官方用户手册 PDF、官网参数页或官方 Wiki 真实资料编写,**不要拿现有某型号 8 篇/16 篇简单换型号名套模板**;按该板子真实外设特性定制 `guide/` 页面(例如 AI Studio 重点写 USB4 驱动与监控、MSOC 重点写 FPGA 引脚表)。
 - 每个型号必须含 `basics/overview.md`(slug: `overview`)、`guide/download.md`(slug: `download`,「下载镜像与资料」)与 `guide/` 下的上手/烧录等页;页面之间互链时使用完整绝对路径 `/docs/products/<型号>/guide/<slug>`。
-- **61 款型号的「下载镜像与资料」已统一完善(2026-12-26)**:内容来自各型号官网「服务与支持」页原生下载区块的真实链接与提取码,按 `官方镜像` / `官方资料` / `第三方镜像` 分组;多硬件版本型号(如 Zero Plus 2 的 H3/H5)链接**必须带版本标签分开列出**。新增/更新下载页时把 `'products/<型号>/guide/download'` 挂进 `sidebars.ts` 该型号「使用指南」数组并在 `overview.md` 文档导航表加一行。
+- **61 款型号的「下载镜像与资料」已统一完善(2026-12-26)**:内容来自各型号官网「服务与支持」页原生下载区块的真实链接与提取码,顶部含 `Google Drive 下载（国际站）` 区块(54 款来自国际站 orangepi.org 的真实 Google Drive 链接,7 款英文站无 GD 已如实注明勿编造),下方按 `官方镜像` / `官方资料` / `第三方镜像` 分组;多硬件版本型号(如 Zero Plus 2 的 H3/H5)链接**必须带版本标签分开列出**。新增/更新下载页时把 `'products/<型号>/guide/download'` 挂进 `sidebars.ts` 该型号「使用指南」数组并在 `overview.md` 文档导航表加一行。
 - **例外**:Orange Pi 3 Plus(S905D3)在官网的 `service-and-support` 静态页是 0 字节空文件,其 `download.md` 已如实标注并给出官方详情/参数页等替代入口,不要给它编造网盘链接。AI Stick Lite 是外接 USB 加速棒本身不烧系统,它的「与AI配合使用的OPI镜像」是给搭配主板用的。
 - **已核实的易错供电事实(校对 2026-12-26)**:`Orange Pi 5 / 5 Plus / 5B` 为 Type-C **5V@4A**;`Orange Pi 5 Max / 5 Pro / 5 Ultra` 参数页为 **5V@5A**;`Zero 3 / Zero 2 / 3 LTS` 均为 **5V/3A**(只有 `Zero 2W` 才是 5V/2A/5V/3A,别把 2W 的供电套给其他 Zero!);`R2S` 为 5V/3A;`Orange Pi 4` 为 5V/3A(`4 LTS` 才是 5V/4A 且带 FUSB302B PD 芯片);`Orange Pi Prime` 是 DC 圆口 4.0×1.7mm 5V/3A 供电(不是 MicroUSB)。写参数前优先查官网 `parameter/` 页(注意 `3 LTS` 参数页 URL 是小写 `orange-pi-3-LTS.html`)。
 - **R2S 默认账号易错点**:R2S 出厂预装 **OpenWrt**(默认网关 `192.168.2.1`,最左侧千兆口为 WAN,其余 3 口为 LAN,用户 `root` **默认无密码**);`orangepi/orangepi` 是刷入 Ubuntu 镜像后的 Linux 密码。

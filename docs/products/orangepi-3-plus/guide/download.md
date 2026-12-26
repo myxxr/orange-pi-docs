@@ -14,6 +14,14 @@ sidebar_position: 15
 经本站校对核实，香橙派官网为 Orange Pi 3 Plus 配置的静态资料页（`service-and-support/Orange-pi-3-plus.html`）文件本身为 0 字节空文件（中英文站均如此），官方总下载页列表也未单列该型号。因此本站**不收录来源不明的第三方镜像链接**，下方给出已核实可正常访问的官方入口与求助渠道。
 :::
 
+## Google Drive 下载（国际站）
+
+:::note
+香橙派国际站（orangepi.org）为 Orange Pi 3 Plus 配置的英文资料页**同样是 0 字节空白页**（与中文站情况一致），未提供 Google Drive 分享。请通过下方官方论坛与 QQ 群求助渠道索取官方镜像链接。
+:::
+
+
+
 ## 已核实的官方入口
 
 | 资源 | 链接 | 说明 |

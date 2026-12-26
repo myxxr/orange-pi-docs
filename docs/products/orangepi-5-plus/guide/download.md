@@ -9,9 +9,42 @@ sidebar_position: 15
 
 本文汇总 **Orange Pi 5 Plus** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
+下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi 5 Plus**（Rockchip RK3588）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
+
+## Google Drive 下载（国际站）
+
+以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
+
+### 系统镜像（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| Orange Pi OS (OH) | [Google Drive](https://drive.google.com/drive/folders/1NF1N4SRSql9vPJ5O80vw8ZJ6EH0JjKwk?usp=sharing) |
+| OpenWRT 镜像（OpenWRT Image） | [Google Drive](https://drive.google.com/drive/folders/1WjaxnJXHz1-SEgNnw8HIfUTQN_1_gBKq?usp=shar) |
+| Orange Pi OS (Arch) | [Google Drive](https://drive.google.com/drive/folders/1MgMxx8oyLqSpWMS3E4srTOpRzCWxJVVY?usp=shar) |
+| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1gyT4bwfOihKos8DXnfzT4ZHs7wiLbpNN?usp=shar) |
+| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1wOmKUla8CwUPTfxvfCGutj8lbMZFtFCm?usp=shar) |
+| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1I_asEsyjMf_nixpymLdco7SCxr9AveYH?usp=shar) |
+| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/drive/folders/1rTOnBuTJA8k8ip1chh_EtnA6zz6c0UZL?usp=shar) |
+| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1UA1QQCR84ngd2umk7Cz24KqgC30hg9Df?usp=shar) |
+
+### 官方资料与工具（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1Ov3mZqnMOf_8wpNt9rDxoGIR1ray2iiy?usp=sharing) |
+| 原理图（Schematic） | [Google Drive](https://drive.google.com/file/d/1cVT7lSLlgtIvHh4PllijP5E4zz7pxCyh/view?usp=sharing) |
+| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/1dqO8cY4n6b4uEBVBJdW2aGSA8HOSwEOw?usp=sharing) |
+| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/1rW0tlabPHQ-_rhFcBBpHRGK9TQmT1JEP/view?usp=sharing) |
+| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1DQv_OoJvMRIQDsKskkb75hBUnUTr1HS0?usp=shar) |
+
+> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
+
+
 
 ## 官方镜像
 

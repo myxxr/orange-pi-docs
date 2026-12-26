@@ -9,9 +9,39 @@ sidebar_position: 7
 
 本文汇总 **Orange Pi CM5** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
+下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi CM5**（Rockchip RK3588S）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
+
+## Google Drive 下载（国际站）
+
+以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
+
+### 系统镜像（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| OpenWRT 镜像（OpenWRT Image） | [Google Drive](https://drive.google.com/drive/folders/1gohkW1ryguqmlk0hNUdEOP01skRO4d86?usp=sharing) |
+| Orange Pi OS (Arch) | [Google Drive](https://drive.google.com/drive/folders/1ex3Jm6MkDOpma7PfoYM_IqZ8ydDtBlcG?usp=sharing) |
+| Orange Pi OS (Droid) | [Google Drive](https://drive.google.com/drive/folders/1SGPER--DeqwroI9A1_my3qN-ImgU_FPV?usp=sharing) |
+| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1rfsIJjzKyOGdI6iIcAPWzzSpmvaBte0u?usp=sharing) |
+| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/12ES6-2tdnAQHecymxvoemIZ5DTplRv_L?usp=sharing) |
+| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/drive/folders/1FtuD3_pYSS4b1Ud1JmqjRMksq-4n_Ct7?usp=sharing) |
+| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1OpSwFWdvO-7qkFSDbyOm70K2VSoqIfsP?usp=sharing) |
+
+### 官方资料与工具（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1i3Aac_o8IrvAlTg9WJMiMOIFrDN0hHRA?usp=sharing) |
+| 原理图（Schematic） | [Google Drive](https://drive.google.com/drive/folders/1eG4tuJnv7Jd4BzQTmjXZhBjIs2sG2z4L?usp=sharing) |
+| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1buEJqwcBH-bWdGVX3p4UhC_xhGz56N5W?usp=sharing) |
+
+> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
+
+
 
 ## 官方镜像
 

@@ -9,9 +9,41 @@ sidebar_position: 15
 
 本文汇总 **Orange Pi Zero 2W** 官方提供的系统镜像、用户手册、原理图/机械图、源码与官方工具下载入口（含网盘提取码），方便不用反复翻找官网卡片。若链接后续有变动，请以官网「服务与支持 / 资料下载」页的最新内容为准。
 
+下方同时提供 **中文站官方网盘** 与 **国际站 Google Drive** 两种下载入口，可按网络环境选择。
+
 :::warning
 **镜像必须与本型号匹配**：本页所有链接仅适用于 **Orange Pi Zero 2W**（全志 H618）。即使是外观相近的同系列板子，SoC、内存和电源管理芯片也可能不同，**切勿下载并烧录其他型号的镜像**，否则可能无法启动或损坏系统。
 :::
+
+## Google Drive 下载（国际站）
+
+以下链接整理自香橙派国际站（orangepi.org）对应型号资料页，**使用 Google Drive 分享，无需百度网盘提取码**，适合海外网络环境或不便使用国内网盘的用户。
+
+### 系统镜像（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| Orange Pi OS (Arch) | [Google Drive](https://drive.google.com/drive/folders/1gaXHqBJQljyyovk2vVPQzT8n1wqm6Bxt?usp=sharing) |
+| Ubuntu 镜像（Ubuntu Image） | [Google Drive](https://drive.google.com/drive/folders/1g806xyPnVFyM8Dz_6wAWeoTzaDg3PH4Z?usp=sharing) |
+| Debian 镜像（Debian Image） | [Google Drive](https://drive.google.com/drive/folders/1EH8mMQbgh4IgtOWKgg4nmRuZ57Gvfp9X?usp=sharing) |
+| Android 镜像（Android Image） | [Google Drive](https://drive.google.com/drive/folders/19QpUgDYF35BVyB9RI38BLKqtnIHtkh5k?usp=sharing) |
+| Android 源码（Android Source Code） | [Google Drive](https://drive.google.com/drive/folders/1TRHmKWy_tZoZ_1LySJAfJvfXvZ6zbNIn?usp=sharing) |
+| OpenWRT 镜像（OpenWRT） | [Google Drive](https://drive.google.com/drive/folders/1LfgBqpa0kbxj1NGg1t4iselso_V5ImWd?usp=sharing) |
+
+### 官方资料与工具（Google Drive）
+
+| 资料 / 镜像名称 | Google Drive |
+| --- | --- |
+| 用户手册（User Manual） | [Google Drive](https://drive.google.com/drive/folders/1KIZMMDBlqf1rKmOEhGH7_7A-COAgYoGZ?usp=sharing) |
+| 认证证书（Authentication Certificate） | [Google Drive](https://drive.google.com/drive/folders/1AqIwO5qvNy6L-uLSb8mnBRwEqE0oaHn0?usp=sharing) |
+| 原理图（Schematic） | [Google Drive](https://drive.google.com/drive/folders/1tyaEemq5COwmbvGT7v_cfKhg2_t4u_yg?usp=sharing) |
+| 认证证书（Certified） | [Google Drive](https://drive.google.com/drive/folders/1AqIwO5qvNy6L-uLSb8mnBRwEqE0oaHn0) |
+| 官方工具（Official Tools） | [Google Drive](https://drive.google.com/drive/folders/1vsbWC8RqeLDxNBWgYmiKxOYcF6l9iJq1?usp=sharing) |
+| 机械图（Mechanical） | [Google Drive](https://drive.google.com/file/d/1eKUft1eGb4a7q1CJBPQM7S6nnvq_YW-h/view?usp=sharing) |
+
+> 部分镜像/资料包同样可能存在分卷压缩，请下载同一目录下的全部分卷后合并解压。
+
+
 
 ## 官方镜像
 
