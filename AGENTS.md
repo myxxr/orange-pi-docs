@@ -411,6 +411,14 @@ uname -a
 
 ---
 
+## 手机端响应式规范(2026-12-27 适配)
+
+- 本版 Docusaurus 基础 CSS 的 `.navbar__inner` 默认 `flex-wrap: wrap` 且不在 ≤996px 自动隐藏右侧菜单;已在 `src/css/custom.css` 中强制 ≤996px 顶栏 `nowrap` 并只保留放大镜搜索与明暗切换图标(桌面链接与产品菜单 `product-menu-root` 收进汉堡抽屉)。给自定义顶栏项加外层标识类时沿用 `product-menu-root` / `site-search-trigger`,不要把它们加回手机顶栏平铺。
+- 正文表格已全局设为 `display:block; overflow-x:auto` 容器内横滑,百度网盘链接不换行;图片全局 `max-width:100%!important; height:auto`。不要移除这些规则,也不要给宽表格写死像素宽度。
+- 首页响应式在 `src/pages/index.module.css`(≤996px 免责声明标签/QQ首行+正文通栏;≤640px 2×2 流程卡与 2 列紧凑产品卡)。修改顶栏或首页后用手机视口(375px 宽)实测 `document.documentElement.scrollWidth <= window.innerWidth` 不溢出,并用桌面 1440px 复查不回归。
+
+---
+
 ## 全站内容搜索说明(2026-12-26 新增)
 
 - 本站顶栏「搜索」(右上角放大镜,快捷键 `Ctrl+K` 或 `/`)为自建本地全文搜索,**不依赖 Algolia**。

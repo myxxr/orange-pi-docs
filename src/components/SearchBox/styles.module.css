@@ -43,6 +43,33 @@
   .triggerText {
     display: none;
   }
+
+  /* 移动汉堡主菜单抽屉内的搜索入口：显示为整行菜单项样式 */
+  :global(.navbar-sidebar) .triggerBtn {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0.55rem 1rem;
+    margin: 0.25rem 0;
+    border: none;
+    background: transparent;
+    color: var(--ifm-navbar-link-color, var(--ifm-font-color-base));
+    font-size: 0.95rem;
+    border-radius: 6px;
+  }
+
+  :global(.navbar-sidebar) .triggerBtn:hover {
+    background: var(--ifm-color-emphasis-100);
+  }
+
+  :global(.navbar-sidebar) .triggerBtn .triggerText {
+    display: inline;
+  }
+
+  :global(.navbar-sidebar) .triggerBtn .triggerKbd {
+    display: inline;
+    margin-left: auto;
+  }
 }
 
 .backdrop {

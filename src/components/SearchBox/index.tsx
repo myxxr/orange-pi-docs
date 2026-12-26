@@ -287,7 +287,7 @@ export default function SearchButton(): React.JSX.Element {
     <>
       <button
         type="button"
-        className={styles.triggerBtn}
+        className={`site-search-trigger ${styles.triggerBtn}`}
         onClick={openModal}
         title="搜索文档内容 (Ctrl+K)"
         aria-label="搜索文档内容"

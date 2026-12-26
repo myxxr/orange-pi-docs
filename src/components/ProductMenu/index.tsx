@@ -108,7 +108,7 @@ export default function ProductMenu({series, label}: ProductMenuProps) {
   return (
     <div
       ref={wrapperRef}
-      className={styles.wrapper}
+      className={`product-menu-root ${styles.wrapper}`}
       onMouseEnter={openMenu}
       onMouseLeave={scheduleClose}>
       <button

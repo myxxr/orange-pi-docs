@@ -76,3 +76,140 @@
 .theme-doc-sidebar-container .menu__link {
   border-radius: 7px;
 }
+
+/* ============================================================
+   内容防横向溢出（图片、表格、代码块在任何屏宽都不撑破页面）
+   ============================================================ */
+
+.markdown {
+  overflow-wrap: break-word;
+}
+
+.markdown img {
+  max-width: 100% !important;
+  height: auto;
+}
+
+.markdown iframe {
+  max-width: 100%;
+}
+
+/* 宽表格：限制在正文宽度内横向滑动，不撑破整页 */
+.markdown table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.markdown th,
+.markdown td {
+  overflow-wrap: break-word;
+}
+
+.markdown td a,
+.markdown th a {
+  overflow-wrap: anywhere;
+}
+
+/* 短网盘链接不被逐字挤成竖排 */
+.markdown td a[href*='pan.baidu.com'] {
+  white-space: nowrap;
+}
+
+.markdown pre,
+.markdown .prism-code {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* ============================================================
+   顶栏响应式（≤996px）：不折行，桌面菜单收进汉堡，顶栏保留搜索与主题切换
+   ============================================================ */
+
+@media (max-width: 996px) {
+  .navbar__inner {
+    flex-wrap: nowrap;
+  }
+
+  .navbar__items--right {
+    flex-wrap: nowrap;
+    flex: 0 0 auto;
+    margin-left: auto;
+    align-items: center;
+    justify-content: flex-end;
+    width: auto;
+  }
+
+  /* 产品系列下拉与导航链接只保留在汉堡抽屉内，不在手机顶栏重复铺开 */
+  .navbar__items--right > .product-menu-root,
+  .navbar__items--right > .navbar__item,
+  .navbar__items--right > div[class*='navbarSearch'] {
+    display: none !important;
+  }
+
+  /* 让明暗切换图标保留在手机顶栏（Docusaurus 默认会隐藏只留抽屉内） */
+  .navbar__items--right > div[class*='colorModeToggle'] {
+    display: flex !important;
+    align-items: center;
+  }
+
+  /* 搜索按钮在手机顶栏只显示放大镜图标 */
+  .navbar__items--right .site-search-trigger {
+    padding: 7px;
+    margin: 0 2px;
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .navbar__items--right .site-search-trigger kbd {
+    display: none !important;
+  }
+
+  .navbar__brand {
+    font-size: 1rem;
+  }
+
+  .navbar__logo img {
+    height: 30px;
+    width: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  /* 正文排版细节 */
+  .markdown h1 {
+    font-size: 1.65rem;
+    line-height: 1.3;
+  }
+
+  .markdown h2 {
+    font-size: 1.3rem;
+  }
+
+  .breadcrumbs {
+    font-size: 0.82rem;
+  }
+
+  .theme-admonition {
+    padding: 0.8rem 1rem;
+  }
+
+  .markdown th,
+  .markdown td {
+    padding: 0.5rem 0.55rem;
+  }
+
+  /* 页脚在手机上更紧凑易读 */
+  .footer__copyright .footer-nonofficial {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.78rem;
+    text-align: left;
+  }
+
+  .footer {
+    padding: 1.5rem 1rem;
+  }
+}
