@@ -19,14 +19,14 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi AI Stick Lite 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 原理图 | [百度网盘](https://pan.baidu.com/s/1CTbCQpMD0oi3NqrAfyzCBQ) | 分享页内查看 | — |
 | SDK（ARM Android） | — | — | [Google Drive](https://drive.google.com/open?id=1T2DQQEyvpV0m_N6ANrtcSDYxpjip-Zhp) |## 产品系统与配套 SDK
 
 以下镜像与 SDK 用于搭配香橙派开发板或电脑主机使用，并非刷入 AI Stick 本体的系统：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 与AI配合使用的OPI镜像 | [百度网盘](https://pan.baidu.com/s/1AiDnzlPxZQ3WsZuiuxXUtA) | 分享页内查看 | [Google Drive](https://drive.google.com/open?id=13D9HLh3DydpJF0FElWdNCNjB5NmB53EA) |
 | SDK-X86 Linux | [百度网盘](https://pan.baidu.com/s/1rsDMSEraUe-6_q_iZSG6wA) | 分享页内查看 | [Google Drive](https://drive.google.com/open?id=1IFWzzoSUyU84mWK0JoQKTiQcfYKhwVTU) |

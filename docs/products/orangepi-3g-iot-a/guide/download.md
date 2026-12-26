@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi 3G-IoT-A 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1934uj-EwvX0NMF808ayo_A?pwd=x4ik) | `x4ik` | [Google Drive](https://drive.google.com/open?id=1xFZewBwDeHIYcPyi-4UiZLB9agSV4m9S) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1AU8wZGjyIajasrXNLMKwgA?pwd=d181) | `d181` | [Google Drive](https://drive.google.com/open?id=1i4P5wgbeN4J4h3g9BdLU9m1RhRda_Zzx) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 3G-IoT-A 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1QxCcPSyMeI8_pgsecpsQ7Q?pwd=7nvo) | `7nvo` | [Google Drive](https://drive.google.com/drive/folders/19upXpxPZB9YMokmcTrcO7OuBRz4RATh_?usp=share_link) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1KF88m5Ahq_yboNgHHfr_3w?pwd=vwsy) | `vwsy` | [Google Drive](https://drive.google.com/file/d/13oVeDrKtiqDrLrZK5hez9j_-2CA5AvNe/view?usp=sharing) |

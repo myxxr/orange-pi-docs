@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi Zero 4 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Orange Pi OS（Arch） | [百度网盘](https://pan.baidu.com/s/17rU2rnlXHLvuKAdrZVbCfQ?pwd=ufd6) | `ufd6` | [Google Drive](https://drive.google.com/drive/folders/1NU4DJtCuOhEy4HS6PtH6LSmLLMdtvdkb?usp=sharing) |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1b-1pEowMsR_6gEYUHeDikg?pwd=6y1w) | `6y1w` | [Google Drive](https://drive.google.com/drive/folders/1LK3n3IYm08378na18b4-GwjLQzTVX3Lc?usp=sharing) |
@@ -30,7 +30,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Zero 4 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1-42qV0i3lLmtq-dsETfmgA?pwd=q5yx) | `q5yx` | [Google Drive](https://drive.google.com/drive/folders/1ZvFO08j7MBBXFOEhkPV-F7I32g2GLwWE?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1EBYJr_6yBgNE7WwPIAmNrg?pwd=tx47) | `tx47` | [Google Drive](https://drive.google.com/drive/folders/1Qc_2jKxaNv09dD3dwkyUdlwr7WvLwggf?usp=sharing) |

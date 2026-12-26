@@ -411,6 +411,15 @@ uname -a
 
 ---
 
+## 全站内容搜索说明(2026-12-26 新增)
+
+- 本站顶栏「搜索」(右上角放大镜,快捷键 `Ctrl+K` 或 `/`)为自建本地全文搜索,**不依赖 Algolia**。
+- 索引由本地插件 **`plugins/search-index-plugin.ts`** 自动生成(扫描 `docs/` 提取标题/路由/正文与代码块文本),写入 `static/search-index.json`(已加入 `.gitignore`,不要手动提交)并在 `postBuild` 写入生产包根目录 `search-index.json`。
+- 前端组件在 `src/components/SearchBox/`,通过 `src/theme/NavbarItem/ComponentTypes.tsx` 注册为 `custom-search`(config 中 `{type: 'custom-search', position: 'right'}`)。**修改 `src/theme` 或新增该组件后必须重启 dev server** 才能识别,build 不受影响。
+- 下载表格表头统一为 `| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |`(无后缀括号)。
+
+---
+
 ## 九、构建、预览与部署验证
 
 ### 快速构建脚本(Windows 首选)

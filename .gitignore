@@ -20,6 +20,9 @@ yarn-error.log*
 .workbuddy/
 *.miora
 
+# generated search index (built automatically by plugins/search-index-plugin.ts)
+/static/search-index.json
+
 # deployment archive
 build.tar.gz
 build-gh.tar.gz

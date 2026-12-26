@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi 4 LTS 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/12SoKaZxBps0Kp6ZHomtWjg?pwd=5ee0) | `5ee0` | [Google Drive](https://drive.google.com/drive/folders/1t6n1XnacRC2HCqAAzv6CXl5UxZ0F2Gsx?usp=sharing) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1yKtuwHU5eNO3Ii_AwHb92Q?pwd=q479) | `q479` | [Google Drive](https://drive.google.com/drive/folders/1W0Bm-GGvVqgiDeSdEy_PSGlA23ahMGC6?usp=sharing) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 4 LTS 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1ScjFsmMIzbHPTdq12gInHQ?pwd=5l98) | `5l98` | [Google Drive](https://drive.google.com/drive/folders/13mD2hrahPp5cOGs6tOTXC7VSUlYk7iJh?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1JYJJlMugnSVuXVaBar9HUg?pwd=5qyh) | `5qyh` | [Google Drive](https://drive.google.com/file/d/1YaltDXzO7pPBJ0BSmT3iMr6phdwMxg4j/view?usp=sharing) |
@@ -43,7 +43,7 @@ sidebar_position: 2
 
 除官方系统外，Orange Pi 4 LTS 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Batocera.linux | [官方网站](https://batocera.org/download) | 无需提取码 | — |
 | Armbian | [官方网站](https://www.armbian.com/orange-pi-4-lts/) | 无需提取码 | — |

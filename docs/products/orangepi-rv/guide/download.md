@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi RV 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1Qnh3zR8E_6I5OMq2FbVVKA?pwd=82nt) | `82nt` | [Google Drive](https://drive.google.com/drive/folders/1kNIECfvmQc723vWNqPbqS_JDi7FWyIIs?usp=sharing) |
 
@@ -27,7 +27,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi RV 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1jQT431uEo5w5dJsA-HHppA?pwd=u3hu) | `u3hu` | [Google Drive](https://drive.google.com/drive/folders/1zEuE9O7AVHG3GxfG9RivyOKlaINud9G_?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1IfwRTtyKxnMSh78ggZICaQ?pwd=x738) | `x738` | [Google Drive](https://drive.google.com/drive/folders/1ZufZT5IVKolSgyZCLpTasv_CPtLcYVwq?usp=sharing) |

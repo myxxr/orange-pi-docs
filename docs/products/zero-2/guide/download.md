@@ -19,7 +19,7 @@ sidebar_position: 15
 
 以下是 Orange Pi Zero 2 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Orange Pi OS (Arch) | [百度网盘](https://pan.baidu.com/s/1UrF5mH3XgANB_hwSdbmglw?pwd=6kfk) | `6kfk` | [Google Drive](https://drive.google.com/drive/folders/1oPXUTSrFW5asNWtcPPVcGBFoB2k9-Mtg?usp=sharing) |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1tA4t8tml9WlooDORhR2-CA?pwd=gg3g) | `gg3g` | [Google Drive](https://drive.google.com/drive/folders/1ohxfoxWJ0sv8yEHbrXL1Bu2RkBhuCMup?usp=sharing) |
@@ -31,7 +31,7 @@ sidebar_position: 15
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Zero 2 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1RCCscMAKwDhoQT1vNnHQ9Q?pwd=5xed) | `5xed` | [Google Drive](https://drive.google.com/drive/folders/1vgW9FzeNxrwfDSLTbjB1_w1jZzpbBb5p?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1beIF5FMjWi2jw6nD83GYGg?pwd=himu) | `himu` | [Google Drive](https://drive.google.com/drive/folders/1ToDjWZQptABxfiRwaeYW1WzQILM5iwpb?usp=sharing) |
@@ -45,7 +45,7 @@ sidebar_position: 15
 
 除官方系统外，Orange Pi Zero 2 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Batocera.linux | [官方网站](https://batocera.org/download) | 无需提取码 | — |
 | Kali Linux | [GitHub](https://github.com/leeboby/kali-images?tab=readme-ov-file) | 无需提取码 | — |

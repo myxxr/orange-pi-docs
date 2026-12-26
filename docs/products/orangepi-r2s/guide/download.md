@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi R2S 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/15mMcL-xDZg4xIgHfUWDhkg?pwd=vj96) | `vj96` | [Google Drive](https://drive.google.com/drive/folders/1pd4-A05Tc1y0JZcFEdoQ9JCjcXrN4fvs?usp=sharing) |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1wnOLrVN7U_3RiYXyn7urxA?pwd=s6cw) | `s6cw` | [Google Drive](https://drive.google.com/drive/folders/1oScrmo5WKRuODmE9Q5yNCakBT9TA5i_Z?usp=sharing) |
@@ -28,7 +28,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi R2S 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/12TfCxBQl8zCEluN2529_mg?pwd=5c5a) | `5c5a` | [Google Drive](https://drive.google.com/drive/folders/1gYQgScW-yQKJDVb23ym3kDw8F4_afjbM?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1peXQPeGqzotsr99hO88Jng?pwd=g6c7) | `g6c7` | [Google Drive](https://drive.google.com/drive/folders/1ibPJrmQmBGMNfzIjb39bXsryVqr80GMr?usp=sharing) |

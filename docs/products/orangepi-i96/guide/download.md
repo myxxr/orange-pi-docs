@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi i96 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1-4BZxOa5_IyOq89oeWCWcA?pwd=o3pq) | `o3pq` | [Google Drive](https://drive.google.com/open?id=1c1vnFWODgscl5nSaut0i3WsRKN_XMEYw) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1tGkozwVAjeOp7hhGdeuz4w?pwd=qlws) | `qlws` | [Google Drive](https://drive.google.com/open?id=1tYs1pARc7XNYLaF8zdPqjDOQ8VOrrFJt) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi i96 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1zuNPAW7Na5BBM80_T1ek8A?pwd=bu6n) | `bu6n` | [Google Drive](https://drive.google.com/open?id=1z_pSjdsYu_M7r3C8EFsoBB-uhVwqmcYu) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/14FwUOIExRyY-5-LXGodMBg?pwd=i8ie) | `i8ie` | [Google Drive](https://drive.google.com/file/d/1g9j6fbcGxr9so45_9IOgRwPafacfMho2/view?usp=sharing) |

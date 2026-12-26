@@ -19,7 +19,7 @@ sidebar_position: 20
 
 以下是 Orange Pi 4 Pro 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1ZPuodNPs8KR0fyphzHW3rw?pwd=vbbm) | `vbbm` | [Google Drive](https://drive.google.com/drive/folders/1TcFAGTblG_gbDhwFotEWS0y78LwHA-VG?usp=sharing) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1Go5t3ksq7uuMrFYAFml2HA?pwd=yhiu) | `yhiu` | [Google Drive](https://drive.google.com/drive/folders/1AzF-uTwA328qDFPaVBaKpiP4VjZjkmbS?usp=sharing) |
@@ -29,7 +29,7 @@ sidebar_position: 20
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 4 Pro 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1X0ras1E3s-NTvgSIopRkPA?pwd=23sf) | `23sf` | [Google Drive](https://drive.google.com/drive/folders/1bokWixfr__-HU_7DYgaovZuW1UcwfoG0?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1qWc3PMlXhhNqaLpboi0pSQ?pwd=26x6) | `26x6` | [Google Drive](https://drive.google.com/drive/folders/1QxfqUF08jZYx-cK-NrprhHpiG-4puIxd?usp=sharing) |

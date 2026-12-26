@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi Zero 3W 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/14xeCfyJ6EKeq1Hhpt4Ozdg?pwd=ptp9) | `ptp9` | [Google Drive](https://drive.google.com/drive/folders/1sIFvfLJKRBOK06qqZ2_P0nx33mui3frB?usp=sharing) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1jFyMZUUV74Y7IcU6ZF_LGQ?pwd=meyr) | `meyr` | [Google Drive](https://drive.google.com/drive/folders/1vWPBmGVKYmtkc2lvdTG1YRttgsQmjypj?usp=sharing) |
@@ -29,7 +29,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Zero 3W 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1AzB0S5S2sgPt3IEPsN5N2Q?pwd=qj24) | `qj24` | [Google Drive](https://drive.google.com/drive/folders/18zptJe16JLLbcpYjwEE88__DrNNGyoD0?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1nZ89S8xsNcHat3GRz_jRMg?pwd=he3m) | `he3m` | [Google Drive](https://drive.google.com/drive/folders/1ExSLqUoKxfNj2n8demccJj07aOQpTBW1?usp=sharing) |

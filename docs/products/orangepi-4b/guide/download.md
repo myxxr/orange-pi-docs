@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi 4B 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/17aiavbBTWL8sHkLw3ybfjg?pwd=0lhi) | `0lhi` | [Google Drive](https://drive.google.com/open?id=1Ryg8N8O67lqoKWRnXzuYypgof7HtWuAa) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1eOLYmo9AzgF7FjxyAPfSxA?pwd=exkh) | `exkh` | [Google Drive](https://drive.google.com/open?id=1wAdkC25BmjMwapWahEEQGTvi-yuwo8Gx) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 4B 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1ScjFsmMIzbHPTdq12gInHQ?pwd=5l98) | `5l98` | [Google Drive](https://drive.google.com/open?id=13mD2hrahPp5cOGs6tOTXC7VSUlYk7iJh) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1gAjwau7_-G1mT2YYRiWwgA?pwd=sf2g) | `sf2g` | [Google Drive](https://drive.google.com/file/d/1N247Yrq0QF4-A0MJ1fQf7oZYVbBOx0zM/view?usp=sharing) |

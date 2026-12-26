@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi RK3399 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1Y8w1nd4INRnT9LSjGsCLVA?pwd=x1i4) | `x1i4` | [Google Drive](https://drive.google.com/open?id=17t3rWNuvG5i72UgrwfgEuevrEFS9Txo4) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/11lB7htkPFVhB2f7lI8rAdw?pwd=6xuh) | `6xuh` | [Google Drive](https://drive.google.com/open?id=1lbQR5thn5Fe6fOEbIzd9r4a8AMbPJCI9) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi RK3399 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1ScjFsmMIzbHPTdq12gInHQ?pwd=5l98) | `5l98` | [Google Drive](https://drive.google.com/open?id=13mD2hrahPp5cOGs6tOTXC7VSUlYk7iJh) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1M6ld8OYZCHQUWoQUQDft9Q?pwd=bhm5) | `bhm5` | [Google Drive](https://docs.google.com/document/d/1wH-UDqlEJvHBR4NCsnNBuH_unl5DqqIh/edit?usp=sharing&amp;ouid=109675178255780145031&amp;rtpof=true&amp;sd=true) |
@@ -42,7 +42,7 @@ sidebar_position: 2
 
 除官方系统外，Orange Pi RK3399 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Armbian镜像 | [官方网站](https://www.armbian.com/orange-pi-rk3399/) | 无需提取码 | — |
 

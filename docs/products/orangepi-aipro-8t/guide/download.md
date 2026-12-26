@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi AIpro（8T） 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1csbugZiKsuL_NHCOmyi1BA?pwd=ma6z) | `ma6z` | [Google Drive](https://drive.google.com/drive/folders/1aJhlo0E5Su0o8KrADic1OdcK4DENNkrK?usp=sharing) |
 | openeuler镜像 | [百度网盘](https://pan.baidu.com/s/1m932mWh82ShJnSaVuh1ipA?pwd=is63) | `is63` | [Google Drive](https://drive.google.com/drive/folders/1-EZxa5y4vH47flbLPFSZ28lPGOtiMH6v?usp=sharing) |
@@ -28,7 +28,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi AIpro（8T） 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 外壳及散热器安装资料 | [百度网盘](https://pan.baidu.com/s/1BK3AS5mhrUntJKegU0NMqg?pwd=87ne) | `87ne` | [Google Drive](https://drive.google.com/drive/folders/1HudcTemXu_s1SJ8JnjEvaNOl1pwAwi6H?usp=sharing) |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1Jho73pw91r5GJD2KijY45Q?pwd=3xuz) | `3xuz` | [Google Drive](https://drive.google.com/drive/folders/1A5twfEHXHBrmsM5Vr7-GJYYEZNBfx9aK?usp=sharing) |

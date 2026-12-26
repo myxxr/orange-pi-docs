@@ -19,7 +19,7 @@ sidebar_position: 15
 
 以下是 Orange Pi 5 Plus 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1rHzWWvQOBrzT9F0qzOyfRw?pwd=zd9n) | `zd9n` | [Google Drive](https://drive.google.com/drive/folders/1NF1N4SRSql9vPJ5O80vw8ZJ6EH0JjKwk?usp=sharing) |
 | OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/15FGnU8sdSuFSJvK5KOphhw?pwd=crge) | `crge` | [Google Drive](https://drive.google.com/drive/folders/1WjaxnJXHz1-SEgNnw8HIfUTQN_1_gBKq?usp=shar) |
@@ -33,7 +33,7 @@ sidebar_position: 15
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 5 Plus 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1OYATa2_Q_3GCCv01DpjLVg?pwd=37wm) | `37wm` | [Google Drive](https://drive.google.com/drive/folders/1DQv_OoJvMRIQDsKskkb75hBUnUTr1HS0?usp=shar) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1lP7N7GKC_JcGKjQ94nMAUg?pwd=8sf6) | `8sf6` | [Google Drive](https://drive.google.com/drive/folders/1Ov3mZqnMOf_8wpNt9rDxoGIR1ray2iiy?usp=sharing) |
@@ -47,7 +47,7 @@ sidebar_position: 15
 
 除官方系统外，Orange Pi 5 Plus 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Batocera.linux | [官方网站](https://batocera.org/download) | 无需提取码 | — |
 | DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 | — |

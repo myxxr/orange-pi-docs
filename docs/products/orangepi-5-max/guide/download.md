@@ -19,7 +19,7 @@ sidebar_position: 15
 
 以下是 Orange Pi 5 Max 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1W1CdAz2GjDGHf_iNzQQHQw?pwd=qd2b) | `qd2b` | [Google Drive](https://drive.google.com/drive/folders/1B6obLNB60PAGGVB2-3wwjaxjteeA8SfE?usp=sharing) |
 | Orange Pi OS (Arch) | [百度网盘](https://pan.baidu.com/s/19mRjwl7749x_gGEh7YmcMQ?pwd=p4tk) | `p4tk` | [Google Drive](https://drive.google.com/drive/folders/1x2nDg804Zbb1uM-_fwjPfa70kYUMDDIX?usp=sharing) |
@@ -32,7 +32,7 @@ sidebar_position: 15
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 5 Max 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1mD6KOVVJiiuB9wfmhiIhJg?pwd=ck78) | `ck78` | [Google Drive](https://drive.google.com/drive/folders/19OaB7_ND4dqxyczOTODb4hnIXGZ1C2g0?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1gxOJ1fOg9IfDHZYD2LcBsA?pwd=n5vv) | `n5vv` | [Google Drive](https://drive.google.com/drive/folders/1kzMRI95yaXLbQuK86fUbs92NJ6QOYIGO?usp=sharing) |
@@ -45,7 +45,7 @@ sidebar_position: 15
 
 除官方系统外，Orange Pi 5 Max 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 | — |
 | FydeOS | [官方网站](https://fydeos.com/download/device/orangepi5-fydeos/) | 无需提取码 | — |

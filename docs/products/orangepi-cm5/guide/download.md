@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi CM5 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | OpenWRT镜像 | [百度网盘](https://pan.baidu.com/s/1MgeiljiMRGF34rM0L5PIPA?pwd=y73k) | `y73k` | [Google Drive](https://drive.google.com/drive/folders/1gohkW1ryguqmlk0hNUdEOP01skRO4d86?usp=sharing) |
 | Orange Pi OS（Arch） | [百度网盘](https://pan.baidu.com/s/1fX7lHWw2TBgJ9_2vakqoXg?pwd=x884) | `x884` | [Google Drive](https://drive.google.com/drive/folders/1ex3Jm6MkDOpma7PfoYM_IqZ8ydDtBlcG?usp=sharing) |
@@ -32,7 +32,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi CM5 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1CzYnBs0Zkx3kyB3OkX-quQ?pwd=puwe) | `puwe` | [Google Drive](https://drive.google.com/drive/folders/1buEJqwcBH-bWdGVX3p4UhC_xhGz56N5W?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1_FEsF-slKLYgZKRcRwXI6A?pwd=cjx9) | `cjx9` | [Google Drive](https://drive.google.com/drive/folders/1i3Aac_o8IrvAlTg9WJMiMOIFrDN0hHRA?usp=sharing) |
@@ -45,7 +45,7 @@ sidebar_position: 7
 
 除官方系统外，Orange Pi CM5 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | DietPi | [官方网站](https://dietpi.com/#downloadinfo) | 无需提取码 | — |
 

@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi R1 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1h9taycDSWsR4vgHBU9I1ew?pwd=1hpo) | `1hpo` | [Google Drive](https://drive.google.com/open?id=1rTYdpxe1vAMAd-80rzsz-xdFkvf-C9Ee) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1F3h46udcXjkujIc2V4kBkg?pwd=imz6) | `imz6` | [Google Drive](https://drive.google.com/open?id=1_eJhlCbv2T0cjBXUcaXj0fDDnMA71yX4) |
@@ -30,7 +30,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi R1 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1E-z7C5ybB6d43O6lVUngXw?pwd=fybd) | `fybd` | [Google Drive](https://drive.google.com/open?id=1cfip1KP6xrf0xWa9f5bfXuLnsR1jYXEY) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1fItdXmzvjQAU6PjuZ4tNIQ?pwd=p6jq) | `p6jq` | [Google Drive](https://drive.google.com/file/d/1-MLlXcEfjxbYfKHtG-d-6F81R8Rf37vV/view?usp=sharing) |
@@ -43,7 +43,7 @@ sidebar_position: 2
 
 除官方系统外，Orange Pi R1 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Armbian镜像 | [官方网站](https://www.armbian.com/orange-pi-r1/) | 无需提取码 | — |
 

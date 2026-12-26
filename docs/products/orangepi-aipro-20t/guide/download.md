@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi AIpro（20T） 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Orange Pi OS（OH） | [百度网盘](https://pan.baidu.com/s/1k1QoBQXZiHVMoOfLHwxGsw?pwd=difq) | `difq` | [Google Drive](https://drive.google.com/drive/folders/15RFtScPK5R8HPJrLKBhYRzWuVWr4HMN3?usp=sharing) |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1lq4cRpjmN_zWIjsY3JgXcg?pwd=2y6m) | `2y6m` | [Google Drive](https://drive.google.com/drive/folders/11gOkvQK_pM05FmdD6JvnPdjten06_UzF?usp=sharing) |
@@ -29,7 +29,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi AIpro（20T） 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 外壳及散热器安装资料 | [百度网盘](https://pan.baidu.com/s/1cHb6KYLRoeRIKsOSTfvnwQ?pwd=sm4t) | `sm4t` | [Google Drive](https://drive.google.com/drive/folders/1PnBxIxwT9BQGr3grMP3Uqub83wPY9v9m?usp=sharing) |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1MjmiVOJ_Kp7vi3b9L4FS_w?pwd=j6uc) | `j6uc` | [Google Drive](https://drive.google.com/drive/folders/1W-lkZlIBWz-hF9s2D4kN8FCtFbyiTN09?usp=sharing) |

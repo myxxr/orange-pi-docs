@@ -19,7 +19,7 @@ sidebar_position: 2
 
 以下是 Orange Pi Prime 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1nKqMB_5dewY_6CYzkYWPkg?pwd=743m) | `743m` | [Google Drive](https://drive.google.com/open?id=16c_hbpLCPvqR8pnj6hYYR8iEOSIDw05q) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1TbykJC3jKdAVUBQ8izvftg?pwd=pv3l) | `pv3l` | [Google Drive](https://drive.google.com/open?id=1wldPfbB5h1DsEYQw8rSf1ipBJPtsDROQ) |
@@ -29,7 +29,7 @@ sidebar_position: 2
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi Prime 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1Kr6C1sKrI9wV38nRoo33BA?pwd=z09d) | `z09d` | [Google Drive](https://drive.google.com/open?id=1AT7sZ5tLmKfy6O3GC7mlugicrbkJC6o2) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1zpJQiFZj-ToV7XCtE07eYA?pwd=x8bb) | `x8bb` | [Google Drive](https://drive.google.com/file/d/1ee8eFuvAnIhozGRxJC6AgfIKzShnDDq_/view?usp=sharing) |
@@ -42,7 +42,7 @@ sidebar_position: 2
 
 除官方系统外，Orange Pi Prime 还可以运行以下社区或第三方维护的操作系统（由第三方维护，兼容性与更新频率以各自社区为准）：
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Armbian镜像 | [官方网站](https://www.armbian.com/orange-pi-prime/) | 无需提取码 | — |
 

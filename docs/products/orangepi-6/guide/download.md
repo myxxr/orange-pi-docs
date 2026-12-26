@@ -19,7 +19,7 @@ sidebar_position: 7
 
 以下是 Orange Pi 6 官方提供的系统镜像分享目录。点进网盘后请选择与板子硬件版本/内存版本匹配的文件，具体版本号与更新日期以网盘内文件说明为准。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | Ubuntu 镜像 | [百度网盘](https://pan.baidu.com/s/1JebV4I3NUayt2mMowe8lig?pwd=q9ee) | `q9ee` | [Google Drive](https://drive.google.com/drive/folders/1MxuhUibvxEnyQMMnmeJnd6VKo1BX0IOS?usp=sharing) |
 | Debian 镜像 | [百度网盘](https://pan.baidu.com/s/1UOkzXCFcYApZcbg_223AQg?pwd=fb39) | `fb39` | [Google Drive](https://drive.google.com/drive/folders/1SP68Q74vuvpcH2wsAkMJ-KTtLaer--q-?usp=sharing) |
@@ -30,7 +30,7 @@ sidebar_position: 7
 
 官方资料包含用户手册、电路原理图、结构机械图、芯片数据手册、烧录工具与驱动固件等（以 Orange Pi 6 实际提供为准）。
 
-| 资料 / 镜像名称 | 下载入口（中文站等） | 提取码 | Google Drive（国际站） |
+| 资料 / 镜像名称 | 百度网盘 | 提取码 | Google Drive |
 | --- | --- | --- | --- |
 | 官方工具 | [百度网盘](https://pan.baidu.com/s/1ORNSOcZPV3kk6mftKwFQdA?pwd=a9qj) | `a9qj` | [Google Drive](https://drive.google.com/drive/folders/1WvGJ90thkEN6upxC6WTVxf90S-qknPnI?usp=sharing) |
 | 用户手册 | [百度网盘](https://pan.baidu.com/s/1ML2jVHIF-WgZweKVUcbJzA?pwd=2dai) | `2dai` | [Google Drive](https://drive.google.com/drive/folders/1hbAV0pWSi7I76_ULJLWO7wgAwenroxLc?usp=sharing) |
