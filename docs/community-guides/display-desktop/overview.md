@@ -16,6 +16,6 @@ sidebar_position: 1
 
 ## 已收录
 
-- [全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）](/docs/community-guides/display-desktop/sunxi-cedar-vaapi) — 面向 A523/A527/T527 的 VA-API 1.22 兼容层 + 常驻守护进程，实测 Chromium/FFmpeg/mpv/Moonlight 硬解与 H.264 硬编；本站已在 Orange Pi 4 Pro（A733）上验证 FFmpeg 硬解/硬编可用。
+- [全志 A523/A527/T527 与 A733 用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）](/docs/community-guides/display-desktop/sunxi-cedar-vaapi) — 面向 A523/A527/T527 的 VA-API 1.22 兼容层 + 常驻守护进程，实测 Chromium/FFmpeg/mpv/Moonlight 硬解与 H.264 硬编；本站已在 Orange Pi 4 Pro（A733）上验证 FFmpeg 硬解/硬编可用。
 
 有同类好作品欢迎通过[社区折腾总览页](/docs/community-guides)末尾的方式投稿。

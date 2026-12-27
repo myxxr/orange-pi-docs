@@ -1,5 +1,5 @@
 ---
-title: 全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
+title: 全志 A523/A527/T527 与 A733 用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
 description: 社区项目导读：sunxi-cedar-vaapi 为全志 A523/A527/T527 提供标准 VA-API 1.22 兼容层，让未修改的 Chromium、FFmpeg、mpv、Moonlight/Sunshine 用上 H.264/HEVC 硬解与 H.264 硬编；附 Orange Pi 4 Pro（A733）实机验证结果。
 slug: sunxi-cedar-vaapi
 sidebar_position: 2
@@ -8,7 +8,7 @@ tags: [allwinner-a527, allwinner-a523, allwinner-t527, allwinner-a733, orangepi-
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-# 全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
+# 全志 A523/A527/T527 与 A733 用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
 
 全志 A523 / A527 / T527（`sun55i`）平台上的官方 BSP 内核提供 `/dev/cedar_dev` 与 CedarX 闭源库，但一直缺少标准的 VA-API 驱动，导致 Chromium、FFmpeg、mpv 等普通 Linux 客户端无法直接硬件解码视频。社区项目 **`sunxi-cedar-vaapi`** 用「**零闭源依赖的 VA-API 1.22 兼容层 + 隔离的常驻守护进程 `cedar-vad`**」把标准 VA-API 客户端桥接到全志 `libvdecoder.so` / `libvencoder.so`：仓库本身**不包含任何厂商闭源库**，`cedar_drv_video.so` 自身也不直接链接厂商库，而是通过 `dlopen` 在守护进程内加载。
 
