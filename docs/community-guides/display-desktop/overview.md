@@ -14,4 +14,8 @@ sidebar_position: 1
 - HDMI 4K 输出、多屏异显、MIPI-DSI 触摸屏适配
 - 轻量桌面环境、Wayland/X11 优化与远程桌面方案
 
+## 已收录
+
+- [全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）](/docs/community-guides/display-desktop/sunxi-cedar-vaapi) — 面向 A523/A527/T527 的 VA-API 1.22 兼容层 + 常驻守护进程，实测 Chromium/FFmpeg/mpv/Moonlight 硬解与 H.264 硬编（原作者 Radxa Cubie A5E，非香橙派已验证方案）。
+
 有同类好作品欢迎通过[社区折腾总览页](/docs/community-guides)末尾的方式投稿。

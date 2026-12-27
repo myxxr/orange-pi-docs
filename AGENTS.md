@@ -27,7 +27,7 @@
 
 ## 二、目录结构(2026-12-26 校准,以本节为准)
 
-> 站点产品共 **61 款型号**(`docs/products/` 下 **504 篇文档**,全站共 **529 篇** `.md/.mdx`),产品元数据唯一来源是 **`src/data/products.ts`**(`PRODUCT_GROUPS`,支持 `children` 子系列)。
+> 站点产品共 **61 款型号**(`docs/products/` 下 **504 篇文档**,全站共 **530 篇** `.md/.mdx`),产品元数据唯一来源是 **`src/data/products.ts`**(`PRODUCT_GROUPS`,支持 `children` 子系列)。
 > 系列划分:数字系列 17(下分 Orange Pi 6/5/4/3 系列)、AI 系列 8、RISC-V 系列 3、CM 系列 2、Zero 系列 9、R1 系列 3、经典系列 11、IoT 与扩展 8(含 MSOC)。
 > **`peripherals/`、`development/` 目录已经不存在**,不要再往里写文件;外设/开发内容按型号放在 `products/<型号>/guide/`,跨型号进阶玩法放在 `community-guides/`。
 

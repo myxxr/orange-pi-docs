@@ -1,0 +1,226 @@
+---
+title: 全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
+description: 社区项目导读：sunxi-cedar-vaapi 为全志 A523/A527/T527 提供标准 VA-API 1.22 兼容层，通过常驻守护进程调用 CedarX 库，让未修改的 Chromium、FFmpeg、mpv、Moonlight/Sunshine 用上 H.264/HEVC 硬解与 H.264 硬编。
+slug: sunxi-cedar-vaapi
+sidebar_position: 2
+tags: [allwinner-a527, allwinner-a523, allwinner-t527, vaapi, hardware-decode]
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+# 全志 A527 平台用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）
+
+全志 A523 / A527 / T527（`sun55i`）平台上的官方 BSP 内核提供 `/dev/cedar_dev` 与 CedarX 闭源库，但一直缺少标准的 VA-API 驱动，导致 Chromium、FFmpeg、mpv 等普通 Linux 客户端无法直接硬件解码视频。社区项目 **`sunxi-cedar-vaapi`** 用「**零闭源依赖的 VA-API 1.22 兼容层 + 隔离的常驻守护进程 `cedar-vad`**」把标准 VA-API 客户端桥接到全志 `libvdecoder.so` / `libvencoder.so`：仓库本身**不包含任何厂商闭源库**，`cedar_drv_video.so` 自身也不直接链接厂商库，而是通过 `dlopen` 在守护进程内加载。
+
+本文是对该项目 README 与 BENCHMARKS 的**导读与步骤整理**，方便检索与复制命令；完整细节、最新变化请以原作者仓库为准。
+
+| 项目 | 信息 |
+| --- | --- |
+| 适用平台 | **全志 A523 / A527 / T527（`sun55i`）**；实测平台为 **Radxa Cubie A5E**（A527，8× Cortex-A55，Mali-G57 MC1，3.8 GiB 内存） |
+| 实测系统 | Debian 13 Trixie arm64，BSP 内核 `6.6.98-2-aw2607`（`sunxi_ve` + `panfrost`），Mesa `25.0.7`，`libcedarc-dev 1.0.5`，libva `2.22.0-3`（VA-API 1.22） |
+| 原作者 | GitHub [dfsjklw](https://github.com/dfsjklw) |
+| 开源仓库 | [dfsjklw/sunxi-cedar-vaapi](https://github.com/dfsjklw/sunxi-cedar-vaapi)（README 标注版本 `v0.1.5`，最近提交 2026-12-27） |
+| 开源许可 | **LGPL-2.1-or-later**（H.264/HEVC 参数集重建部分改编自 [rockchip-vaapi](https://github.com/woodyst/rockchip-vaapi) 与 [defcom5-rockchip/rockchip-vaapi](https://github.com/defcom5-rockchip/rockchip-vaapi)，同为 LGPL-2.1-or-later） |
+| 支持能力 | H.264 / HEVC 解码（VLD）、H.264 编码（EncSlice）；HEVC 编码硬件不支持 |
+
+:::warning
+**不是香橙派专用项目，请先看清适用范围**
+- 该项目面向 **全志 A523 / A527 / T527（`sun55i`）**，作者实测平台是 **Radxa Cubie A5E**，**并未声明支持香橙派开发板，也没有在 Orange Pi 4 Pro（A733 / `sun60iw2`）上验证过**。
+- README 仅在 ABI 兼容性一节提到 `libcedarc-dev` 的 `1.0.5` 版本与 `a733-trixie` 相同，这**不代表**可以直接把本项目移植到 A733 / 香橙派 4 Pro；内核驱动、设备节点与厂商库接口是否一致需自行确认。
+- 项目依赖**全志 BSP 内核**暴露的 `/dev/cedar_dev`、`/dev/dma_heap/system` 以及厂商包 `libcedarc-dev`；**主线内核没有 V4L2 M2M/Stateless 驱动，不能直接用**。
+- 动手前请确认你的镜像确实提供 `libcedarc-dev` 与 CedarX 设备节点，并做好系统备份；在非验证平台上尝试属于探索性质，风险自负。
+:::
+
+## 项目演示
+
+<div style={{maxWidth: '760px'}}>
+  <img src={useBaseUrl('/img/community/sunxi-cedar-vaapi-a5e.png')} alt="Radxa Cubie A5E 上 Chromium 156 通过 sunxi-cedar-vaapi 硬解 H.264 720p60 演示" style={{width: '100%', borderRadius: '12px'}} />
+</div>
+
+> 演示图来自原作者仓库 `docs/a5e_chromium_vaapi_demo.png`：Radxa Cubie A5E + Debian 13 + 原版 Chromium 156，H.264 1280×720@60fps 硬解，WebGL2 渲染器为 ANGLE（Mesa, Mali-G57 Panfrost, OpenGL ES 3.1）。
+
+## 架构：兼容层 + 隔离守护进程
+
+```text
+Standard VA-API Clients (Chromium, FFmpeg, Moonlight, Sunshine)
+        │  VA-API 1.22 (H.264 / HEVC VLD, H.264 EncSlice)
+        ▼
+cedar_drv_video.so  (panfrost_drv_video.so symlink — 100% vendor-free!)
+  ├─ Decode: H.264 SPS/PPS (+ VUI) & HEVC VPS/SPS/PPS + slice RPS reconstruction
+  │          SCM_RIGHTS pre-registered dma-buf direct-write (single copy)
+  │          low-latency IPPP direct surface delivery (avoids pool wraparound)
+  └─ Encode: lightweight IPC proxy (2 MB SOCK_SEQPACKET buffer, no _exit watchdog)
+        │
+        │  AF_UNIX SOCK_SEQPACKET (dma-buf SCM_RIGHTS)
+        ▼
+cedar-vad  (isolated resident daemon, 3s VE watchdog, in-process cedar_lock)
+  ├─ dlopen(libvdecoder.so) -> /dev/cedar_dev (direct-write + dma-heap pool)
+  └─ dlopen(libvencoder.so) -> /dev/cedar_dev (zero-copy phy + free_phy_by_fd)
+```
+
+- 标准 VA-API 客户端加载 `cedar_drv_video.so`（同时创建了 `panfrost_drv_video.so` 软链接，在 Panfrost/Wayland 环境下可自动被选中）。
+- 真正调用闭源 CedarX 库的是常驻守护进程 `cedar-vad`，它通过 `AF_UNIX` + `SCM_RIGHTS` 传递 dma-buf 文件描述符，并带有 3 秒 VE 看门狗与进程内 `cedar_lock` 互斥。
+- 仓库不打包 `libvdecoder.so` / `libvencoder.so` / `libMemAdapter.so` 及厂商头文件，需要从板卡厂商的 `libcedarc-dev` 获取。
+
+## 实测结果（Radxa Cubie A5E / Debian 13 / Mesa 25.0.7）
+
+| 客户端 | 编解码 | 状态 |
+| --- | --- | --- |
+| Chromium 156（原版 Debian） | H.264 720p60 VLD | **已验证**（全彩、direct-write `direct=173 copied=0 pool=0/0`、`errors=0`） |
+| Chromium 156 | HEVC 720p30 VLD | **已验证**（`144/144` 帧交付、`sync=0/0`、`errors=0`） |
+| mpv 0.40.0 | H.264 / HEVC VLD | **已验证**（HEVC `--hwdec=vaapi` 正常；`--hwdec=vaapi-copy` 两种编码均正常） |
+| FFmpeg 7.1.6（原版 Debian） | H.264 / HEVC VLD | **已验证**（用户态 CPU 约降到软解的 1/2.5，`errors=0`） |
+| FFmpeg 7.1.6 | H.264 `h264_vaapi` EncSlice | **已验证**（720p 60/60 帧、1080p 825 帧） |
+| IOMMU churn 压力测试 | H.264 720p 编码 | **已验证**（200/200 轮 create/encode/unregister/destroy，`dmesg` 无报错） |
+| `va_client_frames` 回归 | H.264 720p 管道 | **已验证**（90/90 帧逐字节一致） |
+| Sunshine / Moonlight-qt | H.264 编码 / H.264+HEVC 解码 | **已验证** |
+| Firefox ESR 153 | H.264 VLD | **已知限制**：RDD 沙箱拦截 socket，且同步单帧 `vaSyncSurface` 会卡在 CedarX 的 H.264 码流延迟上并回退软解 |
+| VLC 3.0.24（Wayland/Sway） | H.264 / HEVC VLD | **被 VLC vout 阻塞**：Sway 下 `gl`/`gles2` vout 在打开 VA-API 前就失败 |
+
+## 安装与配置
+
+### 1. 安装依赖
+
+需要系统软件源里有 `libcedarc-dev`（全志/板卡厂商 BSP 源提供；香橙派镜像是否有该包请先自行确认）：
+
+```bash
+sudo apt-get install -y gcc make libva-dev libcedarc-dev
+```
+
+### 2. 创建专用服务用户（只需一次）
+
+```bash
+sudo useradd -r -s /usr/sbin/nologin -G video cedar-vad || true
+```
+
+### 3. 编译、跑单元测试并安装
+
+```bash
+make
+make test
+sudo make install
+sudo systemctl restart cedar-vad
+```
+
+`make install` 会安装：
+
+- `/usr/local/bin/cedar-vad`（守护进程）
+- `/usr/lib/aarch64-linux-gnu/dri/cedar_drv_video.so` 及 `panfrost_drv_video.so` 软链接
+- `systemd` 服务 `cedar-vad.service` 与 drop-in `10-reset-on-teardown.conf`
+- udev 规则 `60-cedar.rules`、`61-dmaheap.rules`
+- 自动 `systemctl enable cedar-vad`
+
+### 4.（可选）让原版 Debian Chromium 启用 GPU 渲染与 VA-API
+
+```bash
+sudo make install-chromium
+```
+
+该命令会把 `chromium/sunxi-cedar-vaapi` 安装到 `/etc/chromium.d/sunxi-cedar-vaapi`，脚本会按当前会话自动选择 `--ozone-platform=wayland` 或 `x11`，并追加 `--use-gl=angle --use-angle=gles --ignore-gpu-blocklist --enable-gpu-rasterization --enable-zero-copy --enable-features=VaapiVideoDecodeLinuxGL --disable-features=Vulkan` 等参数。
+
+### 5.（可选）推荐 mpv 配置
+
+写入 `~/.config/mpv/mpv.conf`（或 `/etc/mpv/mpv.conf`）：
+
+```ini
+hwdec=vaapi-copy
+vo=gpu
+```
+
+## 验证是否生效
+
+```bash
+systemctl is-active cedar-vad
+
+LIBVA_DRIVER_NAME=cedar LIBVA_DRIVERS_PATH=/usr/lib/aarch64-linux-gnu/dri \
+  vainfo --display drm --device /dev/dri/renderD128
+```
+
+`vainfo` 能正常列出 H.264 / HEVC 解码与 H.264 编码配置，且 `cedar-vad` 处于 active，就说明驱动层已就绪。实际播放时可查看 `journalctl -u cedar-vad` 中的 `session ... done` 日志确认走的是硬解。
+
+## 客户端使用建议
+
+### Chromium（Web 视频硬解首选）
+
+使用原版 Debian Chromium + `sudo make install-chromium`。作者实测 Chromium 156 的 H.264 720p60 与 HEVC 720p30 都能完整硬解（`direct=173 copied=0`、`144/144` 帧交付、无绿色花屏）；WebGL2 使用 ANGLE GLES 3.1 on Wayland。
+
+### FFmpeg
+
+```bash
+ffmpeg -hwaccel vaapi -i input.mp4 -f null -
+```
+
+实测 90 帧 720p H.264 硬解的用户态 CPU 为 `0.707s`，软解为 `1.793s`（约 2.5 倍差距）。注意原版 FFmpeg 不调用私有 `cedar_va_flush`，最后一个重排帧会有约 500ms 的 EOS `vaSyncSurface` 超时，属于已知现象。
+
+H.264 硬件编码（EncSlice，由守护进程托管）：
+
+```bash
+ffmpeg -vaapi_device /dev/dri/renderD128 -i input.mp4 \
+  -vf 'format=nv12,hwupload' -c:v h264_vaapi output.mp4
+```
+
+### mpv
+
+- **通用推荐**：`hwdec=vaapi-copy` + `vo=gpu`，H.264 与 HEVC 都稳定。
+- **仅 HEVC**：可用直接 EGL DMA-BUF 渲染：
+
+```bash
+mpv --hwdec=vaapi --vo=gpu --gpu-context=wayland <video.mp4>
+```
+
+- **不要在 mpv 里对 H.264 用 `--hwdec=vaapi`**：会因 CedarX 的 H.264 字节流管道延迟卡在 `vaSyncSurface`，改用 `vaapi-copy`。
+
+### Sunshine / Moonlight
+
+作者的实测矩阵中，Sunshine 推流编码（H.264）与 Moonlight-qt 解码（H.264 + HEVC）均已验证可用。
+
+### Firefox 与 VLC（暂不推荐）
+
+- **Firefox ESR**：RDD 沙箱会拦截 `/run/cedar-vad/control.sock`（需 `MOZ_DISABLE_RDD_SANDBOX=1`），且同步单帧 `vaSyncSurface` 会触发 CedarX 的 H.264 延迟导致回退软解。建议直接用 Chromium 硬解网页视频；Firefox 保持默认软解即可。
+- **VLC 3.0.24**：Sway/Wayland 下 VLC 3.x 的 `gl`/`gles2` vout 在打开 VA-API 前就失败，不是本驱动的问题。
+
+## 实测数据摘要
+
+| 场景 | 关键数据 |
+| --- | --- |
+| Chromium 156 H.264 720p60 | `fps=60.0`、`pics=265 delivered=265`、`errors=0`；dma-heap 缓冲池命中率 98.1% |
+| Chromium 156 HEVC 720p30 | `pics=144 delivered=144`、`sync=0/0`、`errors=0`；缓冲池命中率 98.6% |
+| Chromium 156 direct-write（v0.1.5） | `direct=173 copied=0 pool=0/0 alloc=0 map=0`，单拷贝确认 |
+| 1080p NV12 单帧拷贝 | CPU `memcpy` 约 `1.40 ms/帧`（板载 `/dev/g2d` 在 Radxa BSP 上失败，故走 CPU） |
+| FFmpeg 硬解 vs 软解（90 帧 720p H.264） | 用户态 CPU `0.707s` vs `1.793s`（约 2.5× 降低） |
+| FFmpeg H.264 硬编 | 720p 60/60 帧、1080p 825 帧；IOMMU 压力测试 200/200 轮无 `dmesg` 报错 |
+| `va_client_frames` 回归 | 90/90 帧逐字节一致 |
+
+## 已知限制与踩坑点
+
+| 限制 | 说明 |
+| --- | --- |
+| HEVC 编码不支持 | A527 硬件/厂商库不支持（`H265EncOpen` 返回 unsupported，`ic 12011`），VA-API 只声明 H.264 的 `EncSlice` |
+| 无主线 V4L2 驱动 | 仅适用于暴露 `/dev/cedar_dev` 与 `/dev/dma_heap/system` 的 Radxa/全志 BSP 内核；主线内核不能直接用 |
+| `/dev/g2d` 不可用 | 在 Radxa BSP `6.6.98-2-aw2607` 上 `g2d_sunxi` 报 `mbus clock get failed` / `G2D irq pending flag timeout`，驱动改用 CPU `memcpy`（1080p NV12 约 1.40ms/帧） |
+| Vulkan / WebGPU 不可用 | Mali-G57（Valhall v9 / JM）在 Mesa 25.0 PanVK 下不支持，Chromium 走 ANGLE GLES 3.1 on Wayland |
+| Firefox 硬解回退 | 同步单帧 `vaSyncSurface` 撞上 CedarX H.264 字节流延迟，自动回退软解 |
+| VLC on Sway | VLC 3.x 的 `gl`/`gles2` vout 在 Sway 下失败，与 VA-API 驱动无关 |
+| FFmpeg EOS 超时 | 原版 FFmpeg 不调用私有 flush，最后一个重排帧约 500ms `vaSyncSurface` 超时 |
+
+## 给香橙派用户的说明
+
+本站收录这篇，是因为它是目前全志平台把 **VA-API 生态**（Chromium / FFmpeg / mpv / Moonlight）接到 CedarX 上比较完整的一个开源方案，思路（vendor-free shim + 常驻守护进程 + dma-buf 传递）对香橙派的全志板子（如搭载 A523/A527/T527 的型号或未来的 A733 适配）有参考价值。
+
+但请注意：
+
+- **它不是香橙派官方或社区已验证的 Orange Pi 教程**，作者只在 Radxa Cubie A5E（A527）上做了实测；仓库 README 中提到的 `a733-trixie` 仅指 `libcedarc-dev` 1.0.5 包版本相同，**不等于支持 A733 / Orange Pi 4 Pro**。
+- 如果你手上有香橙派全志板子想尝试，请先确认：系统是否为 BSP 内核且存在 `/dev/cedar_dev` 与 `/dev/dma_heap/system`、源里是否有 `libcedarc-dev`、GPU/显示环境（Panfrost/Wayland）是否一致。条件不满足时不要强行套用。
+- 需要系统级视频硬解、但不想折腾闭源 VA-API 的香橙派用户，可先看产品文档里的[显示与视频输出](/docs/products/orangepi-4-pro/guide/display)等官方支持方案。
+
+## 来源与许可
+
+- 原仓库：[https://github.com/dfsjklw/sunxi-cedar-vaapi](https://github.com/dfsjklw/sunxi-cedar-vaapi)
+- 许可证：**LGPL-2.1-or-later**；仓库内 `NOTICE` 注明 H.264/HEVC 参数集重建代码改编自 `rockchip-vaapi`（LGPL-2.1-or-later），且**不包含**全志闭源库。
+- 本文为社区项目导读整理，命令与数据均摘自原仓库 README / BENCHMARKS / Makefile，未在香橙派硬件上复现；若原作者更新版本导致步骤变化，请以原仓库为准。
+
+## 下一步
+
+- [桌面与显示 · 收录说明](/docs/community-guides/display-desktop/overview)
+- [社区折腾总览](/docs/community-guides)
+- [Orange Pi 4 Pro 显示与视频输出（官方硬解方案）](/docs/products/orangepi-4-pro/guide/display)

@@ -23,7 +23,7 @@ sidebar_position: 1
 | --- | --- | --- |
 | [内核与系统](/docs/community-guides/kernel/overview) | 主线内核移植、内核编译、设备树调试、定制系统镜像 | 1 篇 |
 | [AI 与算力](/docs/community-guides/ai-npu/overview) | NPU/GPU 推理部署、YOLO/大模型端侧运行、算力卡适配 | 选题征集中 |
-| [桌面与显示](/docs/community-guides/display-desktop/overview) | GPU/VPU 驱动、HDMI/MIPI 显示调优、桌面环境、视频编解码 | 选题征集中 |
+| [桌面与显示](/docs/community-guides/display-desktop/overview) | GPU/VPU 驱动、HDMI/MIPI 显示调优、桌面环境、视频编解码 | 1 篇 |
 | [网络与服务器](/docs/community-guides/network-server/overview) | 软路由 / OpenWrt、NAS、Docker、内网穿透、多网口玩法 | 选题征集中 |
 | [硬件与外设改造](/docs/community-guides/hardware-mods/overview) | 散热与超频、供电改造、扩展板魔改、传感器与外壳 | 选题征集中 |
 
