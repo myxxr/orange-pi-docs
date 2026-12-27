@@ -5,6 +5,8 @@ slug: power-40pin-5v
 sidebar_position: 9
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # 使用 40 pin 接口 5V 引脚供电
 
 本文解决「Type-C 口供电不稳定，想改从 40 pin 扩展口取电」这一步。这是备选供电方案，不是默认方案。
@@ -13,7 +15,9 @@ sidebar_position: 9
 
 ## 需要准备的线材
 
-1. 首先需要准备一根 USB A 口转杜邦线的电源线（一红一黑两根杜邦线）。上图所示的电源线在淘宝可以买到，请自行搜索购买。
+1. 首先需要准备一根 **USB A 口转杜邦线**的电源线（一红一黑两根杜邦线）。上图所示的电源线在淘宝可以买到，请自行搜索购买。
+
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/usb-a-dupont-cable.jpg')} alt="USB A 公转杜邦线 2.54 电源线" width="360" />
 
 ## 接线方法
 
@@ -32,12 +36,12 @@ sidebar_position: 9
 
 ## 引脚位置
 
-40pin 接口 5V 引脚和 GND 引脚在开发板中的位置，请对照官方手册中的标注图确认。
+40pin 接口 5V 引脚和 GND 引脚在开发板中的位置如下图所示（位于 40Pin 排针靠右侧的一端）：
+
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/40pin-5v-pins.jpg')} alt="Orange Pi 4 Pro 40Pin 接口 GND 与 5V 引脚位置" width="640" />
 
 :::note
-5V / GND 引脚位置图为官方手册中的标注图，本文不提供图片文件。查阅原图请见《Orange Pi 4 Pro 用户手册 v1.4》第 2.11 节（手册第 41 页）。
-
-40 pin 接口的完整引脚定义（含 5V 引脚与 GND 引脚编号）见[GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)的 40Pin 引脚定义表。
+以上图片取自《Orange Pi 4 Pro 用户手册 v1.4》第 2.11 节。不同硬件版本的引脚位置与丝印可能略有差异，接线前请以板面丝印和 [GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio) 中的 40Pin 引脚定义表（1 号引脚为 3.3V，2 号引脚为 5V，40 号引脚为 GND）为准，并用万用表确认电压后再接入。
 :::
 
 ## 排查建议

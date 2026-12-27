@@ -5,6 +5,8 @@ slug: serial-console
 sidebar_position: 8
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # 调试串口的使用方法
 
 开发板起不来、HDMI 没有画面时，调试串口是唯一能看到内核启动 Log 的通道。本文说明串口的接线方式，以及 Ubuntu 与 Windows 两端的软件配置。
@@ -12,7 +14,9 @@ sidebar_position: 8
 ## 调试串口的连接说明
 
 1. 首先需要准备一个 3.3v 的 USB 转 TTL 模块，然后将 USB 转 TTL 模块的 USB 接口一端插入到电脑的 USB 接口中。
-2. 开发板的调试串口引出 GND、TX 和 RX 三个引脚（3Pin 调试串口）。
+2. 开发板的调试串口引出 GND、TX 和 RX 三个引脚（3Pin 调试串口），位置在 40Pin 排针最右侧（靠近 Wi-Fi 模块一侧）的 3 针排针上，具体引脚顺序见下图：
+
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/serial-pins.jpg')} alt="Orange Pi 4 Pro 调试串口 GND、RXD、TXD 引脚位置" width="640" />
 
 :::warning
 开发板调试串口使用的 TTL 电平是 **3.3V**。请确认 USB 转 TTL 模块工作在 3.3V 电平，误接 5V 电平的模块可能损坏开发板。
@@ -23,12 +27,14 @@ sidebar_position: 8
    - USB 转 TTL 模块的 **RX** 接到开发板的 **TX** 上
    - USB 转 TTL 模块的 **TX** 接到开发板的 **RX** 上
 
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/usb-ttl-diagram.jpg')} alt="USB 转 TTL 模块连接电脑与 Orange Pi 开发板的接线示意图" width="640" />
+
 :::tip
 串口的 TX 和 RX 是需要交叉连接的。如果不想仔细区分 TX 和 RX 的顺序，可以把串口的 TX 和 RX 先随便接上，如果测试串口没有输出再交换下 TX 和 RX 的顺序，这样就总有一种顺序是对的。
 :::
 
 :::note
-调试串口的引脚位置图与实物连接示意图为官方手册中的实拍图，本文不提供图片文件。查阅原图请见《Orange Pi 4 Pro 用户手册 v1.4》第 2.10.1 节（手册第 33–34 页）。
+以上图片取自《Orange Pi 4 Pro 用户手册 v1.4》第 2.10.1 节。接线时请以板面丝印（GND / TXD / RXD）和本页图片为准。
 :::
 
 ## 串口参数
