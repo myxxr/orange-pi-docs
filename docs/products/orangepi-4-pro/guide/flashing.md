@@ -58,7 +58,7 @@ Orange Pi 4 Pro 支持把 Linux 系统写入板载 eMMC，或写入 NVMe SSD 并
 - 烧写到 eMMC：`sudo nand-sata-install` → `2 Boot from eMMC - system on eMMC`
 - 烧写到 SPI Flash + NVMe：先 `sudo parted --script /dev/nvme0n1 mklabel gpt mkpart primary ext4 65536s 100%`，再 `sudo nand-sata-install` → `4 Boot from SPI - system on SATA, USB or NVMe`
 
-完整步骤、文件系统选择、NVMe 兼容性与注意事项见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。
+完整步骤、文件系统选择、NVMe 兼容性与注意事项见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)；只关心从 NVMe 启动的完整流程可直接看[从 NVMe 硬盘启动系统](/docs/products/orangepi-4-pro/guide/boot-from-nvme)。
 
 :::info
 **启动优先级**：TF 卡优先级高于 eMMC。写入完成后需要拔出 TF 卡再上电，才会从 eMMC / NVMe 启动。

@@ -41,7 +41,7 @@ lsblk
 ```
 
 - 如只是把 NVMe 当作数据盘，可再用 `blkid` 查看分区并挂载；需要格式化时务必确认设备节点，`mkfs` 会清空该盘数据。
-- 想让系统从 NVMe 启动，需要用 TF 卡启动后运行 `nand-sata-install`，选择 `4 Boot from SPI - system on SATA, USB or NVMe`，并把 bootloader 写入 SPI Flash，详见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。
+- 想让系统从 NVMe 启动，需要用 TF 卡启动后运行 `nand-sata-install`，选择 `4 Boot from SPI - system on SATA, USB or NVMe`，并把 bootloader 写入 SPI Flash，完整步骤见[从 NVMe 硬盘启动系统](/docs/products/orangepi-4-pro/guide/boot-from-nvme)。
 - **兼容性**：官方手册说明 SPI Flash + NVMe 启动目前仅在樊想、广存的 SSD 上完成测试并确认可用，其他品牌（如金士顿等）可能存在兼容性问题；`1.0.6` 镜像更新记录提到已解决部分金士顿 NVMe SSD 启动失败问题，建议使用较新的镜像并优先选择已确认兼容的 SSD。
 
 :::warning

@@ -37,6 +37,7 @@ Orange Pi 4 Pro 采用了全志 A733 八核处理器，集成八核高性能 CPU
 | [使用 40 pin 接口 5V 引脚供电](/docs/products/orangepi-4-pro/guide/power-40pin-5v) | 在 Type-C 供电不足或不方便时，改用 40 pin 扩展接口的 5V 与 GND 引脚给 Orange Pi 4 Pro 供电的接线方法与注意事项。 |
 | [镜像烧录](/docs/products/orangepi-4-pro/guide/flashing) | Orange Pi 4 Pro 的 TF 卡 / eMMC / NVMe 等启动介质与 Linux、Android 镜像烧录方式总览。 |
 | [烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme) | 借助 TF 卡启动的 Linux 系统，用 nand-sata-install 把系统写入板载 eMMC 或 SPI Flash + NVMe SSD 的完整步骤与注意事项。 |
+| [从 NVMe 硬盘启动系统](/docs/products/orangepi-4-pro/guide/boot-from-nvme) | 把 Linux 系统装到 M.2 NVMe SSD 并让板载 SPI Flash 引导启动的完整步骤：准备、分区、nand-sata-install、烧写 SPI 引导、验证与常见问题。 |
 | [系统备份与根分区扩容](/docs/products/orangepi-4-pro/guide/system-backup) | 使用官方 opi-bkimg 脚本备份当前 Linux 系统为可烧录镜像，以及 TF 卡 rootfs 自动扩容、禁止扩容、手动调整分区容量的方法。 |
 | [首次登录与初始设置](/docs/products/orangepi-4-pro/guide/login) | Orange Pi 4 Pro 官方 Linux 镜像的默认账号、自动登录设置、登录方式与修改密码等初始设置。 |
 | [网络配置](/docs/products/orangepi-4-pro/guide/network) | Orange Pi 4 Pro 的千兆以太网、板载 Wi-Fi 6、静态 IP 与 SSH 配置。 |

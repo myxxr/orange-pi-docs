@@ -62,7 +62,7 @@ Android 量产卡烧录 eMMC 完成后,开发板会自动关机、指示灯熄�
 
 ## 怎么把系统装进 eMMC 或 NVMe？
 
-先烧好 TF 卡并从 TF 卡启动 Linux，然后在开发板上运行 `sudo nand-sata-install`：选 `2` 写入 eMMC，或选 `4` 把系统写入 NVMe 并把 bootloader 写入 SPI Flash。完整步骤见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。注意 TF 卡启动优先级高于 eMMC，写完要拔掉 TF 卡再上电。
+先烧好 TF 卡并从 TF 卡启动 Linux，然后在开发板上运行 `sudo nand-sata-install`：选 `2` 写入 eMMC，或选 `4` 把系统写入 NVMe 并把 bootloader 写入 SPI Flash。从 NVMe 启动的完整步骤见[从 NVMe 硬盘启动系统](/docs/products/orangepi-4-pro/guide/boot-from-nvme)，eMMC 与 NVMe 写入细节见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。注意 TF 卡启动优先级高于 eMMC，写完要拔掉 TF 卡再上电。
 
 ## Debian 12 下 `ip a s eth0` 找不到网卡
 

@@ -9,7 +9,7 @@ import type {Product, ProductGroup} from '@site/src/data/products';
 
 import styles from './index.module.css';
 
-const DOC_COUNT = 528;
+const DOC_COUNT = 529;
 
 function flatProducts(group: ProductGroup): Product[] {
   return group.children && group.children.length

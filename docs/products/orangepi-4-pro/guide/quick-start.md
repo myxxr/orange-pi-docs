@@ -75,6 +75,7 @@ Orange Pi 官方 Linux 镜像的默认账号:
 
 - [镜像烧录总览（TF / eMMC / NVMe / Android）](/docs/products/orangepi-4-pro/guide/flashing)
 - [烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)
+- [从 NVMe 硬盘启动系统](/docs/products/orangepi-4-pro/guide/boot-from-nvme)
 - [网络配置](/docs/products/orangepi-4-pro/guide/network)与[无线与蓝牙](/docs/products/orangepi-4-pro/guide/wireless)
 - [GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)与 [WiringOP 外设测试](/docs/products/orangepi-4-pro/guide/wiringop)
 - [显示与视频输出](/docs/products/orangepi-4-pro/guide/display)（10.1 寸 MIPI LCD / GPU 硬解）
