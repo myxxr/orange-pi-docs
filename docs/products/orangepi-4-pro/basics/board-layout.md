@@ -1,6 +1,6 @@
 ---
 title: 开发板视图与接口位置
-description: Orange Pi 4 Pro 顶层、底层与侧面实拍及接口标注图，以及 PCB 尺寸、定位孔等机械参数，用于安装外壳或固定开发板前确认接口位置。
+description: Orange Pi 4 Pro 顶层、底层与侧面实拍标注图，以及 PCB 尺寸、定位孔等机械参数，用于安装外壳或固定开发板前确认接口位置。
 slug: board-layout
 sidebar_position: 3
 ---
@@ -9,13 +9,15 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Orange Pi 4 Pro 开发板视图与接口位置
 
-本页用于在动手前确认每个接口在开发板上的位置——接错接口（尤其是电源和调试串口）是初学者最常见的硬件损坏原因。以下实拍与标注图取自香橙派官网 Orange Pi 4 Pro 详情页（板卡丝印 V1.3.2，白底高清）。
+本页用于在动手前确认每个接口在开发板上的位置——接错接口（尤其是电源和调试串口）是初学者最常见的硬件损坏原因。以下顶层、底层标注图取自香橙派官网 Orange Pi 4 Pro 详情页（板卡丝印 V1.3.2，白底高清，两张图均为 1200×671 同规格）。
 
-## 顶层视图
+## 顶层视图与接口详情
 
-<img src={useBaseUrl('/img/docs/orangepi-4-pro/top-view.webp')} alt="Orange Pi 4 Pro 顶层实拍图" width="720" />
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/interface-detail.webp')} alt="Orange Pi 4 Pro 顶层视图与接口详情标注图" width="740" />
 
-顶层布局概览：
+图中标注：全志 A733 八核处理器、4/6/8/12/16GB LPDDR5、调试串口、40Pin 扩展接口、Wi-Fi 6.0 + 蓝牙 5.4 天线座与模块、BOOT 按键、MIPI DSI 4 Lane、电源管理芯片、128Mb/256Mb SPI Flash、LED 灯、电源按键、麦克风、RESET 按键、Type-C 电源接口（5V/3A）、扬声器接口、HDMI 接口、MIPI CSI 2 Lane、耳机输入/输出、POE 供电口、千兆网口与千兆网口芯片、USB 3.0 接口（上）/ USB 2.0 接口（下）、USB 2.0 HUB、2 个 USB 2.0 接口。
+
+顶层布局速览：
 
 - **左侧**：千兆网口（LAN）、USB 3.0（蓝口）与 3 个 USB 2.0 接口、3Pin 调试串口（丝印 `DEBUG`）；
 - **顶部**：3.5mm 耳机输入/输出接口、MIPI DSI 4 Lane 显示 FPC 座、MIPI CSI 摄像头 FPC 座、HDMI 接口、扬声器接口（`SPK`）；
@@ -24,7 +26,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## 底层视图
 
-<img src={useBaseUrl('/img/docs/orangepi-4-pro/bottom-view.webp')} alt="Orange Pi 4 Pro 底层标注图" width="720" />
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/bottom-view.webp')} alt="Orange Pi 4 Pro 底层标注图" width="740" />
 
 底层集中了存储与扩展接口：
 
@@ -40,17 +42,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 四个定位孔直径均为 **3.0mm**。
 
-## 接口详情图
-
-下图是官网接口标注图（顶层视角），标出了各芯片与接口的位置：
-
-<img src={useBaseUrl('/img/docs/orangepi-4-pro/interface-detail.webp')} alt="Orange Pi 4 Pro 接口详情标注图" width="760" />
-
-图中标注：全志 A733 八核处理器、4/6/8/12/16GB LPDDR5、调试串口、40Pin 扩展接口、Wi-Fi 6.0 + 蓝牙 5.4 天线座与模块、BOOT 按键、MIPI DSI 4 Lane、电源管理芯片、128Mb/256Mb SPI Flash、LED 灯、电源按键、麦克风、RESET 按键、Type-C 电源接口（5V/3A）、扬声器接口、HDMI 接口、MIPI CSI 2 Lane、耳机输入/输出、POE 供电口、千兆网口与千兆网口芯片、USB 3.0 接口（上）/ USB 2.0 接口（下）、USB 2.0 HUB、2 个 USB 2.0 接口。
-
 ## 侧面接口视图
 
-<img src={useBaseUrl('/img/docs/orangepi-4-pro/side-view.webp')} alt="Orange Pi 4 Pro 侧面接口视图" width="720" />
+<img src={useBaseUrl('/img/docs/orangepi-4-pro/side-view.webp')} alt="Orange Pi 4 Pro 侧面接口视图" width="740" />
 
 侧面依次为：千兆网口、USB 3.0 接口（蓝色）、3 个 USB 2.0 接口。
 
