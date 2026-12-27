@@ -146,7 +146,11 @@ if "%KILLED%"=="1" (
   echo       端口 %PORT% 当前空闲,无需停止。
 )
 
-rem 4. 执行生产构建(直接调用 node,避免 cmd 下 docusaurus bin 无 shim 报错)
+rem 4. 先用 cmd 的 rmdir 永久清空旧产物与缓存,避免 Docusaurus 内部删除被环境移入回收站(产生大量碎文件)
+if exist "build\" rmdir /s /q "build"
+if exist ".docusaurus\" rmdir /s /q ".docusaurus"
+
+rem 5. 执行生产构建(直接调用 node,避免 cmd 下 docusaurus bin 无 shim 报错)
 set "CODEBUDDY_SAFE_DELETE_ENABLED=0"
 echo.
 echo [2/3] 正在执行 Docusaurus 生产构建...
