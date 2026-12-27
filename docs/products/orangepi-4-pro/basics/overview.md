@@ -63,6 +63,7 @@ Orange Pi 4 Pro 采用了全志 A733 八核处理器，集成八核高性能 CPU
 以下内容由社区开发者提供，属于非官方进阶方案，动手前请注意备份并阅读风险说明：
 
 - [移植主线 Linux 7.3.6（GPU/NPU/HDMI 全打通）](/docs/community-guides/kernel/4pro-mainline-7-3) — 将原厂 6.6.98 内核升级为主线 7.3.6，支持 PowerVR GPU、VIP9000 NPU 与 HDMI 桌面，提供安全旁路安装步骤。
+- [用 sunxi-cedar-vaapi 打通 VA-API 硬解硬编（Chromium / FFmpeg / mpv）](/docs/community-guides/display-desktop/sunxi-cedar-vaapi) — 把 CedarX 接到标准 VA-API；本站已在 4 Pro（A733）上实测 FFmpeg H.264/HEVC 硬解与硬编通过（Chromium/mpv 未测）。
 
 ## Orange Pi 4 Pro 的用途
 
