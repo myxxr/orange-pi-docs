@@ -20,7 +20,7 @@ sidebar_position: 2
 | 内存 | 最高支持 16GB LPDDR5 |
 | eMMC | eMMC module 可选：16GB / 32GB / 64GB / 128GB 可选 |
 | SPI Flash | 128Mb（默认贴）、256Mb 可选 |
-| M.2 插槽 | M.2 M-KEY Socket：PCIe 3.0 NVMe SSD |
+| M.2 插槽 | M.2 M-KEY Socket：PCIe 3.0 x1，支持 NVMe SSD |
 | TF 卡 | uSD card slot，最高支持 128GB uSD card |
 | Wi-Fi + 蓝牙 | Wi-Fi + 蓝牙二合一模块，Wi-Fi 6 + BT 5.4，BLE |
 | 以太网 | 千兆以太网（板载 PHY 芯片：YT8531CA），支持 PoE 供电 |
@@ -41,6 +41,37 @@ sidebar_position: 2
 | 解码 | 最高 8K@24fps H.265 / VP9 / AVS2 |
 | 编码 | 最高 4K@30fps H.265 / H.264 |
 
+## Linux 镜像与内核版本
+
+官方 Linux 镜像统一基于 **Linux 5.15** 内核，提供服务器版与 XFCE 桌面版：
+
+| 镜像类型 | 内核版本 | 桌面版 |
+| --- | --- | --- |
+| Ubuntu 22.04 - Jammy | Linux 5.15 | 支持（XFCE） |
+| Debian 12 - Bookworm | Linux 5.15 | 支持（XFCE） |
+| Debian 11 - Bullseye | Linux 5.15 | 支持（XFCE） |
+
+镜像命名规则为 `开发板型号_版本号_发行版_发行版代号_服务器或桌面_内核版本`，例如 `Orangepi4pro_1.0.6_ubuntu_jammy_desktop_xfce_linux5.15.147.7z`。Android 镜像为 Android 13（内核 Linux 5.15）。
+
+## Linux 驱动适配情况
+
+官方手册给出的 Linux 5.15 驱动适配状态：
+
+| 功能 | 状态 | 功能 | 状态 |
+| --- | --- | --- | --- |
+| HDMI 视频 / 音频 | OK | TF 卡启动 | OK |
+| USB 2.0 × 3 / USB 3.0 × 1 | OK | eMMC | OK |
+| NVMe SSD 识别 | OK | SPI Flash | OK |
+| 千兆网卡 | OK | Wi-Fi | OK |
+| 蓝牙 | OK | 耳机 / 板载 MIC / 喇叭音频 | OK |
+| LCD 屏幕 | OK | 摄像头 CAM1 / CAM2 | 驱动 OK，3A 未适配 |
+| LED 灯 | OK | 温度传感器 | OK |
+| 硬件看门狗 | OK | 电源键 | OK |
+| 40Pin GPIO / I2C / SPI / UART / PWM | OK | NPU | OK |
+| GPU 加速 | **仅 Debian 11 Bullseye 支持** | 视频硬件编解码 | **仅 Debian 11 Bullseye 支持** |
+
+> GPU 加速与视频硬解目前只有 Debian Bullseye 桌面版适配（`glmark2-es2`、GStreamer 硬解），Ubuntu Jammy 与 Debian 12 暂不支持；NPU 不受此限制。详见[显示与视频输出](/docs/products/orangepi-4-pro/guide/display)。
+
 ## 外观规格
 
 | 项目 | 规格 |
@@ -49,7 +80,7 @@ sidebar_position: 2
 | 重量 | 58g |
 
 :::note
-**适用型号**：以上参数仅适用于 Orange Pi 4 Pro（全志 A733）。Orange Pi 5 / 5 Plus 为 RK3588S，3B / 3B Plus 为 RK3566，Zero 3 为全志 H618，参数不可混用。
+**适用型号**：以上参数仅适用于 Orange Pi 4 Pro（全志 A733）。Orange Pi 5 Plus 为 RK3588、Orange Pi 5 为 RK3588S，3B 为 RK3566，3 Plus 为 AMLogic S905D3，Zero 3 为全志 H618，参数不可混用。
 :::
 
 :::warning

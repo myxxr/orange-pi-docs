@@ -15,7 +15,7 @@ sidebar_position: 1
 | 2 | TF 卡读卡器 | 用于读写 TF 卡 |
 | 3 | 显示器 | HDMI 接口的显示器 |
 | 4 | HDMI 连接线 | HDMI 转 HDMI 连接线，用于将开发板连接到 HDMI 显示器或者电视进行显示 |
-| 5 | 10.1 寸 MIPI 屏幕 | 用于显示开发板的系统界面（此屏幕包括转接板和 OPi 5 Plus / OPi 5B / OPi 5 / OPi 5 Pro / OPi 5 Max / OPi 4A / OPi 4 Pro 通用），可选 |
+| 5 | 10.1 寸 MIPI 屏幕 | 用于显示开发板的系统界面（此屏幕包括转接板和 OPi 5 Plus / OPi 5B / OPi 5 / OPi 5 Pro / OPi 5 Max / OPi 4A / OPi 4 Pro 通用），套件含转接板、31pin 转 40pin 排线、30pin MIPI 排线和 12pin 触摸屏排线，可选 |
 | 6 | 电源适配器 | Orange Pi 4 Pro 建议使用 5V/3A 的 Type-C 电源供电 |
 | 7 | USB 鼠标和键盘 | 只要是标准 USB 接口的鼠标和键盘都可以，鼠标和键盘可以用来控制 Orange Pi 开发板 |
 | 8 | USB 摄像头 | 可选 |
@@ -41,7 +41,9 @@ sidebar_position: 1
 :::
 
 :::note
-**适用型号**：表中第 5 项 10.1 寸 MIPI 屏幕的转接板同时兼容 OPi 5 Plus / OPi 5B / OPi 5 / OPi 5 Pro / OPi 5 Max / OPi 4A / OPi 4 Pro，但屏幕排线接法请以屏幕自带的转接板说明为准。
+**适用型号**：表中第 5 项 10.1 寸 MIPI 屏幕的转接板同时兼容 OPi 5 Plus / OPi 5B / OPi 5 / OPi 5 Pro / OPi 5 Max / OPi 4A / OPi 4 Pro，但屏幕排线接法请以屏幕自带的转接板说明为准，组装与启用步骤见[显示与视频输出](/docs/products/orangepi-4-pro/guide/display)。
+
+可选配件还有 **2pin、1mm 间距的喇叭**（接板载喇叭座）和 MIPI 摄像头（OV13850 / IMX219，见[摄像头文档](/docs/products/orangepi-4-pro/guide/camera)）。
 :::
 
 配件齐备后，下一步是[下载镜像与资料](/docs/products/orangepi-4-pro/guide/download)。

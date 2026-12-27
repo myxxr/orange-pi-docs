@@ -11,17 +11,28 @@ Orange Pi 4 Pro 板载千兆以太网口(支持 PoE 供电)以及 Wi-Fi 6 + 蓝�
 
 ## 有线网络
 
-插入网线后默认通过 DHCP 自动获取 IP:
+插入网线后默认通过 DHCP 自动获取 IP，不需要任何设置。查看 IP：
 
 ```bash
-ip a
+ip a s eth0
 ```
 
-看到 `192.168.x.x` 形式的 `inet` 地址即表示已获取。测试连通性:
+:::note
+**Debian 12 的网卡名不同**：Debian Bookworm 系统中有线网卡名为 `end0` 而不是 `eth0`，命令请相应改为 `ip a s end0`、`ping -i end0` 等。Ubuntu 与 Debian 11 为 `eth0`。
+:::
+
+看到 `192.168.x.x` 形式的 `inet` 地址即表示已获取。测试连通性（`Ctrl+C` 结束）：
 
 ```bash
-ping -c 4 223.5.5.5
+ping www.baidu.com -I eth0
 ```
+
+### 找不到 IP 时的排查顺序
+
+1. 看开发板绿灯是否在闪烁——闪烁一般说明 Linux 已正常启动；只亮红灯或都不亮说明系统没有正常启动。
+2. 检查网线是否插紧，换一根网线或换一个路由器网口。
+3. 换路由器测试（路由器未分配 IP 或列表不显示的情况较常见）。
+4. 仍不行就接 HDMI 显示器或调试串口，用 `ip a s eth0`（Debian 12 为 `end0`）直接查看。
 
 ### PoE 供电说明
 
@@ -29,22 +40,28 @@ ping -c 4 223.5.5.5
 
 ## Wi-Fi
 
+:::warning
+**不要通过修改 `/etc/network/interfaces` 来连接 Wi-Fi**，这种方式连接 Wi-Fi 会有问题；请使用 `nmcli`、`nmtui` 或桌面右上角的网络图标。
+:::
+
 ```bash title="扫描 Wi-Fi"
-sudo nmcli dev wifi
+nmcli dev wifi
 ```
 
 ```bash title="连接 Wi-Fi"
 sudo nmcli dev wifi connect wifi_name password wifi_passwd
 ```
 
-连接后查看地址并测试:
+也可以在终端里运行图形化的 `nmtui`：选择 `Activate a connection` → 选择 Wi-Fi → 按 Tab 定位到 `Activate` 回车 → 输入密码连接。连接成功后热点名称前会显示 `*`；注意在 minicom 等部分串口软件中 `nmtui` 无法正常显示界面，此时请使用上面的 `nmcli` 命令。
+
+连接后查看地址并测试：
 
 ```bash
-ip addr show wlan0
+ip a s wlan0
 ping www.orangepi.org -I wlan0
 ```
 
-无线设备节点名不一定都是 `wlan0`,以实际显示为准。更多无线与蓝牙设置见[无线与蓝牙](/docs/products/orangepi-4-pro/guide/wireless)。
+无线设备节点名不一定都是 `wlan0`，以实际显示为准。桌面版可点击桌面右上角的网络图标，在 `More networks` 中选择热点并输入密码。更多无线与蓝牙设置见[无线与蓝牙](/docs/products/orangepi-4-pro/guide/wireless)。
 
 ## 静态 IP
 

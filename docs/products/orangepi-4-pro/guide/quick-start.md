@@ -73,8 +73,12 @@ Orange Pi 官方 Linux 镜像的默认账号:
 
 ## 下一步
 
-- [镜像烧录总览(TF / eMMC / Android)](/docs/products/orangepi-4-pro/guide/flashing)
-- [网络配置](/docs/products/orangepi-4-pro/guide/network)
-- [GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)
+- [镜像烧录总览（TF / eMMC / NVMe / Android）](/docs/products/orangepi-4-pro/guide/flashing)
+- [烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)
+- [网络配置](/docs/products/orangepi-4-pro/guide/network)与[无线与蓝牙](/docs/products/orangepi-4-pro/guide/wireless)
+- [GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)与 [WiringOP 外设测试](/docs/products/orangepi-4-pro/guide/wiringop)
+- [显示与视频输出](/docs/products/orangepi-4-pro/guide/display)（10.1 寸 MIPI LCD / GPU 硬解）
+- [音频输出与录音](/docs/products/orangepi-4-pro/guide/audio)与 [MIPI 摄像头](/docs/products/orangepi-4-pro/guide/camera)
+- [NPU 使用](/docs/products/orangepi-4-pro/guide/npu)、[Android 13 使用说明](/docs/products/orangepi-4-pro/guide/android)与[源码编译](/docs/products/orangepi-4-pro/guide/sdk-build)
 - [供电方式](/docs/products/orangepi-4-pro/guide/power)
-- [常见问题 FAQ(4 Pro)](/docs/products/orangepi-4-pro/guide/faq)
+- [常见问题 FAQ（4 Pro）](/docs/products/orangepi-4-pro/guide/faq)

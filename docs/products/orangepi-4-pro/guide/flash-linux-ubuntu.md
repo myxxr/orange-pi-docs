@@ -21,19 +21,19 @@ sidebar_position: 4
 4. 从 Orange Pi 的资料下载页面下载想要烧录的 Linux 操作系统镜像文件压缩包，然后使用解压软件解压，解压后的文件中，以 `.img` 结尾的文件就是操作系统的镜像文件，大小一般都在 1GB 以上。以 `7z` 结尾的压缩包的解压命令如下：
 
 ```bash title="解压镜像压缩包"
-7z x Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.7z
+7z x Orangepi4pro_1.0.0_ubuntu_jammy_desktop_xfce_linux5.15.147.7z
 ```
 
 ```bash title="查看解压得到的文件"
-ls Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.*
+ls Orangepi4pro_1.0.0_ubuntu_jammy_desktop_xfce_linux5.15.147.*
 ```
 
 输出类似下面这样，其中 `.sha` 是校验和文件，`.img` 是镜像文件：
 
 ```text
-Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.7z
-Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.sha   # 校验和文件
-Orangepi4pro_1.0.0_ubuntu_jammy_desktop_linux5.15.147.img   # 镜像文件
+Orangepi4pro_1.0.0_ubuntu_jammy_desktop_xfce_linux5.15.147.7z
+Orangepi4pro_1.0.0_ubuntu_jammy_desktop_xfce_linux5.15.147.sha   # 校验和文件
+Orangepi4pro_1.0.0_ubuntu_jammy_desktop_xfce_linux5.15.147.img   # 镜像文件
 ```
 
 5. 解压镜像后可以先用下面的命令计算下校验和是否正确：

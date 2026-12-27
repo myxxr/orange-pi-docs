@@ -65,8 +65,25 @@ sudo reboot
 sudo poweroff
 ```
 
+### 设置或关闭自动登录
+
+Linux 镜像默认**自动登录终端**，默认登录用户名为 `orangepi`。可以用脚本调整自动登录行为：
+
+```bash
+sudo auto_login_cli.sh root     # 设置为 root 用户自动登录终端
+sudo auto_login_cli.sh -d       # 禁止自动登录终端
+sudo auto_login_cli.sh orangepi # 再次设置为 orangepi 用户自动登录终端
+```
+
+桌面版系统启动后同样会自动登录进入桌面。设置桌面版自动登录用户的方法：
+
+```bash
+sudo desktop_login.sh root      # 设置为 root 自动登录桌面，执行后重启生效
+sudo desktop_login.sh orangepi  # 改回 orangepi 用户自动登录桌面
+```
+
 :::note
-**关于自动登录**:部分桌面/命令行镜像默认以 `orangepi` 自动登录。若需要改为密码登录或调整自动登录行为,以所用镜像的说明与官方手册为准;共享设备建议关闭自动登录并先修改默认密码。
+默认账号密码是公开的。共享设备或接入公网的设备建议关闭自动登录，并先按上文修改默认密码。
 :::
 
 ## 下一步

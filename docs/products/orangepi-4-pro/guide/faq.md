@@ -1,6 +1,6 @@
 ---
 title: 常见问题 FAQ
-description: Orange Pi 4 Pro 启动、显示、烧录、网络与 GPIO 常见问题排查。
+description: Orange Pi 4 Pro 启动、显示、烧录、网络、GPIO、摄像头、GPU 硬解与 Android 常见问题排查。
 slug: faq
 sidebar_position: 19
 ---
@@ -55,9 +55,46 @@ Android 量产卡烧录 eMMC 完成后,开发板会自动关机、指示灯熄�
 
 ## GPIO 接上外设没有反应
 
-- 先核对《Orange Pi 4 Pro 用户手册 v1.4》第 3.15 节的 40Pin 引脚定义,**不要套用其他型号的引脚表**。
-- 确认电平、供电与共地;不要用 GPIO 直接驱动大电流负载。
-- 详见[GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)。
+- 先核对[GPIO 与排针](/docs/products/orangepi-4-pro/guide/gpio)中的 40Pin 引脚定义（以上面官方引脚图为准），**不要套用其他型号的引脚表**。
+- 40Pin 的 SPI、I2C、UART、PWM **默认关闭**，需要先在 `sudo orangepi-config` → System → Hardware 中勾选对应项目，保存并重启。
+- 确认电平（GPIO 为 3.3V）、供电与共地；不要用 GPIO 直接驱动大电流负载。
+- 测试命令见[WiringOP 与 40Pin 外设测试](/docs/products/orangepi-4-pro/guide/wiringop)。
+
+## 怎么把系统装进 eMMC 或 NVMe？
+
+先烧好 TF 卡并从 TF 卡启动 Linux，然后在开发板上运行 `sudo nand-sata-install`：选 `2` 写入 eMMC，或选 `4` 把系统写入 NVMe 并把 bootloader 写入 SPI Flash。完整步骤见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。注意 TF 卡启动优先级高于 eMMC，写完要拔掉 TF 卡再上电。
+
+## Debian 12 下 `ip a s eth0` 找不到网卡
+
+Debian Bookworm 的有线网卡名是 `end0` 而不是 `eth0`，请改用 `ip a s end0`。
+
+## GPU 加速 / 视频硬解用不了
+
+目前**只有 Debian 11 Bullseye 桌面版**支持 GPU 加速与 GStreamer 硬件编解码，Ubuntu 22.04 和 Debian 12 暂不支持。需要硬解请烧录 `debian_bullseye_desktop_xfce` 镜像，测试方法见[显示与视频输出](/docs/products/orangepi-4-pro/guide/display)。
+
+## 10.1 寸 MIPI LCD 不显示或打开后卡死
+
+- LCD 默认未启用，需在 `orangepi-config` → System → Hardware 勾选 `lcd` 或向 `/boot/orangepiEnv.txt` 加入 `overlays=lcd` 后重启。
+- 早期镜像开启 LCD 配置后可能卡死，官方在 `1.0.6` 镜像中已修复，请使用较新镜像。
+- 检查 FPC 排线绝缘面方向（触摸屏排线蓝色绝缘面朝下，其余两根朝上），详见[显示与视频输出](/docs/products/orangepi-4-pro/guide/display)。
+
+## MIPI 摄像头打不开或画面异常
+
+- 目前官方适配 OV13850 与 IMX219，**CAM1 / CAM2 驱动 OK 但 3A 未适配**（无自动对焦/自动曝光）。
+- 使用 `1.0.6` 及之后镜像，并按[摄像头文档](/docs/products/orangepi-4-pro/guide/camera)加载 `vin_v4l2` 后检查 `/dev/video*` 节点。
+- Android 下 CAM2 拍照花屏属官方适配表已知现象（录像正常）。
+
+## NVMe 启动失败
+
+官方说明 SPI Flash + NVMe 启动目前仅在樊想、广存 SSD 上测试确认可用，其他品牌可能有兼容性问题；请使用较新的镜像（`1.0.6` 起解决了部分金士顿 NVMe 的启动问题）并确认已把 bootloader 写入 SPI Flash。
+
+## Android 没有声音 / 摄像头花屏
+
+Android 13 下耳机音频、板载 MIC、喇叭暂不支持（仅 HDMI 音频可用），CAM2 拍照花屏但录像正常。需要完整外设支持请使用 Linux 镜像，详见 [Android 13 使用说明](/docs/products/orangepi-4-pro/guide/android)。
+
+## 板载红绿灯代表什么？
+
+红灯通电即常亮（硬件控制，无法软件关闭）；绿灯内核启动后闪烁（软件控制），一般表示系统已正常启动。绿灯可用 `/sys/class/leds/status_led/trigger` 改为常亮或停止闪烁，详见[板载 LED、温度传感器与系统信息](/docs/products/orangepi-4-pro/guide/hardware-monitor)。
 
 :::note
 仍无法解决时,请携带型号(Orange Pi 4 Pro)、镜像文件名、接线方式、现象与串口日志到[问题反馈](/docs/community/report-issue)或[创客群](/docs/community/maker-group)提问。

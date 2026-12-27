@@ -13,10 +13,10 @@ sidebar_position: 10
 
 | 介质 | 说明 |
 | --- | --- |
-| TF 卡(uSD) | 最高支持 128GB;最常用的启动与调试介质 |
-| eMMC 模块 | 可选 16/32/64/128GB,需安装到板载 eMMC 扩展接口 |
-| M.2 M-KEY NVMe SSD | PCIe 3.0,用于大容量存储(方法与启动配置以官方手册为准) |
-| SPI Flash | 板载 128Mb(默认)或 256Mb 可选,存放引导固件,不要随意擦写 |
+| TF 卡(uSD) | 最高支持 128GB；最常用的启动与调试介质（**启动优先级高于 eMMC**） |
+| eMMC 模块 | 可选 16/32/64/128GB，需安装到板载 eMMC 扩展接口 |
+| M.2 M-KEY NVMe SSD | PCIe 3.0 x1，配合 SPI Flash 存放引导程序（见 [Linux 烧写到 eMMC / NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)） |
+| SPI Flash | 板载 128Mb(默认)或 256Mb 可选，存放引导固件，不要随意擦写 |
 
 支持的镜像:Ubuntu、Debian、Android 13 等,以官网下载页提供为准。官方 Linux 镜像文件名中的型号为 `Orangepi4pro`。
 
@@ -53,8 +53,17 @@ eMMC 烧录过程中不要断电、不要拔 TF 卡,否则 eMMC 中的固件会�
 
 ## Linux 镜像 → eMMC / NVMe
 
-Orange Pi 4 Pro 支持 eMMC 模块与 M.2 NVMe SSD,但对应的 Linux 烧录步骤不在本页展开,以免与官方手册的版本差异产生误导。请以官网资料下载页中的 **Orange Pi 4 Pro 用户手册(v1.4)** 对应章节为准;已写入 eMMC / NVMe 的镜像可从对应介质启动。
+Orange Pi 4 Pro 支持把 Linux 系统写入板载 eMMC，或写入 NVMe SSD 并让 SPI Flash 存放引导程序。这两种方式都需要**先用 TF 卡启动 Linux，再在系统内运行 `nand-sata-install`**：
+
+- 烧写到 eMMC：`sudo nand-sata-install` → `2 Boot from eMMC - system on eMMC`
+- 烧写到 SPI Flash + NVMe：先 `sudo parted --script /dev/nvme0n1 mklabel gpt mkpart primary ext4 65536s 100%`，再 `sudo nand-sata-install` → `4 Boot from SPI - system on SATA, USB or NVMe`
+
+完整步骤、文件系统选择、NVMe 兼容性与注意事项见[烧写 Linux 镜像到 eMMC 与 SPI Flash + NVMe](/docs/products/orangepi-4-pro/guide/flash-linux-emmc-nvme)。
+
+:::info
+**启动优先级**：TF 卡优先级高于 eMMC。写入完成后需要拔出 TF 卡再上电，才会从 eMMC / NVMe 启动。
+:::
 
 ## 烧录后
 
-烧录完成并确认校验通过后,前往[启动开发板](/docs/products/orangepi-4-pro/guide/boot)或直接看[快速上手](/docs/products/orangepi-4-pro/guide/quick-start)。
+烧录完成并确认校验通过后，前往[启动开发板](/docs/products/orangepi-4-pro/guide/boot)或直接看[快速上手](/docs/products/orangepi-4-pro/guide/quick-start)。系统装好并配置完成后，可以用[系统备份与根分区扩容](/docs/products/orangepi-4-pro/guide/system-backup)里的 `opi-bkimg` 脚本备份整张系统镜像。

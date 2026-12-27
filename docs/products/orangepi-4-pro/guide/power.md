@@ -1,6 +1,6 @@
 ---
 title: 供电方式
-description: Orange Pi 4 Pro 的 Type-C 电源要求、PoE 供电与 40Pin 5V 引脚供电说明。
+description: Orange Pi 4 Pro 的 Type-C 5V/3A 电源要求、开关机按键与安全关机、PoE 供电与 40Pin 5V 引脚供电说明。
 slug: power
 sidebar_position: 17
 ---
@@ -34,6 +34,22 @@ Orange Pi 4 Pro 的千兆以太网口支持 PoE 供电,可通过支持 PoE 的�
 Type-C 供电不稳定或不方便时,可通过 40Pin 接口中的 5V 与 GND 引脚供电,需要 5V/3A 电源适配器并严格区分红线(5V)与黑线(GND),接反会损坏开发板。
 
 详见[使用 40 pin 接口 5V 引脚供电](/docs/products/orangepi-4-pro/guide/power-40pin-5v)。
+
+## 开关键与安全关机
+
+- 开发板配有 **PWRON 开关机按键**：系统运行时**短按**开关键关机；关机后**长按**开关键开机。
+- 也可以通过命令关机/重启：
+
+```bash
+sudo poweroff   # 关机，关机后再拔电源
+sudo reboot     # 重启
+```
+
+:::warning
+运行中直接拔掉电源断电可能导致文件系统数据丢失或损坏，建议先用 `sudo poweroff` 或短按开关键正常关机，再断开电源。
+:::
+
+板载红/绿 LED 的状态含义见[板载 LED、温度传感器与系统信息](/docs/products/orangepi-4-pro/guide/hardware-monitor)。
 
 ## 现象与排查
 
