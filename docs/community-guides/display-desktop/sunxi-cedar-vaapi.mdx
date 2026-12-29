@@ -258,6 +258,25 @@ LIBVA_DRIVER_NAME=cedar LIBVA_DRIVERS_PATH=$PWD/build \
 | HEVC 720p30 编码（60 帧） | 同上，`-c:v hevc_vaapi` | `rc=0`，输出 `enc_hevc.mp4`（Main 1280×720，60 帧），软解校验通过；守护进程日志 `enc session 1280x720 done: frames=60` |
 | 短片段 CPU 对比（720p 80 帧） | `time ffmpeg ... -f null -` | 软解 `user 0.738s`、硬解 `user 0.232s`（实时耗时受初始化影响，仅作参考） |
 
+### 更高分辨率（1080p / 4K）测试
+
+**默认源码的上限是 1080p**：`shim/cedar_drv_video.c` 中把 `VAConfigAttribMaxPictureWidth/Height` 和 `VASurfaceAttribMaxWidth/Height` 硬编码为 **1920×1088**。因此不修改源码时：
+
+- 1080p 以内：H.264 / HEVC 解码与编码均正常（见上表，1080p HEVC 解码 `fps=90.5`、`errors=0`）；
+- 超过 1080p（如 3840×2160）：解码时 FFmpeg 报 `Hardware does not support image size 3840x2160 (constraints: width 16-1920 height 16-1088)` 并**回退软件解码**（`cedar-vad` 日志没有 4K 解码会话）；编码直接失败 `Hardware does not support encoding at size 3840x2160`。
+
+**临时把 shim 上限改为 3840×2160 后**（仅测试用，已恢复原始源码）的结果：
+
+| 测试 | 结果 |
+| --- | --- |
+| 4K HEVC 解码（20 帧） | **成功**：`rc=0`，`session 3840x2160 done: fps=27.3 aus=30 pics=29 delivered=22 errors=0` |
+| 4K H.264 解码（High Profile，20 帧） | **成功**：`rc=0`，`session 3840x2160 done: fps=17.7 aus=30 pics=27 delivered=22 errors=0` |
+| 4K H.264 解码（Constrained Baseline 流） | **失败**：`hardware accelerator failed to decode picture`（`rc=69`），与 1080p 预置 Baseline 流失败的现象类似，具体原因待查 |
+| 4K H.264 编码（`h264_vaapi`，30 帧） | **成功**：`rc=0`，输出 High 3840×2160 30 帧，可正常软解；日志 `enc session 3840x2160 done: frames=30` |
+| 4K HEVC 编码（`hevc_vaapi`，30 帧） | **失败/不完整**：编码到第 19 帧后报 `cedar_va: encode wait timed out after 2000 ms`（`Failed to sync to picture completion`，`rc=251`），产出文件含 19 个可解码帧 |
+
+> 结论：**默认配置下只支持到 1080p**；A733 硬件本身在放宽 shim 限制后可以跑通 4K HEVC 解码、4K H.264 High 解码和 4K H.264 编码，但 4K H.264 Baseline 解码与 4K HEVC 编码仍有问题，需要原作者进一步适配。以上 4K 结果来自临时修改后的本地构建，未纳入上游 PR 的默认可验证范围。
+
 :::note
 **与 A527 的一处差异**：作者 README 写明 A527 硬件/厂商库不支持 HEVC 编码（`H265EncOpen` 返回 unsupported）。在这台 A733 + `libcedarc-dev 1.0.7` 上，`vainfo` 列出了 `HEVCMain: VAEntrypointEncSlice`，实际用 `hevc_vaapi` 编码 720p 60 帧也成功产出了可正常软解的 HEVC 文件。该结果仅在 A733 + 1.0.7 组合上验证，未深入测试不同分辨率/码率/稳定性。
 :::
