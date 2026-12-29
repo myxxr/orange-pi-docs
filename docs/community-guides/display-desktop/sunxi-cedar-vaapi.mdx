@@ -277,6 +277,26 @@ LIBVA_DRIVER_NAME=cedar LIBVA_DRIVERS_PATH=$PWD/build \
 
 > 结论：**默认配置下只支持到 1080p**；A733 硬件本身在放宽 shim 限制后可以跑通 4K HEVC 解码、4K H.264 High 解码和 4K H.264 编码，但 4K H.264 Baseline 解码与 4K HEVC 编码仍有问题，需要原作者进一步适配。以上 4K 结果来自临时修改后的本地构建，未纳入上游 PR 的默认可验证范围。
 
+### 特殊格式与非常规分辨率测试（默认 shim）
+
+在默认构建（上限 1920×1088）下继续测试了 10-bit、4:2:2/4:4:4、VP9/AV1/MJPEG 以及非 16:9 分辨率。驱动只声明了 **8-bit YUV420（NV12）的 H.264/HEVC**，其余格式一律不走硬件：
+
+| 测试项 | 结果 |
+| --- | --- |
+| HEVC Main10（10-bit 4:2:0）解码 | **不支持**：`Failed setup for format vaapi`，FFmpeg 回退软解（`cedar-vad` 无会话） |
+| H.264 High 10（10-bit）解码 | **不支持**：`Failed setup for format vaapi`，回退软解 |
+| H.264 High 4:2:2 / High 4:4:4 解码 | **不支持**：FFmpeg 未走 VA-API，回退软解（无 `cedar-vad` 会话） |
+| VP9（Profile 0）解码 | **不支持**：`No support for codec vp9 profile 0`，回退软解 |
+| AV1（Main）解码 | **不支持**：`No support for codec av1 profile 0`、`platform doesn't support hardware accelerated AV1 decoding`，命令直接报错 `rc=69` |
+| MJPEG 解码 | **不支持**：`No support for codec mjpeg profile 192`，回退软解 |
+| H.264 1366×768 解码 | **支持**：`session 1376x768 done: fps=93.3 delivered=12 errors=0`（宽度对齐到 16 的 1376） |
+| H.264 1920×1200 / 1080×1920（竖屏）解码 | **不支持**：超过 1088 高度上限，FFmpeg 回退软解 |
+| 10-bit HEVC / H.264 编码（`p010le`） | **不支持**：`No usable encoding profile found`（`rc=218`） |
+| H.264 1360×768 编码 | **支持**：30 帧成功 |
+| H.264 1366×768 / 1368×768 / 1376×768 编码 | **失败**：`Failed to sync to picture completion: 24`（`rc=251`） |
+
+> 说明：CedarX 本身带 MJPEG / VP9 解码插件（日志可见 `libawmjpeg.so`、`libawvp9HwAL.so` 注册成功），但 `sunxi-cedar-vaapi` 的 VA-API shim 只暴露 H.264 / HEVC 的 8-bit NV12 配置，因此这些格式在 VA-API 下用不到硬件。编码对宽度对齐较敏感（1360 可以、1366/1368/1376 失败），非常规分辨率编码前建议先用 `vainfo` 与实际试编码确认。
+
 :::note
 **与 A527 的一处差异**：作者 README 写明 A527 硬件/厂商库不支持 HEVC 编码（`H265EncOpen` 返回 unsupported）。在这台 A733 + `libcedarc-dev 1.0.7` 上，`vainfo` 列出了 `HEVCMain: VAEntrypointEncSlice`，实际用 `hevc_vaapi` 编码 720p 60 帧也成功产出了可正常软解的 HEVC 文件。该结果仅在 A733 + 1.0.7 组合上验证，未深入测试不同分辨率/码率/稳定性。
 :::
