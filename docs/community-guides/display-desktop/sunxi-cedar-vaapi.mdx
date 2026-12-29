@@ -273,9 +273,9 @@ LIBVA_DRIVER_NAME=cedar LIBVA_DRIVERS_PATH=$PWD/build \
 | 4K H.264 解码（High Profile，20 帧） | **成功**：`rc=0`，`session 3840x2160 done: fps=17.7 aus=30 pics=27 delivered=22 errors=0` |
 | 4K H.264 解码（Constrained Baseline 流） | **失败**：`hardware accelerator failed to decode picture`（`rc=69`），与 1080p 预置 Baseline 流失败的现象类似，具体原因待查 |
 | 4K H.264 编码（`h264_vaapi`，30 帧） | **成功**：`rc=0`，输出 High 3840×2160 30 帧，可正常软解；日志 `enc session 3840x2160 done: frames=30` |
-| 4K HEVC 编码（`hevc_vaapi`，30 帧） | **失败/不完整**：编码到第 19 帧后报 `cedar_va: encode wait timed out after 2000 ms`（`Failed to sync to picture completion`，`rc=251`），产出文件含 19 个可解码帧 |
+| 4K HEVC 编码（`hevc_vaapi`，30 帧） | 默认 `ENC_WAIT_MS=2000` 时**在编码到第 19 帧后超时失败**（`cedar_va: encode wait timed out after 2000 ms`，`rc=251`）；把等待时间放宽到 10000ms 后 **30 帧完整成功**，输出合法（见下方非默认构建测试） |
 
-> 结论：**默认配置下只支持到 1080p**；A733 硬件本身在放宽 shim 限制后可以跑通 4K HEVC 解码、4K H.264 High 解码和 4K H.264 编码，但 4K H.264 Baseline 解码与 4K HEVC 编码仍有问题，需要原作者进一步适配。以上 4K 结果来自临时修改后的本地构建，未纳入上游 PR 的默认可验证范围。
+> 结论：**默认配置下只支持到 1080p**；放宽 shim 的最大分辨率与编码等待时间后，A733 可以跑通 1920×1200、1080×1920 竖屏、1440p、4K HEVC 解码、4K H.264 High 解码、4K H.264/HEVC 编码，以及 4096×2160 HEVC 解码。仍不支持 4K H.264 Baseline 解码与 8K（见下）。以上 4K 结果来自临时修改后的本地构建，未纳入上游 PR 的默认可验证范围。
 
 ### 特殊格式与非常规分辨率测试（默认 shim）
 
@@ -296,6 +296,28 @@ LIBVA_DRIVER_NAME=cedar LIBVA_DRIVERS_PATH=$PWD/build \
 | H.264 1366×768 / 1368×768 / 1376×768 编码 | **失败**：`Failed to sync to picture completion: 24`（`rc=251`） |
 
 > 说明：CedarX 本身带 MJPEG / VP9 解码插件（日志可见 `libawmjpeg.so`、`libawvp9HwAL.so` 注册成功），但 `sunxi-cedar-vaapi` 的 VA-API shim 只暴露 H.264 / HEVC 的 8-bit NV12 配置，因此这些格式在 VA-API 下用不到硬件。编码对宽度对齐较敏感（1360 可以、1366/1368/1376 失败），非常规分辨率编码前建议先用 `vainfo` 与实际试编码确认。
+
+### 放宽限制的非默认构建测试（临时改 shim）
+
+上面的「不支持」有一部分只是默认 shim 的硬编码上限造成的。为区分「shim 限制」和「硬件/固件限制」，临时修改 `shim/cedar_drv_video.c`（把最大尺寸改为 3840×2160——测试 8K 时进一步改为 7680×4320——并把 `ENC_WAIT_MS` 从 2000 放宽到 10000）重新编译测试，结果如下（测试完毕已恢复原始源码）：
+
+| 测试 | 结果 |
+| --- | --- |
+| 1920×1200 H.264 解码 | **成功**：`session 1920x1200 done: fps=60.0 delivered=12 errors=0` |
+| 1080×1920 竖屏 H.264 解码 | **成功**：`session 1088x1920 done: fps=69.3 delivered=12 errors=0` |
+| 2560×1440 H.264 / HEVC 解码 | **成功**：分别 `fps=37.4` / `fps=56.2`，`errors=0` |
+| 3840×2160 H.264 High / HEVC 解码 | **成功**：分别 `fps=16.1` / `fps=25.3`，`errors=0` |
+| 4096×2160（DCI 4K）HEVC 解码 | **成功**（上限放宽到 7680 后）：`session 4096x2160 done: fps=19.3` |
+| 4096×2160（DCI 4K）H.264 解码 | 能解出帧（`session 4096x2160`），但收尾出现 `vaSyncSurface timeout`（`rc=251`），未完整通过 |
+| 1920×1200 / 1080×1920 / 2560×1440 H.264 编码 | **成功**：各 30 帧，输出可正常软解（竖屏内部对齐为 1088×1920） |
+| 2560×1440 HEVC 编码 | **成功**：30 帧，输出可正常软解 |
+| 3840×2160 H.264 编码 | **成功**：30 帧，High 规格，可正常软解 |
+| 3840×2160 HEVC 编码（`ENC_WAIT_MS=10000`） | **成功**：30 帧，Main 规格，可正常软解；日志仍会出现 `wait ve mem sync idle bit too long` 的报错但未中断 |
+| 7680×4320（8K）H.264 / HEVC 解码 | **失败**：`hardware accelerator failed to decode picture`；其中 HEVC 8K 会让 `cedar-vad` **段错误崩溃**（守护进程退出），复测可稳定复现，暂不可用 |
+| 10-bit HEVC / VP9 / AV1 / MJPEG 解码 | **仍不支持**：与分辨率上限无关，shim 只声明 8-bit NV12 的 H.264/HEVC profile |
+
+> 结论：**A733 + libcedarc-dev 1.0.7 走 CedarX 的实际能力上限是 4096×2160（4K）级别**；1080p/1200p/竖屏/1440p/4K 的 H.264/HEVC 解码与 H.264/HEVC 编码（4K HEVC 需放宽 `ENC_WAIT_MS`）都能工作。默认构建的 1920×1088 上限和 2 秒编码超时是 shim 侧限制，不是硬件上限。8K 当前会失败并可能拖垮守护进程，10-bit 与 VP9/AV1/MJPEG 则属于 shim 未暴露对应 profile/格式，需要改 shim 才能进一步验证。
+
 
 :::note
 **与 A527 的一处差异**：作者 README 写明 A527 硬件/厂商库不支持 HEVC 编码（`H265EncOpen` 返回 unsupported）。在这台 A733 + `libcedarc-dev 1.0.7` 上，`vainfo` 列出了 `HEVCMain: VAEntrypointEncSlice`，实际用 `hevc_vaapi` 编码 720p 60 帧也成功产出了可正常软解的 HEVC 文件。该结果仅在 A733 + 1.0.7 组合上验证，未深入测试不同分辨率/码率/稳定性。
